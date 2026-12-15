@@ -1,1 +1,20 @@
-﻿{"name":"purandhar-portfolio","private":true,"scripts":{"dev":"node server.mjs","start":"node server.mjs"}}
+{
+  "name": "purandhar-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -H 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1",
+    "review": "node server.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

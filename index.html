@@ -6,7 +6,8 @@
 <title>Purandhar Charan — Portfolio</title>
 <link rel="stylesheet" href="style.css">
 <script src="art.js" defer></script>
-</head>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="./scene.js"></script></head>
 <body>
 <header><a href="./" class="brand"><span>✳</span> Purandhar Charan</a>
 <nav><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/purandharcharan">GitHub ↗</a></nav></header>
@@ -16,8 +17,8 @@
 <h1>Hi, I’m<br>Purandhar<span>.</span></h1>
 <p>I make interactive experiments with code, exploring shape, color and motion in the browser.</p>
 <a class="cta" href="#work">Explore work <b>↓</b></a></div>
-<figure><canvas id="hero" aria-label="Layered blue ribbon sculpture"></canvas>
-<figcaption><small>Fig. 01 &nbsp; / &nbsp; Flux</small><button id="mix">↻ &nbsp; Remix</button></figcaption></figure>
+<figure><canvas style="aspect-ratio:1;background:center/cover url(flux.jpg)" id="hero" aria-label="Flux, a continuous cobalt sculpture on travertine"></canvas>
+<figcaption><small>Fig. 01 &nbsp; / &nbsp; Flux</small><button id="mix">↻ &nbsp; Orbit</button></figcaption></figure>
 </section>
 <section id="work"><h2>Selected experiments <sup>(03)</sup></h2>
 <div class="grid"></div></section>
@@ -28,3 +29,4 @@
 <dialog><div><strong></strong><button id="close">Close ×</button></div><canvas id="detail"></canvas>
 <label>Variation <input type="range" min="0" max="100" value="50"></label></dialog>
 </body></html>
+

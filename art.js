@@ -38,10 +38,6 @@ function draw(canvas, mode, phase, hero = false) {
     }
   }
 }
-const hero=document.querySelector('#hero')
-let phase=0
-draw(hero,0,phase,true)
-document.querySelector('#mix').onclick=()=>draw(hero,0,phase+=.8,true)
 const modal=document.querySelector('dialog')
 const slider=modal.querySelector('input')
 const detail=modal.querySelector('canvas')

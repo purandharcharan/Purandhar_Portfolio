@@ -1,0 +1,103 @@
+'use client'
+import {sitePath} from './path'
+
+import {useRef,useEffect} from 'react'
+import {beats,duration} from './story'
+
+const career=[
+  ['Oct 2024 – Present','BigTapp Analytics','UX Developer','I lead design for Runtiva across mobile, web and internal dashboards. I work with product and engineering teams to build reusable components for different sports and contest formats.'],
+  ['Mar – Sep 2024','Nexa Design','UX Strategist','I designed customer management, learning and HR tools. I also mentored over 80 UI/UX students and reviewed more than 50 student projects.'],
+  ['Nov 2022 – Mar 2024','ERP Tohama','UX Designer','As the sole designer on multiple projects for a team in Japan, I mapped enterprise workflows, prototyped screens and worked with developers through delivery.'],
+  ['Jun 2021 – Oct 2022','Zero Loss','UI/UX Designer','I organized educational content about nature and sustainability so learners could navigate topics more easily.']
+]
+const linkedin='https://www.linkedin.com/in/sai-krishna-purandhar/'
+const projects=[
+  ['MyInternship','Internship search and application tracking','internship','#d7eafa'],
+  ['MyResource','Recruitment tools for employers in Kenya','resource','#f8dbc0'],
+  ['MyUniversity','University career services and alumni engagement','university','#e5def5'],
+  ['Young Brain','Campus life and career opportunities for students','youngbrain','#d7dfef'],
+]
+const links=[
+  "https://myinternship.jp/en",
+  "https://myresource.co.ke/",
+  "https://myuniversity.co.ke/",
+  "https://youngbrain.co.ke/",
+  "https://midcareer.jp/",
+  "https://runtiva.com/",
+  "https://apps.apple.com/us/app/runtiva-survivor-pools-dfs/id6760240978"
+]
+export default function Home(){
+  const holder=useRef(null)
+  useEffect(()=>{
+    const controller=new AbortController()
+    import('./film').then(m=>m.mount(holder.current,controller.signal)).catch(console.error)
+    return ()=>controller.abort()
+  },[])
+  return <main>
+    <section id="top" ref={holder} style={{height:(1+duration)*100+'svh'}}>
+      <div className="screen">
+        <canvas id="stage" aria-label="Flux, a continuous blue enamel ribbon on travertine"/>
+        <header>
+          <a className="brand" href="#top"><span className="mark" aria-hidden="true">{Array.from({length:8},(_,i)=><i key={i} style={{transform:'rotate('+i*22.5+'deg)'}}/>)}</span>Sai Krishna Purandhar</a>
+          <nav><a href="#work">Work</a><a href={sitePath('/resume/')}>RESUME</a><a href="#about">About</a><a className="git" href="#contact">Get in touch ↓</a></nav>
+        </header>
+        {beats.map(({lines,side,label},i)=><div className={'copy '+side} key={label}>
+          <div className="meta"><b/> {label}</div>
+          <h1>{lines[0]}<br/>{lines[1]}<em>.</em></h1>
+        </div>)}
+        <div className="rail">
+          <a href="#work"><span>↓</span> Explore work</a>
+          <div className="meter"><strong id="count">01</strong><div><i/></div>04</div>
+          <small>Hyderabad &nbsp; / &nbsp; India</small>
+        </div>
+      </div>
+    </section>
+    <section id="work">
+      <div className="meta"><b/> Mobile app &amp; web design</div>
+      <h2>Selected work<em>.</em></h2>
+      <article className="feature">
+        <div className="shots">{['Contest selection','Private league chat','Inviting friends to a pool','Survivor pool standings'].map((alt,i)=><img key={alt} src={sitePath('/projects/')+'runtiva-'+i+'.jpg'} alt={alt} width="600" height="1300" loading="lazy"/>)}</div>
+        <div className="featureCopy">
+          <div><div className="meta"><b/> BigTapp Analytics · Fantasy sports</div><h3>Runtiva</h3>
+          <div className="actions"><a href={links[5]}>Live website ↗</a><a href={links[6]}>App Store ↗</a></div></div>
+          <div><p>I led UI/UX design for Runtiva’s US fantasy sports platform, from picking a contest and building a team to following live rankings.</p>
+          <p>I also designed account verification, deposits and withdrawals, including the screens that explain when a transaction is pending or needs another step.</p></div>
+        </div>
+      </article>
+      <div className="projects">{projects.map(([name,description,preview,color],i)=>
+        <article key={name}>
+          <a href={links[i]} target="_blank" rel="noopener noreferrer">
+            <div className="preview" style={{background:color}}>
+              <img loading="lazy" width="1360" height="850" src={sitePath('/projects/')+''+preview+'.jpg'} alt={name+' website'}/>
+            </div>
+            <h3>{name}<span aria-hidden="true">↗</span></h3>
+          </a>
+          <p>{description}</p>
+
+        </article>)}</div>
+      <div className="archive"><h3>More projects</h3>
+        <a href={links[4]}>MidCareer <span>Mobile app &amp; web design ↗</span></a>
+        <div>Nagarjuna Steels <span>Customer relationship management</span></div>
+        <div>Fanversa <span>Fantasy team selection</span></div>
+        <div>Freelancer finance app <span>Internshala · UI/UX coursework</span></div>
+        <div>Student accommodation <span>Internshala · Web coursework</span></div>
+        <a href={linkedin}>LinkedIn <span>Project history ↗</span></a>
+      </div>
+    </section>
+    <section id="about"><h2>About<em>.</em></h2><div>
+      <p>I’m Sai Krishna Purandhar Penugonda, a UI/UX designer based in Hyderabad. Since 2021, I’ve designed mobile apps and websites for students, recruiters, sports fans and enterprise teams.</p>
+      <p className="bio">I start by mapping the decisions people need to make. Then I test wireframes and prototypes, build reusable components in Figma and work with developers to bring the design to life.</p>
+      <p className="bio">I studied computer science at Sri Sarathi Institute of Engineering and Technology and trained in UI/UX design at DesignBoat in Bengaluru.</p>
+      <div className="actions"><a href="https://www.behance.net/saikrishnapurandhar">Behance ↗</a><a href={linkedin}>LinkedIn ↗</a></div>
+    </div></section>
+    <section id="experience"><h2>Experience<em>.</em></h2>
+      {career.map(([date,company,role,summary])=><div className="position" key={company}>
+        <time>{date}</time><div><h3>{company}</h3>{role}</div><p>{summary}</p>
+      </div>)}
+    </section>
+    <section id="contact"><div className="meta"><b/> Contact</div><h2>Let’s talk<em>.</em></h2>
+      <a href="mailto:saikrishnapurandhar@gmail.com">saikrishnapurandhar@gmail.com ↗</a></section>
+    <footer>© 2026 Sai Krishna Purandhar<a href="#top">Back to top ↑</a></footer>
+  </main>
+}
+

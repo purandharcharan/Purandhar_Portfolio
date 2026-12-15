@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flux — Sculpture review</title>
+<style>
+body{max-width:1080px;margin:auto;padding:4vw;background:#faf9f4;color:#181916;font:16px Arial}
+h1{font:500 clamp(50px,8vw,105px)/1 Arial;letter-spacing:-.08em;margin:40px 0 20px}
+header,figcaption{display:flex;justify-content:space-between;padding:16px 0;border-top:1px solid #ccc}
+a{color:#314fff}figure{margin:0 0 28px}img,canvas{display:block;width:100%;border-radius:14px}
+#angles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:16px}
+#best,#live{max-width:880px;margin:auto auto 44px}canvas{aspect-ratio:1;cursor:grab}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="./scene.js"></script>
+<header>Purandhar Charan &nbsp; / &nbsp; Sculpture study <a href="./">Portfolio ↗</a></header>
+<h1>Flux<span style="color:#314fff">.</span></h1>
+<p>Cobalt enamel on travertine &nbsp; · &nbsp; <a href="#live">Orbit the sculpture ↓</a></p>
+<figure><figcaption>Lighting reference <a href="https://polyhaven.com/a/studio_small_08">Studio Small 08 / Poly Haven ↗</a></figcaption><img id="reference" alt="Studio panorama"></figure>
+<figure id="best"><figcaption>01 &nbsp; Three-quarter view</figcaption><img alt="Flux"></figure>
+<div id="angles"></div>
+<figure id="live"><figcaption>07 &nbsp; Live study <span>Drag to orbit · Scroll to zoom</span></figcaption><canvas id="hero"></canvas></figure></html>
