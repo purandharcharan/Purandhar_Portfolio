@@ -26,6 +26,10 @@ const links=[
   "https://runtiva.com/",
   "https://apps.apple.com/us/app/runtiva-survivor-pools-dfs/id6760240978"
 ]
+const gallerySlugs=['myinternship','myresource','myuniversity','young-brain']
+function CaseLink({slug,name}){
+  return <a className="caseLink" aria-label={'Case study for '+name} href={sitePath('/case-study/'+slug+'/')}>Case study &#8594;</a>
+}
 export default function Home(){
   const holder=useRef(null)
   useEffect(()=>{
@@ -39,7 +43,7 @@ export default function Home(){
         <canvas id="stage" aria-label="Flux, a continuous blue enamel ribbon on travertine"/>
         <header>
           <a className="brand" href="#top"><span className="mark" aria-hidden="true">{Array.from({length:8},(_,i)=><i key={i} style={{transform:'rotate('+i*22.5+'deg)'}}/>)}</span>Sai Krishna Purandhar</a>
-          <nav><a href="#work">Work</a><a href={sitePath('/resume/')}>RESUME</a><a href="#about">About</a><a className="git" href="#contact">Get in touch ↓</a></nav>
+          <nav><a href="#work">Work</a><a href={sitePath('/resume/')}>Resume</a><a href="#about">About</a><a className="git" href="#contact">Get in touch ↓</a></nav>
         </header>
         {beats.map(({lines,side,label},i)=><div className={'copy '+side} key={label}>
           <div className="meta"><b/> {label}</div>
@@ -59,7 +63,7 @@ export default function Home(){
         <div className="shots">{['Contest selection','Private league chat','Inviting friends to a pool','Survivor pool standings'].map((alt,i)=><img key={alt} src={sitePath('/projects/')+'runtiva-'+i+'.jpg'} alt={alt} width="600" height="1300" loading="lazy"/>)}</div>
         <div className="featureCopy">
           <div><div className="meta"><b/> BigTapp Analytics · Fantasy sports</div><h3>Runtiva</h3>
-          <div className="actions"><a href={links[5]}>Live website ↗</a><a href={links[6]}>App Store ↗</a></div></div>
+          <div className="actions"><CaseLink slug="runtiva" name="Runtiva"/><a href={links[5]}>Live website ↗</a><a href={links[6]}>App Store ↗</a></div></div>
           <div><p>I led UI/UX design for Runtiva’s US fantasy sports platform, from picking a contest and building a team to following live rankings.</p>
           <p>I also designed account verification, deposits and withdrawals, including the screens that explain when a transaction is pending or needs another step.</p></div>
         </div>
@@ -73,14 +77,16 @@ export default function Home(){
             <h3>{name}<span aria-hidden="true">↗</span></h3>
           </a>
           <p>{description}</p>
+          <CaseLink slug={gallerySlugs[i]} name={name}/>
 
         </article>)}</div>
-      <div className="archive"><h3>More projects</h3>
-        <a href={links[4]}>MidCareer <span>Mobile app &amp; web design ↗</span></a>
+      <div className="archive" id="more-projects"><h3>More projects</h3>
+        <a href={links[4]}>MidCareer <span>Mobile app &amp; web design &#8599;</span></a>
+        <div>PepsiCo <span>Dashboard design</span></div>
         <div>Nagarjuna Steels <span>Customer relationship management</span></div>
         <div>Fanversa <span>Fantasy team selection</span></div>
-        <div>Freelancer finance app <span>Internshala · UI/UX coursework</span></div>
-        <div>Student accommodation <span>Internshala · Web coursework</span></div>
+        <div>Freelancer finance app <span>Internshala &middot; UI/UX coursework</span></div>
+        <div>Student accommodation <span>Internshala &middot; Web coursework</span></div>
         <a href={linkedin}>LinkedIn <span>Project history ↗</span></a>
       </div>
     </section>
