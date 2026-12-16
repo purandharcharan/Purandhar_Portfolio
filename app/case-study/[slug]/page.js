@@ -1,3 +1,6 @@
+import {Screens,runtivaSections} from './Runtiva'
+import ThemeToggle from '../../ThemeToggle'
+import PlayLink from '../../PlayLink'
 import {notFound} from 'next/navigation'
 import {studies as drafts,references} from '../../studies'
 import {sitePath} from '../../path'
@@ -13,7 +16,7 @@ export async function generateMetadata({params}){
 }
 const headings=["Stories worth telling about","My design approach","Challenges","Design process","User research results and findings","Insights","Design goal","Process","Competitor analysis","Bucketing user journey","Definition of features","User flow","Usability study","Low fidelity","Rejected design","Selected design","Final version of fidelity design","Impact created"]
 function Visual({p,final=false}){
-  if(p.slug==='runtiva')return <div className="shots">{['Contest lobby','League chat','Pool invitation','Standings'].map((alt,i)=><img key={alt} src={sitePath('/projects/runtiva-'+i+'.jpg')} alt={alt}/>)}</div>
+  if(p.slug==='runtiva')return <Screens ids={[0,7,15,31]} hero/>
   if(p.image)return <figure className="productShot"><img src={sitePath('/projects/'+p.image+'.jpg')} alt={p.name+' public website'}/></figure>
   if(final)return <p>The flow above is illustrative. Original high-fidelity screens are not included.</p>
   return <figure className="concept"><figcaption>Illustrative layout · {p.feature}</figcaption>
@@ -28,7 +31,7 @@ export default async function Study({params}){
  const p=studies[index],next=studies[(index+1)%studies.length]
  const [benchmark,source,comparison]=references[p.ref]
  const home=sitePath('/'),num=n=>String(n).padStart(2,'0')
- const content=[
+ const content=p.slug==='runtiva'?runtivaSections(benchmark,source,comparison):[
  p.context,
  p.insight+' The key decision is where to introduce '+p.feature.toLowerCase()+'.',
  p.challenge,p.process,
@@ -45,11 +48,11 @@ export default async function Study({params}){
  <><strong>Alternative for comparison</strong><p>{p.alternative}. This is a hypothetical comparison, not a documented rejection.</p></>,
  <><strong>Proposed direction</strong><p>{p.direction}</p></>,
  p.image?<><p>{p.evidence}</p><Visual p={p} final/></>:<Visual p={p} final/>,
- <><p>{p.slug==='runtiva'?'The product is available on the US App Store.':p.image?'The public website is available to explore.':p.role.includes('coursework')?'This was an Internshala course project.':'The documented scope covers '+p.role.toLowerCase()+'.'}</p><p>Next measure: {p.measure}. No measured change is claimed.</p></>
+ <><p>{p.image?'The public website is available to explore.':p.role.includes('coursework')?'This was an Internshala course project.':'The documented scope covers '+p.role.toLowerCase()+'.'}</p><p>Next measure: {p.measure}. No measured change is claimed.</p></>
  ]
  return <main className="study" style={{'--accent':p.color}}>
-  <nav className="studyNav"><a href={home+'#work'}>← Work</a><a href={sitePath('/resume/')}>Resume</a><a href={home+'#contact'}>Contact ↗</a></nav>
-  <div className="studyIntro"><div className="meta"><b/> Case study {num(index+1)}</div><h1>{p.title}</h1><p>{p.intro}</p></div>
+  <nav className="studyNav"><a href={home+'#work'}>← Work</a><a href={sitePath('/resume/')}>Resume</a><a href={home+'#contact'}>Contact ↗</a><ThemeToggle/></nav>
+  <div className="studyIntro"><div className="meta"><b/> Case study {num(index+1)}</div><h1>{p.title}</h1><p>{p.intro}</p><PlayLink slug={p.slug}/></div>
   <div className="ticker" aria-hidden="true">{[0,1,2].map(i=><span key={i}>{p.name} <em>✳</em> </span>)}</div>
   <Visual p={p}/>
   <nav className="chapters">{p.url&&<a href={p.url}>Website ↗</a>}<a href="#s1">Intro</a><a href="#s5">Research</a><a href="#s9">Define</a><a href="#s14">Design</a><a href="#s18">Impact</a></nav>

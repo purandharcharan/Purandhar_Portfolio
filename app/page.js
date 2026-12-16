@@ -1,4 +1,6 @@
 'use client'
+import ThemeToggle from './ThemeToggle'
+import PlayLink from './PlayLink'
 import {sitePath} from './path'
 
 import {useRef,useEffect} from 'react'
@@ -23,8 +25,7 @@ const links=[
   "https://myuniversity.co.ke/",
   "https://youngbrain.co.ke/",
   "https://midcareer.jp/",
-  "https://runtiva.com/",
-  "https://apps.apple.com/us/app/runtiva-survivor-pools-dfs/id6760240978"
+  "https://runtiva.com/"
 ]
 const gallerySlugs=['myinternship','myresource','myuniversity','young-brain']
 function CaseLink({slug,name}){
@@ -42,8 +43,8 @@ export default function Home(){
       <div className="screen">
         <canvas id="stage" aria-label="Flux, a continuous blue enamel ribbon on travertine"/>
         <header>
-          <a className="brand" href="#top"><span className="mark" aria-hidden="true">{Array.from({length:8},(_,i)=><i key={i} style={{transform:'rotate('+i*22.5+'deg)'}}/>)}</span>Sai Krishna Purandhar</a>
-          <nav><a href="#work">Work</a><a href={sitePath('/resume/')}>Resume</a><a href="#about">About</a><a className="git" href="#contact">Get in touch ↓</a></nav>
+          <a className="brand" href="#top"><img className="mark" src={sitePath('/monogram.svg')} alt="Sai Krishna Purandhar" width="320" height="210"/><img className="mark inverse" src={sitePath('/monogram-dark.svg')} alt="Sai Krishna Purandhar" width="320" height="210"/></a>
+          <nav><a href="#work">Work</a><a href={sitePath('/resume/')}>Resume</a><a href="#about">About</a><a className="git" href="#contact">Get in touch ↓</a><ThemeToggle/></nav>
         </header>
         {beats.map(({lines,side,label},i)=><div className={'copy '+side} key={label}>
           <div className="meta"><b/> {label}</div>
@@ -63,7 +64,7 @@ export default function Home(){
         <div className="shots">{['Contest selection','Private league chat','Inviting friends to a pool','Survivor pool standings'].map((alt,i)=><img key={alt} src={sitePath('/projects/')+'runtiva-'+i+'.jpg'} alt={alt} width="600" height="1300" loading="lazy"/>)}</div>
         <div className="featureCopy">
           <div><div className="meta"><b/> BigTapp Analytics · Fantasy sports</div><h3>Runtiva</h3>
-          <div className="actions"><CaseLink slug="runtiva" name="Runtiva"/><a href={links[5]}>Live website ↗</a><a href={links[6]}>App Store ↗</a></div></div>
+          <div className="actions"><CaseLink slug="runtiva" name="Runtiva"/><a href={links[5]}>Live website ↗</a><PlayLink slug="runtiva"/></div></div>
           <div><p>I led UI/UX design for Runtiva’s US fantasy sports platform, from picking a contest and building a team to following live rankings.</p>
           <p>I also designed account verification, deposits and withdrawals, including the screens that explain when a transaction is pending or needs another step.</p></div>
         </div>
@@ -71,13 +72,13 @@ export default function Home(){
       <div className="projects">{projects.map(([name,description,preview,color],i)=>
         <article key={name}>
           <a href={links[i]} target="_blank" rel="noopener noreferrer">
-            <div className="preview" style={{background:color}}>
+            <div className="preview" style={{background:color,'--tint':color}}>
               <img loading="lazy" width="1360" height="850" src={sitePath('/projects/')+''+preview+'.jpg'} alt={name+' website'}/>
             </div>
             <h3>{name}<span aria-hidden="true">↗</span></h3>
           </a>
           <p>{description}</p>
-          <CaseLink slug={gallerySlugs[i]} name={name}/>
+          <div className="actions"><CaseLink slug={gallerySlugs[i]} name={name}/><PlayLink slug={gallerySlugs[i]}/></div>
 
         </article>)}</div>
       <div className="archive" id="more-projects"><h3>More projects</h3>
@@ -91,7 +92,7 @@ export default function Home(){
       </div>
     </section>
     <section id="about"><h2>About<em>.</em></h2><div>
-      <p>I’m Sai Krishna Purandhar Penugonda, a UI/UX designer based in Hyderabad. Since 2021, I’ve designed mobile apps and websites for students, recruiters, sports fans and enterprise teams.</p>
+      <p>I’m Sai Krishna Purandhar Penugonda, a product designer based in Hyderabad. Since 2021, I’ve designed mobile apps and websites for students, recruiters, sports fans and enterprise teams.</p>
       <p className="bio">I start by mapping the decisions people need to make. Then I test wireframes and prototypes, build reusable components in Figma and work with developers to bring the design to life.</p>
       <p className="bio">I studied computer science at Sri Sarathi Institute of Engineering and Technology and trained in UI/UX design at DesignBoat in Bengaluru.</p>
       <div className="actions"><a href="https://www.behance.net/saikrishnapurandhar">Behance ↗</a><a href={linkedin}>LinkedIn ↗</a></div>

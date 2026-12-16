@@ -51,3 +51,15 @@ blockquote{margin:16px 0}
 .studyBody th{width:32%;overflow-wrap:anywhere}
 .journey{font-size:15px}
 }
+.rScreens,.rCards{margin-top:24px;display:grid;gap:16px}
+.rScreens{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.rScreens img,.rCards img{width:100%;height:auto;display:block;border-radius:12px}
+.rScreens a,.rCards a,.study>.shots a{min-width:0;cursor:zoom-in}
+.rScreens span,.rCards span,.studyBody .credits{display:block;font-size:14px;font-weight:500;line-height:1.5;letter-spacing:0;margin-top:10px;color:var(--muted)}
+.studyBody .credits{margin-top:24px}
+.studyBody .caseSource{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.studyBody section>div>blockquote{margin-top:20px}
+.study>.shots a img{display:block;width:100%;height:auto}
+@media(max-width:520px){.rScreens{gap:12px}.rScreens span{font-size:12px}}
+
+.journeyDetails h3{font-size:clamp(24px,2.2vw,38px);letter-spacing:-.045em;line-height:1.15;margin:2em 0 .6em}

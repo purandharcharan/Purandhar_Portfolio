@@ -127,8 +127,10 @@ function paint(){
   parts.studio.position.z=turntable.position.z
   key.target.position.copy(turntable.position)
   key.position.copy(source).multiplyScalar(10).add(turntable.position)
-  paper.value.set(a.color).lerp(new T.Color(b.color),ease)
-  bounce.value.copy(paper.value).lerp(new T.Color(1,1,1),.48)
+  const dark=document.documentElement.dataset.theme==='dark'
+  const palette=dark?'dark':'color'
+  paper.value.set(a[palette]).lerp(new T.Color(b[palette]),ease)
+  bounce.value.copy(paper.value).lerp(new T.Color(1,1,1),dark ? .82 : .48)
   scene.background.copy(paper.value)
   screen.style.backgroundColor=paper.value.getStyle()
   copies.forEach((el,i)=>{el.style.opacity=i===index?opacity:0})
@@ -139,6 +141,7 @@ function paint(){
 }
 function schedule(){if(!raf)raf=requestAnimationFrame(paint)}
 window.addEventListener('scroll',schedule,{passive:true,signal})
+window.addEventListener('portfolio-theme',()=>{last=-1;paint()},{signal})
 const observer=new ResizeObserver(resize)
 observer.observe(screen)
 resize()
