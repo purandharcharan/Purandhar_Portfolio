@@ -49,6 +49,7 @@ export default function Home(){
         {beats.map(({lines,side,label},i)=><div className={'copy '+side} key={label}>
           <div className="meta"><b/> {label}</div>
           <h1>{lines[0]}<br/>{lines[1]}<em>.</em></h1>
+          {i===0&&<p className="heroIntro">I evolve where design meets technology.<br/>I design products, explore technology, build ideas, and research how people interact with a Digital Product.</p>}
         </div>)}
         <div className="rail">
           <a href="#work"><span>↓</span> Explore work</a>
@@ -56,6 +57,27 @@ export default function Home(){
           <small>Hyderabad &nbsp; / &nbsp; India</small>
         </div>
       </div>
+    </section>
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skils</h2>
+      <ul className="skillList">
+        <li className="tiltLeft" style={{'--x':'0%','--w':'14%','--y':'2.3cqw'}}>Figma</li>
+        <li className="solid" style={{'--x':'14%','--w':'21%'}}>User Research</li>
+        <li style={{'--x':'35.6%','--w':'19%'}}>Wireframing</li>
+        <li className="mono" style={{'--x':'55.2%','--w':'15.5%'}}>Prototyping</li>
+        <li style={{'--x':'71.3%','--w':'13%','--size':'2cqw'}}>User Flows</li>
+        <li className="tiltRight" style={{'--x':'83%','--w':'17%','--y':'-4.2cqw','--size':'2.1cqw'}}>Collaboration</li>
+        <li style={{'--x':'9.5%','--w':'5.7%','--y':'6.3cqw','--size':'.9cqw'}}>A/B Tests</li>
+        <li className="serif" style={{'--x':'15.8%','--w':'23%','--y':'6.3cqw'}}>Information Architecture</li>
+        <li className="solid" style={{'--x':'39.4%','--w':'21%','--y':'6.3cqw'}}>Design Systems</li>
+        <li style={{'--x':'61%','--w':'23%','--y':'6.3cqw'}}>Interaction Design</li>
+        <li style={{'--x':'3%','--w':'16%','--y':'12.6cqw'}}>Vibe Coding</li>
+        <li className="solid" style={{'--x':'19.6%','--w':'18%','--y':'12.6cqw'}}>Claude Code</li>
+        <li className="mono" style={{'--x':'38.2%','--w':'19%','--y':'12.6cqw'}}>Claude Terminal</li>
+        <li style={{'--x':'57.8%','--w':'27%','--y':'12.6cqw','--size':'2.15cqw'}}>Figma MCP Integration</li>
+        <li className="serif" style={{'--x':'85.4%','--w':'11%','--y':'13.4cqw'}}>GitLab</li>
+        <li className="amp" aria-hidden="true" style={{'--x':'85%','--w':'8.4%','--y':'4.4cqw'}}>&amp;</li>
+      </ul>
     </section>
     <section id="work">
       <div className="meta"><b/> Mobile app &amp; web design</div>
