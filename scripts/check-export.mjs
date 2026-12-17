@@ -8,7 +8,7 @@ function check(url) {
   const path='out'+decodeURIComponent(url.slice(base.length).split(/[?#]/)[0])
   assert(fs.existsSync(path.endsWith('/')?path+'index.html':path), 'Missing '+url)
 }
-for(const route of ['index.html','resume/index.html']){
+for(const route of ['index.html','about/index.html','resume/index.html']){
   const html=fs.readFileSync('out/'+route,'utf8')
   for(const [,url] of html.matchAll(/(?:src|href)="([^"]+)"/g)) check(url)
   assert(html.includes('Sai Krishna Purandhar'))

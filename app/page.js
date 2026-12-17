@@ -1,19 +1,11 @@
 'use client'
-import ThemeToggle from './ThemeToggle'
+import PortfolioHeader, {PortfolioFooter, behance, linkedin} from './PortfolioHeader'
 import PlayLink from './PlayLink'
 import {sitePath} from './path'
 
 import {useRef,useEffect} from 'react'
 import {beats,duration} from './story'
 
-const career=[
-  ['Oct 2024 – Present','BigTapp Analytics','UX Developer','I lead design for Runtiva across mobile, web and internal dashboards. I work with product and engineering teams to build reusable components for different sports and contest formats.'],
-  ['Mar – Sep 2024','Nexa Design','UX Strategist','I designed customer management, learning and HR tools. I also mentored over 80 UI/UX students and reviewed more than 50 student projects.'],
-  ['Nov 2022 – Mar 2024','ERP Tohama','UX Designer','As the sole designer on multiple projects for a team in Japan, I mapped enterprise workflows, prototyped screens and worked with developers through delivery.'],
-  ['Jun 2021 – Oct 2022','Zero Loss','UI/UX Designer','I organized educational content about nature and sustainability so learners could navigate topics more easily.']
-]
-const behance='https://www.behance.net/saikrishnapurandhar'
-const linkedin='https://www.linkedin.com/in/sai-krishna-purandhar/'
 const projects=[
   ['MyInternship','Internship search and application tracking','internship','#d7eafa'],
   ['MyResource','Recruitment tools for employers in Kenya','resource','#f8dbc0'],
@@ -40,13 +32,10 @@ export default function Home(){
     return ()=>controller.abort()
   },[])
   return <main>
+    <PortfolioHeader/>
     <section id="top" ref={holder} style={{height:(1+duration)*100+'svh'}}>
       <div className="screen">
         <canvas id="stage" aria-label="Flux, a continuous blue enamel ribbon on travertine"/>
-        <header>
-          <a className="brand" href="#top"><img className="mark" src={sitePath('/monogram.svg')} alt="Sai Krishna Purandhar" width="320" height="210"/><img className="mark inverse" src={sitePath('/monogram-dark.svg')} alt="Sai Krishna Purandhar" width="320" height="210"/></a>
-          <nav><a href="#work">Work</a><a href={sitePath('/resume/')}>Resume</a><a href="#about">About</a><a href={behance}>Behance ↗</a><a href={linkedin}>LinkedIn ↗</a><a className="git" href="#contact">Get in touch ↓</a><ThemeToggle/></nav>
-        </header>
         {beats.map(({lines,side,label},i)=><div className={'copy '+side} key={label}>
           <div className="meta"><b/> {label}</div>
           <h1>{lines[0]}<br/>{lines[1]}<em>.</em></h1>
@@ -114,20 +103,15 @@ export default function Home(){
         <a href={linkedin}>LinkedIn <span>Project history ↗</span></a>
       </div>
     </section>
-    <section id="about"><h2>About<em>.</em></h2><div>
-      <p>I’m Sai Krishna Purandhar Penugonda, a product designer based in Hyderabad. Since 2021, I’ve designed mobile apps and websites for students, recruiters, sports fans and enterprise teams.</p>
-      <p className="bio">I start by mapping the decisions people need to make. Then I test wireframes and prototypes, build reusable components in Figma and work with developers to bring the design to life.</p>
-      <p className="bio">I studied computer science at Sri Sarathi Institute of Engineering and Technology and trained in UI/UX design at DesignBoat in Bengaluru.</p>
-      <div className="actions"><a href={behance}>Behance ↗</a><a href={linkedin}>LinkedIn ↗</a></div>
-    </div></section>
-    <section id="experience"><h2>Experience<em>.</em></h2>
-      {career.map(([date,company,role,summary])=><div className="position" key={company}>
-        <time>{date}</time><div><h3>{company}</h3>{role}</div><p>{summary}</p>
-      </div>)}
+    <section id="about" className="aboutSummary">
+      <h2>About<em>.</em></h2>
+      <div>
+        <p>I’m Sai Krishna Purandhar Penugonda, a product designer based in Hyderabad. Since 2021, I’ve designed mobile apps, websites and web apps. I also mentor students in UI/UX design.</p>
+        <p className="bio">I studied computer science at Sri Sarathi Institute of Engineering and Technology and got trained in UI/UX design at DesignBoat in Bengaluru.</p>
+        <div className="actions"><a href={sitePath('/about/')}>More about me →</a><a href={behance}>Behance ↗</a><a href={linkedin}>LinkedIn ↗</a></div>
+      </div>
     </section>
-    <section id="contact"><div className="meta"><b/> Contact</div><h2>Let’s talk<em>.</em></h2>
-      <a href="mailto:saikrishnapurandhar@gmail.com">saikrishnapurandhar@gmail.com ↗</a></section>
-    <footer>© 2026 Sai Krishna Purandhar<a href="#top">Back to top ↑</a></footer>
+    <PortfolioFooter/>
   </main>
 }
 
