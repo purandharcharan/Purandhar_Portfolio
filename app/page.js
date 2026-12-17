@@ -12,6 +12,7 @@ const career=[
   ['Nov 2022 – Mar 2024','ERP Tohama','UX Designer','As the sole designer on multiple projects for a team in Japan, I mapped enterprise workflows, prototyped screens and worked with developers through delivery.'],
   ['Jun 2021 – Oct 2022','Zero Loss','UI/UX Designer','I organized educational content about nature and sustainability so learners could navigate topics more easily.']
 ]
+const behance='https://www.behance.net/saikrishnapurandhar'
 const linkedin='https://www.linkedin.com/in/sai-krishna-purandhar/'
 const projects=[
   ['MyInternship','Internship search and application tracking','internship','#d7eafa'],
@@ -44,7 +45,7 @@ export default function Home(){
         <canvas id="stage" aria-label="Flux, a continuous blue enamel ribbon on travertine"/>
         <header>
           <a className="brand" href="#top"><img className="mark" src={sitePath('/monogram.svg')} alt="Sai Krishna Purandhar" width="320" height="210"/><img className="mark inverse" src={sitePath('/monogram-dark.svg')} alt="Sai Krishna Purandhar" width="320" height="210"/></a>
-          <nav><a href="#work">Work</a><a href={sitePath('/resume/')}>Resume</a><a href="#about">About</a><a className="git" href="#contact">Get in touch ↓</a><ThemeToggle/></nav>
+          <nav><a href="#work">Work</a><a href={sitePath('/resume/')}>Resume</a><a href="#about">About</a><a href={behance}>Behance ↗</a><a href={linkedin}>LinkedIn ↗</a><a className="git" href="#contact">Get in touch ↓</a><ThemeToggle/></nav>
         </header>
         {beats.map(({lines,side,label},i)=><div className={'copy '+side} key={label}>
           <div className="meta"><b/> {label}</div>
@@ -117,7 +118,7 @@ export default function Home(){
       <p>I’m Sai Krishna Purandhar Penugonda, a product designer based in Hyderabad. Since 2021, I’ve designed mobile apps and websites for students, recruiters, sports fans and enterprise teams.</p>
       <p className="bio">I start by mapping the decisions people need to make. Then I test wireframes and prototypes, build reusable components in Figma and work with developers to bring the design to life.</p>
       <p className="bio">I studied computer science at Sri Sarathi Institute of Engineering and Technology and trained in UI/UX design at DesignBoat in Bengaluru.</p>
-      <div className="actions"><a href="https://www.behance.net/saikrishnapurandhar">Behance ↗</a><a href={linkedin}>LinkedIn ↗</a></div>
+      <div className="actions"><a href={behance}>Behance ↗</a><a href={linkedin}>LinkedIn ↗</a></div>
     </div></section>
     <section id="experience"><h2>Experience<em>.</em></h2>
       {career.map(([date,company,role,summary])=><div className="position" key={company}>

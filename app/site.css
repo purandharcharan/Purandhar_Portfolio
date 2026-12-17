@@ -198,3 +198,12 @@ h1{font-size:min(8.6vw,16.5svh)}
 @media(min-width:781px) and (max-width:1200px){
   .skillList li:nth-child(7){font-size:11px;white-space:normal;text-align:center;line-height:1.1;padding:0 .6cqw}
 }
+
+.screen header nav{gap:clamp(10px,2vw,34px);white-space:nowrap}
+@media(max-width:640px){
+ .screen header nav{display:grid;grid-template-columns:repeat(3,auto);gap:4px 3vw;justify-items:center}
+}
+@media(min-width:741px) and (max-width:900px){
+ .screen header nav{gap:10px;font-size:13px}
+ .screen header .git{padding:8px 10px}
+}
