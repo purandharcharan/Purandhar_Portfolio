@@ -1,0 +1,756 @@
+<div class="wrap hero">
+  <figure class="shot">
+    <img src="/projects/young-brain/study/screen-01.webp" alt="YoungBrain screens: the My University job lane with status tiles, the public job list, the student dashboard and chat" width="1740" height="767">
+    <figcaption>My University lane · Public jobs · Dashboard · Chat</figcaption>
+  </figure>
+
+  <div class="meta">
+    <div><h4>Company</h4><p><strong>ERP TOHAMA</strong><br>Tokyo-based developer of the YoungBrain student app</p></div>
+    <div><h4>Timeline</h4><p><strong>Internship</strong><br>Version 1.0 released in October 2025</p></div>
+    <div><h4>Role</h4><p><strong>Lead Designer</strong><br>I led the design of the student app, from user flows to high-fidelity screens for mobile and web.</p></div>
+    <div><h4>Platforms</h4><p><strong>iOS, Android and web</strong><br>Students sign in on either</p></div>
+  </div>
+</div>
+
+<nav class="snav" aria-label="Case study sections">
+  <div class="wrap">
+    <a href="https://youngbrain.co.ke/">Website ↗</a>
+    <a href="#introduction">Introduction</a>
+    <a href="#research">Research</a>
+    <a href="#define">Define</a>
+    <a href="#decisions">Decisions</a>
+    <a href="#final-design">Final design</a>
+    <a class="cta" href="https://apps.apple.com/ke/app/youngbrain-kenya/id6748624248" target="_blank" rel="noopener">App Store ↗</a>
+  </div>
+</nav>
+
+<!-- QUICK OVERVIEW -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div><div class="label">Quick overview</div></div>
+      <div>
+        <p class="lead">YoungBrain is the student app in ERP TOHAMA’s recruitment ecosystem, made for final-year students and new graduates in Kenya. Students find jobs and career seminars, apply, track every stage, book their university’s career counsellors and chat with universities, companies and other job hunters. Companies on the other side review them in MyResource.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section id="introduction">
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Introduction</div>
+      <h2>Stories worth telling about</h2>
+    </div>
+    <div>
+      <p>YoungBrain connects Kenyan students and graduates with verified employers. It works for every student, and when a university is connected, students also get its career office, counsellors and campus-only opportunities. Employers are verified through MyResource, and they see a student’s profile only when that student applies.</p>
+      <p>The need is real. Kenyan graduates wait 11.6 months on average for their first job, according to the Commission for University Education (<a href="https://nation.africa/kenya/news/education/report-why-kenyan-graduates-struggle-to-find-employment-5597362" target="_blank" rel="noopener">Nation</a>). At the same time, fake job ads that ask for “processing fees” keep targeting job seekers, and public bodies regularly warn applicants that real recruitment never charges a fee (<a href="https://peopledaily.digital/news/kenya-ports-authority-warns-job-seekers-over-rising-recruitment-scams/amp" target="_blank" rel="noopener">People Daily</a>).</p>
+      <p>So YoungBrain had to do two jobs at once: make opportunities easy to find and track, and make students feel safe applying. My job was to design both into one app.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 01 CHALLENGE -->
+<section>
+  <div class="wrap">
+    <div class="label">Challenge <span>(01)</span></div>
+    <div class="grid-2" style="margin-top:8px">
+      <div>
+        <h3 style="margin-top:0">What was the problem?</h3>
+        <ul>
+          <li>Students find jobs on general job boards and social media, where it’s hard to tell a real employer from a scam.</li>
+          <li>Career seminars, applications and interview requests arrive from different places, so students lose track of what needs a reply.</li>
+          <li>University support, like counsellors and campus-only jobs, sits apart from where students actually look for work.</li>
+          <li>Job hunting is lonely: there’s no easy way to ask other students what worked.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">What are we solving?</h3>
+        <ul>
+          <li>One app for seminars, jobs, applications and interviews, from verified employers only.</li>
+          <li>A clear status for every application, including requests from the university and from companies.</li>
+          <li>The student’s university inside the same app: counsellors, chat and campus-only lanes.</li>
+          <li>A place to talk to other job hunters.</li>
+          <li>The same functions on iOS, Android and the web.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Breakdown of the problem</h3>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h4>Find real opportunities</h4><p>Jobs and seminars from verified employers, with the facts that matter on every card.</p></div>
+      <div class="card"><div class="n">02</div><h4>Always know what’s next</h4><p>Every application, interview request and offer, by stage.</p></div>
+      <div class="card"><div class="n">03</div><h4>University in the loop</h4><p>Counsellors, campus-only jobs and chat, next to public opportunities.</p></div>
+      <div class="card"><div class="n">04</div><h4>Not alone</h4><p>Other job hunters a message away.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETITORS -->
+<section id="research">
+  <div class="wrap">
+    <div class="label">Competitive analysis</div>
+    <h2>Competitive landscape</h2>
+    <p class="muted" style="margin:14px 0 0;max-width:70ch">Career platforms Kenyan students use, compared with YoungBrain. “—” means the feature wasn’t found on the pages checked in December 2026.</p>
+    <div class="tbl cmp">
+      <table>
+        <thead><tr><th>Platform</th><th>Opportunities</th><th>Application status</th><th>Seminars and check-in</th><th>University career office</th><th>Peer community</th><th>Trust</th></tr></thead>
+        <tbody>
+          <tr class="us"><td>YoungBrain<small>Student app, Kenya</small></td><td>Jobs and seminars, with public and university-only lanes</td><td>A tile per stage, from applied to company interview requests</td><td>Register in the app; Scan QR</td><td>Book counsellors and chat with staff</td><td>Job Hunting Friends chat</td><td>Employers verified through MyResource; profile shared only on applying</td></tr>
+          <tr><td>Fuzu<small>Career platform</small></td><td>Job matches and recommendations</td><td>Instant feedback on how a profile ranks</td><td>—</td><td>—</td><td>Community forum</td><td>Verified jobs in its youth programme</td></tr>
+          <tr><td>BrighterMonday<small>Job portal</small></td><td>Job listings, including internship and graduate roles</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Verified employers</td></tr>
+          <tr><td>LinkedIn<small>Professional network</small></td><td>Job posts, apply with a profile</td><td>—</td><td>—</td><td>—</td><td>Professional network</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="insight">
+      <div class="label">Key insight · a list of jobs, or a way in?</div>
+      <h3>Job platforms give students a list. Students also need their university, their peers and a reason to trust the employer.</h3>
+      <div class="split">
+        <div class="sp"><span class="pill a">Career platform</span><h4>Fuzu</h4><p>Job matches, career guidance, courses and a career coach, for job seekers of every level.</p></div>
+        <div class="sp"><span class="pill a">Job portal</span><h4>BrighterMonday</h4><p>A broad job board for Kenya that promises verified employers.</p></div>
+        <div class="sp"><span class="pill a">Network</span><h4>LinkedIn</h4><p>A global network where candidates apply with their profile.</p></div>
+        <div class="sp"><span class="pill s">Campus to career</span><h4>YoungBrain</h4><p>Seminars, jobs, the university’s career office and other students, around verified employers only.</p></div>
+      </div>
+      <p><b class="k">What it meant for YoungBrain</b> Design for students’ first steps into work: a familiar university context, peers to learn from, and employers they can trust.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><h4>The gap YoungBrain fills</h4><p>None of the platforms checked combines a university’s career office, seminar check-in and peer chat.</p></div>
+      <div class="card"><h4>What we took</h4><p>Search, filters and favourites from job boards, and career guidance as a standing feature.</p></div>
+      <div class="card"><h4>What we avoided</h4><p>Open profiles that any employer can browse. Employers see a profile only after a student applies.</p></div>
+    </div>
+    <p class="note">Sources: <a href="https://en.wikipedia.org/wiki/Fuzu" target="_blank" rel="noopener">Fuzu</a> · <a href="https://www.fuzu.com/programs" target="_blank" rel="noopener">Fuzu programmes</a> · <a href="https://www.brightermonday.co.ke/about?tab=contact" target="_blank" rel="noopener">BrighterMonday</a> · <a href="https://thekenyatimes.com/latest-kenya-times-news/7-popular-online-platforms-kenyans-can-find-employment-opportunities/" target="_blank" rel="noopener">The Kenya Times</a> · <a href="https://youngbrain.co.ke/" target="_blank" rel="noopener">YoungBrain</a></p>
+  </div>
+</section>
+
+<!-- PERSONAS -->
+<section>
+  <div class="wrap">
+    <div class="label">User persona</div>
+    <h2>Who YoungBrain is designed for</h2>
+    <p class="muted" style="margin-top:14px;max-width:70ch">A proto-persona built from the business requirements and public research on graduate employment in Kenya. The name and details are illustrative. University career office staff are the second audience.</p>
+    <article class="persona wide">
+      <div class="pcol">
+        <header>
+          <div class="av" aria-hidden="true">BO</div>
+          <div><h3>Brian Otieno</h3><p>22 · Final-year student · Nairobi · The careful job hunter</p></div>
+        </header>
+        <div class="ptags"><span>Graduates this year</span><span>Goes to campus seminars</span><span>Wary of fake job ads</span></div>
+        <blockquote>“Is this company real, and will anyone tell me where my application stands?”</blockquote>
+        <h4>YoungBrain gives him</h4>
+        <p>Jobs and seminars from verified employers, with positions, hires and deadlines on every card. A tile for every stage, his university’s counsellors and chat, friends who are job hunting too, and a dashboard of his own progress.</p>
+      </div>
+      <div class="pcol">
+        <h4>Goals</h4>
+        <ul><li>Land a first job before or soon after graduating</li><li>Apply only to employers he can trust</li><li>Get advice from his career office</li><li>See whether his effort is turning into interviews</li></ul>
+        <h4>Frustrations</h4>
+        <ul><li>Job ads that turn out to want a fee</li><li>Applications that disappear without a reply</li><li>Campus notices and job sites in different places</li><li>Not knowing how other students did it</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PAIN POINTS & EXPECTATIONS -->
+<section>
+  <div class="wrap">
+    <div class="label">Pain points &amp; expectations</div>
+    <h2>Where students get stuck, and what they expect instead</h2>
+    <div class="pe">
+      <div>
+        <h3>Pain points</h3>
+        <p><b>Trust</b> It’s hard to tell a real employer from a scam.</p>
+        <p><b>Scattered</b> Seminars, jobs and campus notices come through different channels.</p>
+        <p><b>Status</b> Applications go quiet, and interview requests get missed.</p>
+        <p><b>Comparing</b> Openings, hires and deadlines are buried in the listing.</p>
+        <p><b>University</b> Campus support sits apart from where students look for jobs.</p>
+        <p><b>Alone</b> No easy way to learn from other job hunters.</p>
+      </div>
+      <div>
+        <h3>Expectations</h3>
+        <p><b>Verified only</b> Every employer checked before they appear.</p>
+        <p><b>One place</b> Seminars, jobs and interviews in one app.</p>
+        <p><b>Status at a glance</b> A count for every stage.</p>
+        <p><b>Compare from the list</b> Openings, hires and deadline on the card.</p>
+        <p><b>My university</b> Its counsellors and campus-only jobs inside the app.</p>
+        <p><b>Peers</b> Other job hunters a message away.</p>
+        <p><b>Progress</b> A view of applications, interviews and offers over time.</p>
+      </div>
+    </div>
+    <p class="note">Drawn from the business requirements and public research on graduate employment and job scams in Kenya, not formal user interviews.</p>
+  </div>
+</section>
+
+<!-- FROM PAIN POINTS TO DESIGN -->
+<section>
+  <div class="wrap">
+    <div class="label">Pain points → design</div>
+    <h2>From their pain points to the design</h2>
+    <div class="p2d">
+      <div class="p2d-head l">Where students get stuck</div>
+      <div></div>
+      <div class="p2d-head r">How the design solves it</div>
+
+      <div class="p2d-l"><span>Trust</span><p>It’s hard to tell a real employer from a scam</p></div>
+      <div class="p2d-arrow" aria-hidden="true"><i>→</i></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Verified employers only</b>, who see a profile only when the student applies</p></div>
+
+      <div class="p2d-l"><span>Status</span><p>Applications go quiet, and interview requests get missed</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>A tile per stage</b>, from applied jobs to company interview requests</p></div>
+
+      <div class="p2d-l"><span>Comparing</span><p>Openings, hires and deadlines are buried in the listing</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>A job card with hiring progress</b>: positions, hired so far, onboarding date and deadline</p></div>
+
+      <div class="p2d-l"><span>University</span><p>Campus support sits apart from job search</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Public and My University lanes</b> for jobs and seminars, plus the career office</p></div>
+
+      <div class="p2d-l"><span>Alone</span><p>No easy way to learn from other job hunters</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>A Job Hunting Friends chat</b> next to University and Company</p></div>
+
+      <div class="p2d-l"><span>Progress</span><p>No sense of whether effort turns into results</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>A personal dashboard</b> of applications, interviews attended and offers by month</p></div>
+    </div>
+    <p class="note">Notifications, the calendar and courses support the same needs but aren’t shown in this mapping.</p>
+  </div>
+</section>
+
+<!-- 02 PROCESS -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Design process <span>(02)</span></div>
+      <h2>A process gives each decision a reason</h2>
+      <p class="muted" style="margin-top:16px">Students, universities and companies share one journey, so every screen has to say whose move it is.</p>
+    </div>
+    <div>
+      <ol>
+        <li><strong>Understand</strong> — the business requirements and how YoungBrain connects to the company app, MyResource.</li>
+        <li><strong>Research</strong> — career platforms in Kenya and the trust problem created by job scams.</li>
+        <li><strong>Define</strong> — the persona, journey stages and launch priorities.</li>
+        <li><strong>Flows</strong> — every path from a seminar to an offer, for students with and without a connected university.</li>
+        <li><strong>Wireframes</strong> — lanes, status tiles, cards and chat.</li>
+        <li><strong>High fidelity</strong> — final screens for mobile and web, built from the components shared across the ecosystem’s student apps.</li>
+        <li><strong>Handoff and QA</strong> — specs and checks on the build.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 03 GOALS -->
+<section id="define">
+  <div class="wrap">
+    <div class="label">Design goals <span>(03)</span></div>
+    <h2>Five goals I used to judge every option</h2>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h4>Safe by default</h4><p>Only verified employers, and a profile shared only when the student applies.</p></div>
+      <div class="card"><div class="n">02</div><h4>Status at a glance</h4><p>A student can see what needs a reply without opening anything.</p></div>
+      <div class="card"><div class="n">03</div><h4>Every card carries the facts</h4><p>Openings, hires, place, onboarding date and deadline on the card.</p></div>
+      <div class="card"><div class="n">04</div><h4>University and peers in reach</h4><p>The career office and other job hunters one tap away.</p></div>
+      <div class="card"><div class="n">05</div><h4>The same everywhere</h4><p>iOS, Android and web offer the same functions, in the same structure.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">User journey map</div>
+        <h2>Six stages from sign-up to a first offer</h2>
+      </div>
+      <div><p>The success moment is a job offer. Each stage maps what the student does, thinks and feels, where it hurts, and what I designed for it.</p></div>
+    </div>
+    <div class="jmap-wrap">
+      <div class="jmap">
+        <div class="jl"></div><div class="jphase free">Explore</div><div class="jphase paid">Apply · land</div>
+        <div class="jl">Stage</div><div class="jh"><b>1</b>Register</div><div class="jh"><b>2</b>Discover</div><div class="jh"><b>3</b>Seminar</div><div class="jh"><b>4</b>Apply</div><div class="jh"><b>5</b>Interviews</div><div class="jh win"><b>6</b>Offer</div>
+        <div class="jl">Doing</div><div class="jc">Sign up on the app or the web</div><div class="jc">Browse public and university jobs</div><div class="jc">Register for a seminar, check in</div><div class="jc">Apply, ask the career office</div><div class="jc">Answer university and company requests</div><div class="jc">Receive and accept an offer</div>
+        <div class="jl">Thinking</div><div class="jc q">“Is this app safe?”</div><div class="jc q">“Are these companies real?”</div><div class="jc q">“Is this worth my afternoon?”</div><div class="jc q">“Will anyone see my application?”</div><div class="jc q">“Who asked for this interview?”</div><div class="jc q">“I did it.”</div>
+        <div class="jl">Feeling</div><div class="jemo"><svg viewBox="0 0 600 120" role="img" aria-label="Expected emotion across the six stages: wary, curious, interested, anxious, nervous, then proud"><line x1="0" y1="60" x2="600" y2="60" stroke="#2C2850" stroke-dasharray="4 4"/><polyline points="50,70 150,44 250,40 350,84 450,78 550,20" fill="none" stroke="#6A6690" stroke-width="1.5"/><circle cx="50" cy="70" r="7" fill="#FFA24A"/><circle cx="150" cy="44" r="7" fill="#8E83FF"/><circle cx="250" cy="40" r="7" fill="#8E83FF"/><circle cx="350" cy="84" r="7" fill="#FFA24A"/><circle cx="450" cy="78" r="7" fill="#FFA24A"/><circle cx="550" cy="20" r="8" fill="#8E83FF"/><g font-family="Inter,sans-serif" font-size="12" fill="#ABA8C8" text-anchor="middle"><text x="50" y="95">Wary</text><text x="150" y="69">Curious</text><text x="250" y="65">Interested</text><text x="350" y="109">Anxious</text><text x="450" y="103">Nervous</text><text x="550" y="45">Proud</text></g></svg></div>
+        <div class="jl">Touchpoints</div><div class="jc m">App or web sign-up, profile</div><div class="jc m">Job tab, filters, favourites</div><div class="jc m">Seminar tab, Scan QR</div><div class="jc m">Job details, career office</div><div class="jc m">Status tiles, calendar, chat</div><div class="jc m">Notifications, dashboard</div>
+        <div class="jl">Pain points</div><div class="jc pain">Fear of sharing data with strangers</div><div class="jc pain">Scam ads mixed with real ones</div><div class="jc pain">Paper sign-in sheets</div><div class="jc pain">Applications that go quiet</div><div class="jc pain">Requests from two sides, easy to miss</div><div class="jc pain">No sense of progress before the offer</div>
+        <div class="jl">Design response</div><div class="jc fix">Profile shared only on applying</div><div class="jc fix">Verified employers; hiring progress on cards</div><div class="jc fix">Seminar registration and QR check-in</div><div class="jc fix">A tile per stage, with counts</div><div class="jc fix">Internal and company requests apart</div><div class="jc fix">Dashboard of applied, interviews and offers</div>
+      </div>
+    </div>
+    <p class="note">Emotions are expected, not measured: the map is a hypothesis built from public research and the business requirements. Scroll sideways on a phone.</p>
+  </div>
+</section>
+
+<!-- INFORMATION ARCHITECTURE -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Information architecture</div>
+        <h2>Seminar and Job first, everything else one tap away</h2>
+      </div>
+      <div><p>Seminar and Job each split into Public and My University. The centre button opens a sheet with the dashboard, news, career office, courses, favourites and QR scanning. Chat and notifications stay in the header on every tab.</p></div>
+    </div>
+    <div class="flow ia" style="margin-top:32px"><svg viewBox="0 0 1080 480" role="img" aria-label="YoungBrain information architecture: Seminar, Job, a centre menu, Calendar and Profile, with chat and notifications in the header" font-family="Inter, sans-serif">
+      <text x="24" y="32" font-family="Manrope,Inter,sans-serif" font-size="17" font-weight="700" fill="#ECEBF7">Five tabs, with chat and notifications one tap away on every screen</text>
+      <rect x="390" y="56" width="300" height="44" rx="10" fill="#1D1A3A" stroke="#2C2850"/><text x="540" y="83" text-anchor="middle" font-size="14" fill="#ECEBF7">Header · Chat · Notifications</text>
+      <g stroke="#6A6690" stroke-width="1.25" fill="none"><path d="M540 100V130M120 130H960M120 130V156M330 130V156M540 130V156M750 130V156M960 130V156"/></g>
+      <g font-size="15" font-weight="700" text-anchor="middle">
+        <rect x="30" y="156" width="180" height="48" rx="10" fill="#1D1A3A" stroke="#8E83FF"/><text x="120" y="186" fill="#ECEBF7">Seminar</text>
+        <rect x="240" y="156" width="180" height="48" rx="10" fill="#1D1A3A" stroke="#8E83FF"/><text x="330" y="186" fill="#ECEBF7">Job</text>
+        <rect x="450" y="156" width="180" height="48" rx="24" fill="rgba(142,131,255,.16)" stroke="#8E83FF" stroke-width="2"/><text x="540" y="186" fill="#ECEBF7">Centre menu</text>
+        <rect x="660" y="156" width="180" height="48" rx="10" fill="#1D1A3A" stroke="#8E83FF"/><text x="750" y="186" fill="#ECEBF7">Calendar</text>
+        <rect x="870" y="156" width="180" height="48" rx="10" fill="#1D1A3A" stroke="#8E83FF"/><text x="960" y="186" fill="#ECEBF7">Profile</text>
+      </g>
+      <g font-size="13" fill="#ABA8C8" text-anchor="middle">
+        <g fill="#15132C" stroke="#2C2850"><rect x="40" y="230" width="160" height="40" rx="8"/><rect x="40" y="280" width="160" height="40" rx="8"/><rect x="40" y="330" width="160" height="40" rx="8"/>
+        <rect x="250" y="230" width="160" height="40" rx="8"/><rect x="250" y="280" width="160" height="40" rx="8"/><rect x="250" y="330" width="160" height="40" rx="8"/><rect x="250" y="380" width="160" height="40" rx="8"/>
+        <rect x="460" y="230" width="160" height="40" rx="8"/><rect x="460" y="280" width="160" height="40" rx="8"/><rect x="460" y="330" width="160" height="40" rx="8"/>
+        <rect x="670" y="230" width="160" height="40" rx="8"/>
+        <rect x="880" y="230" width="160" height="40" rx="8"/></g>
+        <text x="120" y="255">Public</text><text x="120" y="305">My University</text><text x="120" y="355">Applied seminars</text>
+        <text x="330" y="255">Public · all jobs</text><text x="330" y="305">My University</text><text x="330" y="355">Status tiles</text><text x="330" y="405">Job details · apply</text>
+        <text x="540" y="255">Dashboard · News</text><text x="540" y="305">Career Office · Course</text><text x="540" y="355">Favorites · Scan QR</text>
+        <text x="750" y="255">Interviews and seminars</text>
+        <text x="960" y="255">Profile</text>
+      </g>
+      <text x="24" y="460" font-size="12" fill="#ABA8C8">My University lanes and the career office are fullest for students whose university is connected.</text>
+    </svg></div>
+    <p class="note">Chat has three tabs: University, Company and Job Hunting Friends.</p>
+  </div>
+</section>
+
+<!-- 04 USER FLOW -->
+<section>
+  <div class="wrap">
+    <div class="label">User flow <span>(04)</span></div>
+    <h2>Structuring the path from seminar to offer</h2>
+    <p class="muted" style="margin:14px 0 28px;max-width:60ch">I mapped the flow before designing screens, so every branch had a screen and none ended in a dead end.</p>
+    <div class="flow">
+      <svg viewBox="0 0 760 370" role="img" aria-label="A seminar can lead into an application; interview requests can come from the university or the company, and both lead to the offer" font-family="Inter, sans-serif" font-size="13">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6A6690"/></marker></defs>
+        <text x="20" y="26" font-family="Manrope, sans-serif" font-size="16" font-weight="700" fill="#ECEBF7">Seminars lead into applications; two sides can ask for interviews</text>
+        <text x="20" y="46" font-size="12" fill="#ABA8C8">Core flow for a student whose university is connected</text>
+        <g fill="none" stroke="#6A6690" stroke-width="1.25">
+          <path d="M178 90H202" marker-end="url(#ar)"/><path d="M358 90H382" marker-end="url(#ar)"/><path d="M538 90H562" marker-end="url(#ar)"/>
+          <path d="M640 114V160" marker-end="url(#ar)"/><path d="M460 114V160" marker-end="url(#ar)"/>
+          <path d="M640 208V246" marker-end="url(#ar)"/><path d="M460 208V246H560" marker-end="url(#ar)"/>
+          <path d="M562 270H254" marker-end="url(#ar)"/>
+        </g>
+        <g fill="#15132C" stroke="#463F6E" stroke-width="1.25">
+          <rect x="22" y="66" width="156" height="48" rx="8"/><rect x="202" y="66" width="156" height="48" rx="8"/><rect x="382" y="66" width="156" height="48" rx="8"/><rect x="562" y="66" width="156" height="48" rx="8"/>
+          <rect x="382" y="160" width="156" height="48" rx="8"/><rect x="562" y="160" width="156" height="48" rx="8"/>
+          <rect x="562" y="246" width="156" height="48" rx="8"/>
+        </g>
+        <rect x="72" y="246" width="180" height="48" rx="8" fill="rgba(142,131,255,.14)" stroke="#8E83FF" stroke-width="2"/>
+        <g fill="#ECEBF7" text-anchor="middle">
+          <text x="100" y="94">Seminar · check in</text><text x="280" y="94">Job list</text><text x="460" y="94">Details · apply</text><text x="640" y="94">Applied</text>
+          <text x="460" y="182">University</text><text x="460" y="198" font-size="11.5" fill="#ABA8C8">internal interview</text>
+          <text x="640" y="182">Company</text><text x="640" y="198" font-size="11.5" fill="#ABA8C8">interview request</text>
+          <text x="640" y="274">Result</text>
+          <text x="162" y="268">Job offer</text><text x="162" y="284" font-size="11.5" fill="#ABA8C8">counted on the dashboard</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- MOSCOW -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Definition of features</div>
+        <h2>Prioritising with MoSCoW</h2>
+      </div>
+      <div><p>The Must features cover the path from sign-up to an offer with verified employers. University features came next, because they depend on a connected university.</p></div>
+    </div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Priority</th><th>Features</th></tr></thead>
+        <tbody>
+          <tr><td>Must have</td><td>Sign-up and profile · Job search and filters · Apply · Status for every stage · Interview requests · Notifications · Verified employers only</td></tr>
+          <tr><td>Should have</td><td>Seminars and registration · My University lanes · Career office booking and chat · Company chat · Calendar</td></tr>
+          <tr><td>Could have</td><td>Dashboard · Job Hunting Friends chat · Favourites · Courses and news · Scan QR · Certifications</td></tr>
+          <tr><td>Won’t have (for now)</td><td>Profiles open to every employer · Paid listings for students</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 05 LOW-FI -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Low-fidelity wireframes <span>(05)</span></div>
+      <h2>Structure before style</h2>
+    </div>
+    <div>
+      <p>Wireframes settled the lanes, the status tiles and the job card before any colour. Where YoungBrain did the same job as the ecosystem’s other student app, it used the same layout, so both apps read alike and shared one set of components.</p>
+      <div class="ph"><b>Screens to add</b>Wireframes from the Figma file: Job tab, job card, dashboard</div>
+    </div>
+  </div>
+</section>
+
+<!-- ONBOARDING -->
+<section id="final-design">
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Onboarding</div>
+      <h2>Safe from the first screen</h2>
+      <p class="muted" style="margin-top:14px">Students control who sees their profile.</p>
+    </div>
+    <div>
+      <ul>
+        <li><strong>Sign up anywhere.</strong> Download the app or log in on the web.</li>
+        <li><strong>Browse first.</strong> Explore seminars, opportunities and companies before applying.</li>
+        <li><strong>Share on applying.</strong> Employers see a student’s profile only when the student applies.</li>
+        <li><strong>Report anything odd.</strong> Suspicious activity can be reported in the app, and a person reviews it.</li>
+        <li><strong>University connected?</strong> If so, the career office, counsellors and campus opportunities switch on.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <div class="wrap">
+    <div class="label">Features</div>
+    <h2>Six features across the student journey</h2>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(01)</span></div>
+        <h3>Job list and cards</h3>
+        <p>Students search by job ID or name and narrow with filters. Each card shows the company and industry, job ID, title and fields, onboarding date, place, number of positions, positions already hired and the entry deadline, with a favourite button and Details.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/young-brain/study/screen-02.webp" alt="Public job list: search by job ID or name, Filter, and job cards with onboarding date, place, positions, hired positions and entry deadline" width="822" height="1462" loading="lazy"><figcaption>Hiring progress on every card</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(02)</span></div>
+        <h3>Public and My University lanes</h3>
+        <p>The Job tab splits into Public and My University. In My University, a tile per stage shows a count: all jobs, applied jobs, internal interview requests, internal interviews, recommendations and company interview requests.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/young-brain/study/screen-03.webp" alt="Job tab with Public and My University lanes and status tiles with counts" width="822" height="1462" loading="lazy"><figcaption>A tile per stage, with a count</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(03)</span></div>
+        <h3>Personal dashboard</h3>
+        <p>The dashboard charts the student’s own progress: applied jobs, interviews attended and job offers by month, with a three-month filter, and a seminar dashboard with the overall count.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/young-brain/study/screen-04.webp" alt="Dashboard: applied jobs, interviews attended and job offers by month for three months, and a seminar dashboard" width="822" height="1462" loading="lazy"><figcaption>Effort, interviews and offers over time</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(04)</span></div>
+        <h3>Career office</h3>
+        <p>Students see their university’s counsellors, each with availability, a remote or onsite tag, faculty, place and an introduction, then Book Appointment or Profile Details.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/young-brain/study/screen-05.webp" alt="Career office: counsellor cards with availability, remote or onsite, faculty, place, About, Book Appointment and Profile Details" width="822" height="1462" loading="lazy"><figcaption>Availability before booking</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(05)</span></div>
+        <h3>Chat in three circles</h3>
+        <p>Chat has University, Company and Job Hunting Friends tabs. The university tab starts with the university itself, then its counsellors, with search and last-message times.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/young-brain/study/screen-06.webp" alt="Chat with University, Company and Job Hunting Friends tabs, showing the university and career counsellors" width="822" height="1462" loading="lazy"><figcaption>University, companies and friends</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(06)</span></div>
+        <h3>Seminars and the centre menu</h3>
+        <p>The Seminar tab has Public and My University lanes with tiles for all and applied seminars. The centre button opens a sheet with the dashboard, news, career office, courses, favourites and Scan QR.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/young-brain/study/screen-07.webp" alt="Seminar tab with Public and My University lanes behind an open menu sheet: Dashboard, News, Career Office, Course, Favorites and Scan QR" width="822" height="1462" loading="lazy"><figcaption>Seminars, and the rest in one sheet</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 USABILITY -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Usability study <span>(06)</span></div>
+      <h2>What I’d test with students</h2>
+    </div>
+    <div>
+      <p>These are the first tests I’d run with final-year students and career office staff, each tied to a design decision:</p>
+      <ul>
+        <li><strong>Spot the open roles.</strong> Can a student say how many positions are still open from the card alone? (decision 02)</li>
+        <li><strong>Who asked?</strong> Can a student tell a university interview request from a company one? (decision 03)</li>
+        <li><strong>Read the dashboard.</strong> Do students understand applied, interviews attended and offers, and does it motivate them? (decision 04)</li>
+        <li><strong>Trust check.</strong> Do students notice that employers are verified, and does that change whether they apply? (decision 01)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- KEY DECISIONS -->
+<section id="decisions">
+  <div class="wrap">
+    <div class="label">Key decisions, stage by stage</div>
+    <h2>Six decisions along the student journey</h2>
+    <p class="muted" style="margin:14px 0 0;max-width:70ch">The success moment is a student’s first job offer. Every decision below follows the same order: the problem, the option considered, the final solution and its trade-off.</p>
+
+    <ol class="stages">
+      <li><a href="#d-discover"><b>1</b>Discover</a></li>
+      <li><a href="#d-track"><b>2</b>Track</a></li>
+      <li><a href="#d-connect"><b>3</b>Connect</a></li>
+      <li><a href="#d-system"><b>∞</b>Across the app</a></li>
+    </ol>
+
+    <article class="decision" id="d-discover">
+      <div class="dstage">Stage 1 · Discover · Decision 01</div>
+      <h3>Public and My University lanes</h3>
+      <p><b class="k">Problem</b> Some jobs and seminars are open to everyone; others come through the student’s own university, often with its support. In one list, students can’t tell which is which.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>One list with a “university only” badge on some cards. Fewer tabs, but the badge is easy to miss and campus opportunities get buried.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Public and My University tabs on both the Job and Seminar screens, so campus opportunities have their own space, with university stages tracked separately.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> Students whose university isn’t connected see a thinner My University lane than their friends.</p>
+      <div class="phones narrow">
+        <figure class="ph-img"><span class="pill s">Public</span><img src="/projects/young-brain/study/screen-02.webp" alt="Public job list" width="822" height="1462" loading="lazy"><figcaption>Open to every student</figcaption></figure>
+        <figure class="ph-img"><span class="pill s">My University</span><img src="/projects/young-brain/study/screen-03.webp" alt="My University lane with status tiles" width="822" height="1462" loading="lazy"><figcaption>Through the student’s university</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision">
+      <div class="dstage">Stage 1 · Discover · Decision 02</div>
+      <h3>Hiring progress on the job card</h3>
+      <p><b class="k">Problem</b> A student deciding where to apply wants to know if a role is still realistically open, and when it starts. Most listings only show a deadline.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>A card with the title, company and deadline. Compact, but students can’t see how many places remain.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A card with the number of positions and positions already hired, plus onboarding date, place and entry deadline. A role with 20 places and 12 hired tells its own story.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> A nearly full role may discourage some students from applying; the numbers are honest instead of a countdown.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Job card</span><img src="/projects/young-brain/study/screen-08.webp" alt="Close-up of a job card: company, industry, job ID, title, fields, onboarding date, Nairobi, number of positions 20, hired positions 12 and entry deadline" width="750" height="448" loading="lazy"><figcaption>Positions and hires next to the deadline</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision" id="d-track">
+      <div class="dstage">Stage 2 · Track · Decision 03</div>
+      <h3>University and company requests, kept apart</h3>
+      <p><b class="k">Problem</b> A student can be asked to interview by their university (an internal interview) or by a company. Mixed together, they’re easy to confuse.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>One “Interviews” list with a label for who asked. Shorter, but students have to read every row.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A tile per stage with a count: all jobs, applied jobs, internal interview requests, internal interviews, recommendations and company interview requests.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> Six tiles take height, so later stages sit below the fold on small phones.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Status tiles</span><img src="/projects/young-brain/study/screen-09.webp" alt="Close-up of the Public and My University tabs and the status tiles: all jobs, applied jobs, internal interview requests, internal interviews, recommendations and company interview requests" width="762" height="862" loading="lazy"><figcaption>Who asked is the first thing you read</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision">
+      <div class="dstage">Stage 2 · Track · Decision 04</div>
+      <h3>A dashboard of the student’s own progress</h3>
+      <p><b class="k">Problem</b> Job hunting can feel like nothing is happening. Students need to see whether applications are turning into interviews and offers.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>A list of past applications. Complete, but it shows activity, not progress.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A stacked chart of applied jobs, interviews attended and job offers per month, with a three-month filter, and a seminar dashboard below.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> Low numbers can be discouraging, so seminars sit alongside jobs to show other kinds of progress.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Dashboard</span><img src="/projects/young-brain/study/screen-10.webp" alt="Close-up of the job dashboard: applied jobs, interviews attended and job offers for June, July and August, with a three-month filter" width="770" height="640" loading="lazy"><figcaption>Applied → interviews → offers</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision" id="d-connect">
+      <div class="dstage">Stage 3 · Connect · Decision 05</div>
+      <h3>A chat tab for job-hunting friends</h3>
+      <p><b class="k">Problem</b> Students learn a lot from each other: which seminars were useful, how an interview went. Without a place for that, they leave the app to talk.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>Chat with the university and companies only. Simpler to moderate, but peer support happens elsewhere.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Three tabs: University, Company and Job Hunting Friends, so each kind of conversation has its own place.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> Peer chat needs moderation, which is why anything suspicious can be reported and reviewed by a person.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Chat</span><img src="/projects/young-brain/study/screen-11.webp" alt="Close-up of chat tabs University, Company and Job Hunting Friends, with the university and counsellors" width="822" height="484" loading="lazy"><figcaption>Three circles, three tabs</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision" id="d-system">
+      <div class="dstage">Across the app · Decision 06</div>
+      <h3>Two main tabs, one menu sheet</h3>
+      <p><b class="k">Problem</b> The app covers seminars, jobs, a calendar, a profile, a dashboard, news, the career office, courses, favourites and QR scanning. That’s too much for a five-item tab bar.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>A dashboard as the home tab, with everything else in a side drawer. Common, but seminars and jobs would sit a level down.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Seminar, Job, Calendar and Profile as tabs, and a raised centre button that opens a sheet with everything else. The same tab bar as the ecosystem’s other apps.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> The dashboard and career office are one tap further away.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Menu sheet</span><img src="/projects/young-brain/study/screen-12.webp" alt="Close-up of the menu sheet: Dashboard, News, Career Office, Course, Favorites and Scan QR" width="822" height="717" loading="lazy"><figcaption>Secondary destinations, one tap away</figcaption></figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- REJECTED VS SELECTED -->
+<section>
+  <div class="wrap">
+    <div class="label">Rejected design vs selected design</div>
+    <h2>Each decision weighed at least two options</h2>
+    <p class="muted" style="margin-top:14px;max-width:60ch">The rejected option was usually not wrong; it just broke a design goal.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Surface</th><th><span class="pill r">Rejected</span></th><th><span class="pill s">Selected</span></th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Job and Seminar tabs</td><td>One list with a university badge</td><td>Public and My University lanes</td><td>University in reach (goal 4).</td></tr>
+          <tr><td>Job card</td><td>Title, company and deadline</td><td>Positions, hires, onboarding date, place and deadline</td><td>Every card carries the facts (goal 3).</td></tr>
+          <tr><td>Interview tracking</td><td>One list with a label</td><td>Separate tiles for internal and company requests</td><td>Status at a glance (goal 2).</td></tr>
+          <tr><td>Progress</td><td>A list of past applications</td><td>A monthly dashboard of applied, interviews and offers</td><td>Progress, not just activity.</td></tr>
+          <tr><td>Chat</td><td>University and companies only</td><td>Plus Job Hunting Friends</td><td>Peers in reach (goal 4).</td></tr>
+          <tr><td>Navigation</td><td>Dashboard home and a side drawer</td><td>Four tabs and a centre sheet</td><td>Seminars and jobs come first.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">The screens for these comparisons are in the key decisions above.</p>
+  </div>
+</section>
+
+<!-- DESIGN GUIDE -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Design guide</div>
+        <h2>Indigo for structure, orange for results</h2>
+      </div>
+      <div><p>A light interface with deep indigo tiles and buttons, and orange for offers in the charts. Colours below were sampled from the store screenshots, and contrast was checked against white; two need fixing for small text.</p></div>
+    </div>
+    <div class="sw">
+      <div><i style="background:#24167A"></i><p><b>Indigo</b>#24167A · status tiles, Filter, Details, tab bar · white text 14:1</p></div>
+      <div><i style="background:#675EA5"></i><p><b>Violet</b>#675EA5 · chart series · 5.6:1 on white</p></div>
+      <div><i style="background:#FE9E34"></i><p><b>Orange</b>#FE9E34 · job offers in charts, logo · 2.1:1, not for text</p></div>
+      <div><i style="background:#B5B5B5"></i><p><b>Light grey</b>#B5B5B5 · chat timestamps · about 2:1, fails AA</p></div>
+      <div><i style="background:#E8E6FF"></i><p><b>Lavender</b>#E8E6FF · secondary buttons and tags</p></div>
+      <div><i style="background:#FFFFFF"></i><p><b>White</b>#FFFFFF · background and cards</p></div>
+    </div>
+    <div class="cards">
+      <div class="card"><h4>Type</h4><p>A geometric sans for headings, numbers and IDs. Dates use YYYY-MM-DD.</p></div>
+      <div class="card"><h4>Shared components</h4><p>Status tiles, job and counsellor cards, underlined tabs and the tab bar with a raised centre button are shared across the ecosystem’s student apps.</p></div>
+      <div class="card"><h4>Buttons</h4><p>Filled indigo for the main action, lavender for the secondary one.</p></div>
+      <div class="card"><h4>Fix next</h4><p>Darken chat timestamps to at least #767676, and keep orange to charts and icons.</p></div>
+    </div>
+    <div class="ph"><b>Screens to add</b>Style guide and components from the Figma file</div>
+  </div>
+</section>
+
+<!-- FINAL HI-FI -->
+<section>
+  <div class="wrap">
+    <div class="label">Final version of high-fidelity design</div>
+    <h2>The student app, end to end</h2>
+    <p class="muted" style="margin:14px 0 28px;max-width:60ch">Final screens as published on Google Play.</p>
+    <div class="phones">
+      <figure class="ph-img"><img src="/projects/young-brain/study/screen-02.webp" alt="Public job list" width="822" height="1462" loading="lazy"><figcaption>Public jobs</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/young-brain/study/screen-03.webp" alt="My University lane" width="822" height="1462" loading="lazy"><figcaption>My University lane</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/young-brain/study/screen-04.webp" alt="Dashboard" width="822" height="1462" loading="lazy"><figcaption>Dashboard</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/young-brain/study/screen-05.webp" alt="Career office" width="822" height="1462" loading="lazy"><figcaption>Career office</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/young-brain/study/screen-06.webp" alt="Chat" width="822" height="1462" loading="lazy"><figcaption>Chat</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/young-brain/study/screen-07.webp" alt="Seminar tab and menu" width="822" height="1462" loading="lazy"><figcaption>Seminars and menu</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ANNOTATED CARDS -->
+<section>
+  <div class="wrap">
+    <div class="label">Annotated component cards</div>
+    <h2>Why each part of a card is there</h2>
+    <div class="grid-2" style="margin-top:28px">
+      <div>
+        <h3 style="margin-top:0">Job card</h3>
+        <ul>
+          <li><strong>Company and industry</strong> — who is hiring, before the title.</li>
+          <li><strong>Job ID</strong> — searchable, and the reference companies use.</li>
+          <li><strong>Title and fields</strong> — the role and the areas it covers.</li>
+          <li><strong>Onboarding date and place</strong> — when and where the job starts.</li>
+          <li><strong>Positions and hired</strong> — how open the role still is.</li>
+          <li><strong>Entry deadline</strong> — last in the list, next to Details.</li>
+        </ul>
+        <h3>Status tile</h3>
+        <ul><li><strong>Stage name and a large count</strong> — who asked comes first in the label.</li></ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Dashboard</h3>
+        <ul>
+          <li><strong>Stacked monthly bars</strong> — applied, interviews attended and offers in one column.</li>
+          <li><strong>Numbers on the bars</strong> — no need to read the axis.</li>
+          <li><strong>Three-month filter</strong> — a window short enough to feel progress.</li>
+        </ul>
+        <h3>Chat list</h3>
+        <ul>
+          <li><strong>Three tabs</strong> — university, companies and friends never mix.</li>
+          <li><strong>University first</strong> — the institution at the top, then its counsellors.</li>
+          <li><strong>Last message time</strong> — what’s fresh, at a glance.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 IMPACT -->
+<section>
+  <div class="wrap">
+    <div class="label">Impact created <span>(07)</span></div>
+    <h2>From requirements to a live student app</h2>
+    <p class="lead" style="margin-top:18px;max-width:68ch">YoungBrain is live on the App Store, Google Play and the web. It gives Kenyan students one place for seminars, jobs, their university’s career office and their peers, with employers verified on the other side.</p>
+    <div class="metrics" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+      <div class="metric done"><div class="v">500+</div><p>Downloads on <a href="https://play.google.com/store/apps/details?id=com.erptohama.youngbrain.ke" target="_blank" rel="noopener">Google Play</a></p></div>
+      <div class="metric done"><div class="v">Live</div><p>On the <a href="https://apps.apple.com/ke/app/youngbrain-kenya/id6748624248" target="_blank" rel="noopener">App Store</a>, Google Play and the <a href="https://youngbrain.co.ke/" target="_blank" rel="noopener">web</a></p></div>
+      <div class="metric done"><div class="v">Oct 2025</div><p>Version 1.0 released</p></div>
+      <div class="metric done"><div class="v">9</div><p>Releases up to version 1.1, which added certifications</p></div>
+      <div class="metric done"><div class="v">6</div><p>Stages shown as tiles in the My University lane</p></div>
+      <div class="metric done"><div class="v">3</div><p>Chat circles: university, companies and friends</p></div>
+    </div>
+    <h3>What I’d measure next</h3>
+    <p class="muted" style="max-width:75ch">These four numbers would show whether the core decisions hold.</p>
+    <div class="cards">
+      <div class="card"><h4>Application → offer</h4><p>The share of applications that end in an offer.</p></div>
+      <div class="card"><h4>Interview request response time</h4><p>Whether status tiles help students answer sooner.</p></div>
+      <div class="card"><h4>Seminar to application</h4><p>How many seminar attendees later apply to that company.</p></div>
+      <div class="card"><h4>Scam reports</h4><p>How often students report suspicious activity, and how fast it’s resolved.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 TAKEAWAY -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Key takeaway <span>(08)</span></div>
+      <h2>Reflection on the project</h2>
+    </div>
+    <div>
+      <p class="quote">For a first job hunt, trust is a feature, not a footnote.</p>
+      <p>In a market where fake job ads target graduates, the most important design choices weren’t visual: verified employers, profiles shared only on applying, and a way to report anything odd. Showing hiring progress on cards and separating university requests from company ones made the journey feel fair and readable.</p>
+      <p>Next time I would test the job card and dashboard with final-year students in Kenya before launch, and fix the contrast of the chat timestamps, which don’t meet WCAG AA today.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Sources: <a href="https://youngbrain.co.ke/" target="_blank" rel="noopener">YoungBrain</a> · <a href="https://nation.africa/kenya/news/education/report-why-kenyan-graduates-struggle-to-find-employment-5597362" target="_blank" rel="noopener">Commission for University Education report (Nation)</a> · <a href="https://peopledaily.digital/news/kenya-ports-authority-warns-job-seekers-over-rising-recruitment-scams/amp" target="_blank" rel="noopener">People Daily on recruitment scams</a> · <a href="https://apps.apple.com/ke/app/youngbrain-kenya/id6748624248" target="_blank" rel="noopener">App Store listing</a></span>
+    <a class="totop" href="#top">Back to top ↑</a>
+  </div>
+</footer>

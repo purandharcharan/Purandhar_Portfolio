@@ -1,0 +1,761 @@
+<div class="wrap hero">
+  <figure class="shot">
+    <img src="/projects/myresource/study/screen-01.webp" alt="MyResource screens: the hiring dashboard, applicants for a job, the intern feedback form and chat with students" width="1740" height="767">
+    <figcaption>Dashboard · Applicants · Feedback to student · Chat</figcaption>
+  </figure>
+
+  <div class="meta">
+    <div><h4>Company</h4><p><strong>ERP TOHAMA</strong><br>Japanese developer of the MyResource recruitment ecosystem</p></div>
+    <div><h4>Timeline</h4><p><strong>Internship</strong><br>Version 1.0 released in August 2025</p></div>
+    <div><h4>Role</h4><p><strong>Lead Designer</strong><br>I led the design of the company app, from user flows to high-fidelity screens for mobile and web.</p></div>
+    <div><h4>Platforms</h4><p><strong>iOS, Android and web</strong><br>Company teams sign in on either</p></div>
+  </div>
+</div>
+
+<nav class="snav" aria-label="Case study sections">
+  <div class="wrap">
+    <a href="https://myresource.co.ke/">Website ↗</a>
+    <a href="#introduction">Introduction</a>
+    <a href="#research">Research</a>
+    <a href="#define">Define</a>
+    <a href="#decisions">Decisions</a>
+    <a href="#final-design">Final design</a>
+    <a class="cta" href="https://apps.apple.com/ke/app/my-resource-kenya/id6749287815" target="_blank" rel="noopener">App Store ↗</a>
+  </div>
+</nav>
+
+<!-- QUICK OVERVIEW -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div><div class="label">Quick overview</div></div>
+      <div>
+        <p class="lead">MyResource is the company side of ERP TOHAMA’s recruitment ecosystem. Companies post jobs and internships, review the students who apply, run seminars, chat with students and universities, and rate interns when the internship ends. Students apply from the ecosystem’s student apps, so every action here is the other half of a student’s journey.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section id="introduction">
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Introduction</div>
+      <h2>Stories worth telling about</h2>
+    </div>
+    <div>
+      <p>MyResource links companies with university students, graduates, experienced professionals and contractors. One company account opens six platforms: MyUniversity, YoungBrain, MyInternship, MidCareer, Contractor and Recruiter. A company sends a registration request, MyResource verifies it, and its team then signs in on the web or in the app.</p>
+      <p>The app is live in Kenya, where moving from university to work is hard. Kenyan graduates wait 11.6 months on average for their first job, according to the Commission for University Education, and 87.2% of the jobs created in 2025 were informal, according to the Kenya National Bureau of Statistics (<a href="https://nation.africa/kenya/news/education/six-universities-release-25-000-graduates-into-shrinking-jobs-market-11246994" target="_blank" rel="noopener">Nation</a>). Internships are meant to bridge that gap.</p>
+      <p>The app was designed at ERP TOHAMA, a Japanese company, and its screens still show Japanese sample data and a bilingual Settings/設定 label. My job was to make hiring students as simple for a company as applying is for a student.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 01 CHALLENGE -->
+<section>
+  <div class="wrap">
+    <div class="label">Challenge <span>(01)</span></div>
+    <div class="grid-2" style="margin-top:8px">
+      <div>
+        <h3 style="margin-top:0">What was the problem?</h3>
+        <ul>
+          <li>Hiring students spans many moments: job posts, internship programmes, seminars, interviews and feedback at the end. Each usually lives in a different tool.</li>
+          <li>Applications arrive in volume, and reviewers need to decide quickly and leave a record of each decision.</li>
+          <li>Seminars and campus events are hard to measure: who registered is not the same as who came.</li>
+          <li>When an internship ends, feedback to the student is often informal or missing.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">What are we solving?</h3>
+        <ul>
+          <li>One company app for jobs, internships, seminars and university relationships.</li>
+          <li>Applicant review that supports a fast, recorded accept or reject.</li>
+          <li>Seminar tickets that turn attendance into numbers.</li>
+          <li>Structured feedback for every intern.</li>
+          <li>The same functions on web and mobile, for a whole HR team.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Breakdown of the problem</h3>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h4>Decide on applicants fast</h4><p>Everything needed to accept or reject, on one card.</p></div>
+      <div class="card"><div class="n">02</div><h4>Measure every event</h4><p>Know who registered for a seminar and who actually attended.</p></div>
+      <div class="card"><div class="n">03</div><h4>Close the loop</h4><p>Give every intern structured feedback when the internship ends.</p></div>
+      <div class="card"><div class="n">04</div><h4>One account for the team</h4><p>Jobs, internships, seminars and universities under one company account.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETITORS -->
+<section id="research">
+  <div class="wrap">
+    <div class="label">Competitive analysis</div>
+    <h2>Competitive landscape</h2>
+    <p class="muted" style="margin:14px 0 0;max-width:70ch">Recruitment platforms Kenyan employers use, compared with MyResource. “—” means the feature wasn’t found on the employer pages checked in December 2026.</p>
+    <div class="tbl cmp">
+      <table>
+        <thead><tr><th>Platform</th><th>Candidate review</th><th>Internship programmes</th><th>Seminars and check-in</th><th>University link</th><th>Intern evaluation</th><th>Support model</th></tr></thead>
+        <tbody>
+          <tr class="us"><td>MyResource<small>Company recruitment app</small></td><td>Accept or reject on each card; applied and rejected lists</td><td>Run end to end, to feedback</td><td>Seminars with QR tickets and attendance</td><td>Chat with universities; MyUniversity platform</td><td>Star ratings in five areas, plus comments</td><td>Verified employers; authorised recruiters for human help</td></tr>
+          <tr><td>BrighterMonday<small>Job portal</small></td><td>Filter, tag and keep communication logs</td><td>Internship and graduate listings</td><td>—</td><td>—</td><td>—</td><td>Pre-screened shortlists from HR experts</td></tr>
+          <tr><td>Fuzu<small>AI talent sourcing</small></td><td>Tested candidate profiles to compare</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Recruiter support when needed</td></tr>
+          <tr><td>LinkedIn<small>Professional network</small></td><td>Applicants share their profiles</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Self-serve</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="insight">
+      <div class="label">Key insight · fill a vacancy or build a pipeline?</div>
+      <h3>Job boards help a company fill a vacancy. MyResource helps it meet students long before one opens.</h3>
+      <div class="split">
+        <div class="sp"><span class="pill a">Job board</span><h4>BrighterMonday</h4><p>Job ads with applicant tracking: filter, tag and keep a communication log for each candidate.</p></div>
+        <div class="sp"><span class="pill a">AI sourcing</span><h4>Fuzu</h4><p>AI-powered sourcing, built-in assessments and recruiter support, from job post to hire.</p></div>
+        <div class="sp"><span class="pill a">Network</span><h4>LinkedIn</h4><p>Job posts that candidates apply to with their LinkedIn profile.</p></div>
+        <div class="sp"><span class="pill s">Year-round pipeline</span><h4>MyResource</h4><p>Seminars, internships, university links and feedback, so a company knows students before it needs to hire.</p></div>
+      </div>
+      <p><b class="k">What it meant for MyResource</b> Design for the whole relationship with a student, from the first seminar to the end of an internship, not just the moment of applying.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><h4>The gap MyResource fills</h4><p>None of the employer tools checked covers seminar attendance or structured intern feedback.</p></div>
+      <div class="card"><h4>What we took</h4><p>Applicant tracking basics from job boards: one list per job, search and a clear decision on each candidate.</p></div>
+      <div class="card"><h4>What we avoided</h4><p>Dense, desktop-only tracking tables. Every decision has to work on a phone.</p></div>
+    </div>
+    <p class="note">Sources: <a href="https://www.brightermonday.co.ke/discover/hiring-made-easy-access-a-pool-of-qualified-candidates" target="_blank" rel="noopener">BrighterMonday for employers</a> · <a href="https://www.brightermonday.co.ke/about?tab=contact" target="_blank" rel="noopener">About BrighterMonday</a> · <a href="https://www.fuzu.com/kenya/employers" target="_blank" rel="noopener">Fuzu for employers</a> · <a href="https://thekenyatimes.com/latest-kenya-times-news/7-popular-online-platforms-kenyans-can-find-employment-opportunities/" target="_blank" rel="noopener">The Kenya Times</a> · <a href="https://myresource.co.ke/" target="_blank" rel="noopener">MyResource Kenya</a></p>
+  </div>
+</section>
+
+<!-- PERSONAS -->
+<section>
+  <div class="wrap">
+    <div class="label">User persona</div>
+    <h2>Who MyResource is designed for</h2>
+    <p class="muted" style="margin-top:14px;max-width:70ch">A proto-persona built from the business requirements and the employer research above. The name and details are illustrative. University staff are the second audience.</p>
+    <article class="persona wide">
+      <div class="pcol">
+        <header>
+          <div class="av" aria-hidden="true">GW</div>
+          <div><h3>Grace Wanjiru</h3><p>34 · HR lead at a mid-size company · Nairobi · The pipeline builder</p></div>
+        </header>
+        <div class="ptags"><span>Hires interns every year</span><span>Runs campus seminars</span><span>Small HR team</span></div>
+        <blockquote>“I need to know who actually came to our seminar, not just who signed up.”</blockquote>
+        <h4>MyResource gives her</h4>
+        <p>A dashboard of applications and seminars, one list of applicants per job with accept and reject on each card, QR tickets for every seminar, chat with students and universities, and a feedback form for every intern.</p>
+      </div>
+      <div class="pcol">
+        <h4>Goals</h4>
+        <ul><li>Shortlist applicants for a role in one sitting</li><li>See which seminars bring in real candidates</li><li>Keep good relationships with partner universities</li><li>Give every intern useful feedback</li></ul>
+        <h4>Frustrations</h4>
+        <ul><li>Applications, messages and event lists in different tools</li><li>Opening every profile to make a simple decision</li><li>Sign-up sheets that don’t match who attended</li><li>Feedback forms that take too long to fill in</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PAIN POINTS & EXPECTATIONS -->
+<section>
+  <div class="wrap">
+    <div class="label">Pain points &amp; expectations</div>
+    <h2>Where hiring teams get stuck, and what they expect instead</h2>
+    <div class="pe">
+      <div>
+        <h3>Pain points</h3>
+        <p><b>Scattered</b> Jobs, internships, events and messages sit in different tools.</p>
+        <p><b>Slow review</b> Every decision means opening a full profile.</p>
+        <p><b>Lost context</b> Messages from students don’t say which job they’re about.</p>
+        <p><b>Events</b> Registration lists don’t show who attended.</p>
+        <p><b>Feedback</b> End-of-internship feedback is informal or skipped.</p>
+        <p><b>Visibility</b> No single view of how hiring is going this month.</p>
+      </div>
+      <div>
+        <h3>Expectations</h3>
+        <p><b>One account</b> Every hiring activity in one app, for the whole team.</p>
+        <p><b>Decide from the card</b> Accept or reject without opening the profile.</p>
+        <p><b>Context in chat</b> Each conversation tied to a job.</p>
+        <p><b>Measured events</b> Attendance recorded at the door.</p>
+        <p><b>Structured feedback</b> A short, fixed form with room for comments.</p>
+        <p><b>At a glance</b> Monthly charts for applications and seminars.</p>
+        <p><b>Mobile first</b> Every task possible on a phone.</p>
+      </div>
+    </div>
+    <p class="note">Drawn from the business requirements and public research on hiring in Kenya, not formal user interviews.</p>
+  </div>
+</section>
+
+<!-- FROM PAIN POINTS TO DESIGN -->
+<section>
+  <div class="wrap">
+    <div class="label">Pain points → design</div>
+    <h2>From their pain points to the design</h2>
+    <div class="p2d">
+      <div class="p2d-head l">Where hiring teams get stuck</div>
+      <div></div>
+      <div class="p2d-head r">How the design solves it</div>
+
+      <div class="p2d-l"><span>Scattered</span><p>Jobs, internships, events and messages sit in different tools</p></div>
+      <div class="p2d-arrow" aria-hidden="true"><i>→</i></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Four tabs for the core work</b> — Job, Seminar, Internship and University</p></div>
+
+      <div class="p2d-l"><span>Slow review</span><p>Every decision means opening a full profile</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Accept and Reject on each applicant card</b>, with university, faculty, location and date</p></div>
+
+      <div class="p2d-l"><span>Lost context</span><p>Messages don’t say which job they’re about</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Job ID and role on every chat row</b>, with Students and Universities tabs</p></div>
+
+      <div class="p2d-l"><span>Events</span><p>Registration lists don’t show who attended</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>A QR ticket per seminar</b>, scanned at the door and counted on the dashboard</p></div>
+
+      <div class="p2d-l"><span>Feedback</span><p>End-of-internship feedback is informal or skipped</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>A fixed evaluation form</b>: star ratings in five areas, a good point, and a preview before sending</p></div>
+
+      <div class="p2d-l"><span>Visibility</span><p>No single view of how hiring is going</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>A dashboard</b> of applied, selected and rejected students by month, and seminar attendance</p></div>
+    </div>
+    <p class="note">Notifications and news support the same needs but aren’t shown in this mapping.</p>
+  </div>
+</section>
+
+<!-- 02 PROCESS -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Design process <span>(02)</span></div>
+      <h2>A process gives each decision a reason</h2>
+      <p class="muted" style="margin-top:16px">Every company action reaches a student, so each screen was designed with the student’s side in view.</p>
+    </div>
+    <div>
+      <ol>
+        <li><strong>Understand</strong> — the business requirements and how the company app connects to the student apps.</li>
+        <li><strong>Research</strong> — employer tools in Kenya and how companies run seminars and internships.</li>
+        <li><strong>Define</strong> — the persona, the hiring journey and launch priorities.</li>
+        <li><strong>Flows</strong> — every path from posting a job to rating an intern, and from creating a seminar to scanning tickets.</li>
+        <li><strong>Wireframes</strong> — tabs, applicant cards and the evaluation form.</li>
+        <li><strong>High fidelity</strong> — final screens for mobile and web, sharing components with the student apps.</li>
+        <li><strong>Handoff and QA</strong> — specs and checks on the build.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 03 GOALS -->
+<section id="define">
+  <div class="wrap">
+    <div class="label">Design goals <span>(03)</span></div>
+    <h2>Five goals I used to judge every option</h2>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h4>Decide from the card</h4><p>A reviewer can accept or reject without opening a profile.</p></div>
+      <div class="card"><div class="n">02</div><h4>Every event is measurable</h4><p>Seminars record who registered and who attended.</p></div>
+      <div class="card"><div class="n">03</div><h4>Feedback is structured</h4><p>Every intern is rated on the same areas, with room for comments.</p></div>
+      <div class="card"><div class="n">04</div><h4>One language with the student apps</h4><p>Tiles, tabs, cards and the tab bar work the same on both sides.</p></div>
+      <div class="card"><div class="n">05</div><h4>Built for a team</h4><p>The same functions on web and mobile, for everyone on the company account.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">User journey map</div>
+        <h2>Six stages from registration to intern feedback</h2>
+      </div>
+      <div><p>A hire is a milestone; the success moment is an internship that ends with structured feedback. Each stage maps what the HR lead does, thinks and feels, where it hurts, and what I designed for it.</p></div>
+    </div>
+    <div class="jmap-wrap">
+      <div class="jmap">
+        <div class="jl"></div><div class="jphase free">Attract</div><div class="jphase paid">Hire · develop</div>
+        <div class="jl">Stage</div><div class="jh"><b>1</b>Register</div><div class="jh"><b>2</b>Post</div><div class="jh"><b>3</b>Promote</div><div class="jh"><b>4</b>Review</div><div class="jh"><b>5</b>Hire</div><div class="jh win"><b>6</b>Run the internship</div>
+        <div class="jl">Doing</div><div class="jc">Send a registration request, get verified</div><div class="jc">Publish a job or internship</div><div class="jc">Run a seminar, hand out QR tickets</div><div class="jc">Accept or reject applicants</div><div class="jc">Chat, interview and make an offer</div><div class="jc">Track the intern, then rate them</div>
+        <div class="jl">Thinking</div><div class="jc q">“Will this be worth the set-up?”</div><div class="jc q">“Will the right students see it?”</div><div class="jc q">“Who actually came?”</div><div class="jc q">“Can I get through these today?”</div><div class="jc q">“Which job was this about?”</div><div class="jc q">“How do I give useful feedback?”</div>
+        <div class="jl">Feeling</div><div class="jemo"><svg viewBox="0 0 600 120" role="img" aria-label="Expected emotion across the six stages: cautious, hopeful, unsure, pressed, focused, then satisfied"><line x1="0" y1="60" x2="600" y2="60" stroke="#2E2950" stroke-dasharray="4 4"/><polyline points="50,62 150,38 250,74 350,88 450,42 550,22" fill="none" stroke="#6A6488" stroke-width="1.5"/><circle cx="50" cy="62" r="7" fill="#A99BFF"/><circle cx="150" cy="38" r="7" fill="#FFA24A"/><circle cx="250" cy="74" r="7" fill="#A99BFF"/><circle cx="350" cy="88" r="7" fill="#A99BFF"/><circle cx="450" cy="42" r="7" fill="#FFA24A"/><circle cx="550" cy="22" r="8" fill="#FFA24A"/><g font-family="Inter,sans-serif" font-size="12" fill="#ACA7C6" text-anchor="middle"><text x="50" y="87">Cautious</text><text x="150" y="63">Hopeful</text><text x="250" y="99">Unsure</text><text x="350" y="112">Pressed</text><text x="450" y="67">Focused</text><text x="550" y="47">Satisfied</text></g></svg></div>
+        <div class="jl">Touchpoints</div><div class="jc m">Website, registration, verification</div><div class="jc m">Job tab, internship programmes</div><div class="jc m">Seminar tab, QR tickets, Scan QR</div><div class="jc m">Applicant list, filters</div><div class="jc m">Chat, notifications</div><div class="jc m">Internship tab, feedback form</div>
+        <div class="jl">Pain points</div><div class="jc pain">Paperwork before seeing any value</div><div class="jc pain">Posts lost among other ads</div><div class="jc pain">Sign-up sheets that don’t match the room</div><div class="jc pain">Opening every profile to decide</div><div class="jc pain">Messages without job context</div><div class="jc pain">Feedback skipped or unstructured</div>
+        <div class="jl">Design response</div><div class="jc fix">Registration request with no documents up front</div><div class="jc fix">Tiles per job lane with counts</div><div class="jc fix">QR tickets scanned at the door</div><div class="jc fix">Accept and Reject on each card</div><div class="jc fix">Job ID and role on every chat row</div><div class="jc fix">Star ratings in five areas, then preview</div>
+      </div>
+    </div>
+    <p class="note">Emotions are expected, not measured: the map is a hypothesis built from the business requirements and employer research. Scroll sideways on a phone.</p>
+  </div>
+</section>
+
+<!-- INFORMATION ARCHITECTURE -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Information architecture</div>
+        <h2>Four tabs for the work, one menu for the rest</h2>
+      </div>
+      <div><p>Job, Seminar, Internship and University hold the core hiring work. The centre button opens a menu sheet for everything else, and chat and notifications stay in the header on every tab.</p></div>
+    </div>
+    <div class="flow ia" style="margin-top:32px"><svg viewBox="0 0 1080 480" role="img" aria-label="MyResource information architecture: Job, Seminar, a centre menu, Internship and University, with chat and notifications in the header" font-family="Inter, sans-serif">
+      <text x="24" y="32" font-family="Manrope,Inter,sans-serif" font-size="17" font-weight="700" fill="#ECEAF6">Four work tabs and a centre menu, with chat and alerts in the header</text>
+      <rect x="390" y="56" width="300" height="44" rx="10" fill="#1F1B3D" stroke="#2E2950"/><text x="540" y="83" text-anchor="middle" font-size="14" fill="#ECEAF6">Header · Chat · Notifications</text>
+      <g stroke="#6A6488" stroke-width="1.25" fill="none"><path d="M540 100V130M120 130H960M120 130V156M330 130V156M540 130V156M750 130V156M960 130V156"/></g>
+      <g font-size="15" font-weight="700" text-anchor="middle">
+        <rect x="30" y="156" width="180" height="48" rx="10" fill="#1F1B3D" stroke="#FFA24A"/><text x="120" y="186" fill="#ECEAF6">Job</text>
+        <rect x="240" y="156" width="180" height="48" rx="10" fill="#1F1B3D" stroke="#FFA24A"/><text x="330" y="186" fill="#ECEAF6">Seminar</text>
+        <rect x="450" y="156" width="180" height="48" rx="24" fill="rgba(255,162,74,.16)" stroke="#FFA24A" stroke-width="2"/><text x="540" y="186" fill="#ECEAF6">Centre menu</text>
+        <rect x="660" y="156" width="180" height="48" rx="10" fill="#1F1B3D" stroke="#FFA24A"/><text x="750" y="186" fill="#ECEAF6">Internship</text>
+        <rect x="870" y="156" width="180" height="48" rx="10" fill="#1F1B3D" stroke="#FFA24A"/><text x="960" y="186" fill="#ECEAF6">University</text>
+      </g>
+      <g font-size="13" fill="#ACA7C6" text-anchor="middle">
+        <g fill="#17142F" stroke="#2E2950"><rect x="40" y="230" width="160" height="40" rx="8"/><rect x="40" y="280" width="160" height="40" rx="8"/><rect x="40" y="330" width="160" height="40" rx="8"/><rect x="40" y="380" width="160" height="40" rx="8"/>
+        <rect x="250" y="230" width="160" height="40" rx="8"/><rect x="250" y="280" width="160" height="40" rx="8"/><rect x="250" y="330" width="160" height="40" rx="8"/>
+        <rect x="460" y="230" width="160" height="40" rx="8"/><rect x="460" y="280" width="160" height="40" rx="8"/><rect x="460" y="330" width="160" height="40" rx="8"/><rect x="460" y="380" width="160" height="40" rx="8"/>
+        <rect x="670" y="230" width="160" height="40" rx="8"/><rect x="670" y="280" width="160" height="40" rx="8"/><rect x="670" y="330" width="160" height="40" rx="8"/>
+        <rect x="880" y="230" width="160" height="40" rx="8"/><rect x="880" y="280" width="160" height="40" rx="8"/></g>
+        <text x="120" y="255">Jobs for all</text><text x="120" y="305">Closed jobs</text><text x="120" y="355">Job offer reminder</text><text x="120" y="405">Applicants</text>
+        <text x="330" y="255">Seminars for all</text><text x="330" y="305">QR tickets · print</text><text x="330" y="355">Attendees</text>
+        <text x="540" y="255">Dashboard · Course</text><text x="540" y="305">News · Profile</text><text x="540" y="355">Help · Settings</text><text x="540" y="405">Scan QR · Sign out</text>
+        <text x="750" y="255">Programmes</text><text x="750" y="305">Interns</text><text x="750" y="355">Feedback to student</text>
+        <text x="960" y="255">Partner universities</text><text x="960" y="305">University chat</text>
+      </g>
+      <text x="24" y="460" font-size="12" fill="#ACA7C6">Students apply from the ecosystem’s student apps; their applications and messages arrive here.</text>
+    </svg></div>
+    <p class="note">The same tab-bar pattern, with a raised centre button, is used in the student app MyInternship.</p>
+  </div>
+</section>
+
+<!-- 04 USER FLOW -->
+<section>
+  <div class="wrap">
+    <div class="label">User flow <span>(04)</span></div>
+    <h2>Structuring the path from job post to feedback</h2>
+    <p class="muted" style="margin:14px 0 28px;max-width:60ch">I mapped the flow before designing screens, so every branch had a screen and none ended in a dead end.</p>
+    <div class="flow">
+      <svg viewBox="0 0 760 370" role="img" aria-label="Seminars feed applicants into the same hiring path that ends with intern feedback" font-family="Inter, sans-serif" font-size="13">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6A6488"/></marker></defs>
+        <text x="20" y="26" font-family="Manrope, sans-serif" font-size="16" font-weight="700" fill="#ECEAF6">Seminars feed the same hiring path that ends in feedback</text>
+        <text x="20" y="46" font-size="12" fill="#ACA7C6">Core flow for a company hiring an intern</text>
+        <g fill="none" stroke="#6A6488" stroke-width="1.25">
+          <path d="M178 90H202" marker-end="url(#ar)"/><path d="M358 90H382" marker-end="url(#ar)"/><path d="M538 90H562" marker-end="url(#ar)"/>
+          <path d="M640 114V160" marker-end="url(#ar)"/>
+          <path d="M576 196H484" marker-end="url(#ar)"/>
+          <path d="M704 196H730V286H718" marker-end="url(#ar)"/>
+          <path d="M420 232V270" marker-end="url(#ar)"/>
+          <path d="M342 294H254" marker-end="url(#ar)"/>
+          <path d="M100 114V160"/><path d="M100 208V240" marker-end="url(#ar)"/>
+        </g>
+        <g fill="#17142F" stroke="#463F6E" stroke-width="1.25">
+          <rect x="22" y="66" width="156" height="48" rx="8"/><rect x="202" y="66" width="156" height="48" rx="8"/><rect x="382" y="66" width="156" height="48" rx="8"/><rect x="562" y="66" width="156" height="48" rx="8"/>
+          <polygon points="576,196 640,160 704,196 640,232"/>
+          <rect x="342" y="160" width="142" height="72" rx="8"/><rect x="562" y="262" width="156" height="48" rx="8"/><rect x="342" y="270" width="156" height="48" rx="8"/>
+          <rect x="22" y="160" width="156" height="48" rx="8"/>
+        </g>
+        <rect x="74" y="240" width="180" height="48" rx="8" fill="rgba(255,162,74,.14)" stroke="#FFA24A" stroke-width="2"/>
+        <g fill="#ECEAF6" text-anchor="middle">
+          <text x="100" y="94">Create seminar</text><text x="280" y="94">Post job or internship</text><text x="460" y="94">Students apply</text><text x="640" y="94">Applicant list</text>
+          <text x="100" y="182">Scan QR at the door</text>
+          <text x="640" y="200">Accept?</text>
+          <text x="413" y="192">Chat · interview</text><text x="413" y="210" font-size="11.5" fill="#ACA7C6">then offer</text>
+          <text x="640" y="290">Rejected list</text>
+          <text x="420" y="298">Internship runs</text>
+          <text x="164" y="262">Feedback to student</text><text x="164" y="278" font-size="11.5" fill="#ACA7C6">rate, preview, send</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- MOSCOW -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Definition of features</div>
+        <h2>Prioritising with MoSCoW</h2>
+      </div>
+      <div><p>The Must features cover the path from posting a job to deciding on applicants. Seminars and feedback came next, because they turn single hires into a year-round pipeline.</p></div>
+    </div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Priority</th><th>Features</th></tr></thead>
+        <tbody>
+          <tr><td>Must have</td><td>Company registration and verification · Post and manage jobs · Applicant list with accept and reject · Chat with students · Notifications</td></tr>
+          <tr><td>Should have</td><td>Internship programmes · Feedback to student · Seminars with QR tickets · Scan QR · Chat with universities</td></tr>
+          <tr><td>Could have</td><td>Dashboard charts · Course and News · Language switch · Certification</td></tr>
+          <tr><td>Won’t have (for now)</td><td>Bulk actions on applicants · Automated rejection messages</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 05 LOW-FI -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Low-fidelity wireframes <span>(05)</span></div>
+      <h2>Structure before style</h2>
+    </div>
+    <div>
+      <p>Wireframes settled the tab bar, the applicant card and the evaluation form before any colour. Each layout reused the student app’s tiles, tabs and cards wherever the job was the same, so both sides of the ecosystem read alike.</p>
+      <div class="ph"><b>Screens to add</b>Wireframes from the Figma file: applicant card, evaluation form, seminar ticket</div>
+    </div>
+  </div>
+</section>
+
+<!-- ONBOARDING -->
+<section id="final-design">
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Onboarding</div>
+      <h2>Verified before they hire</h2>
+      <p class="muted" style="margin-top:14px">Students only meet companies that MyResource has checked.</p>
+    </div>
+    <div>
+      <ul>
+        <li><strong>Registration request.</strong> A company asks to join, with no documents needed at this step.</li>
+        <li><strong>Verification.</strong> MyResource checks the company before giving access.</li>
+        <li><strong>Team access.</strong> The company account and its team are set up, with roles for HR staff.</li>
+        <li><strong>Sign in anywhere.</strong> Staff use the web or the mobile app to start reviewing verified candidates.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <div class="wrap">
+    <div class="label">Features</div>
+    <h2>Six features across the hiring journey</h2>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(01)</span></div>
+        <h3>Dashboard</h3>
+        <p>Job Analysis shows students who applied, were selected and were rejected, month by month, in one stacked bar. Seminar Analysis shows total seminars with applied and attended counts.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myresource/study/screen-02.webp" alt="Dashboard: a stacked bar chart of students applied, selected and rejected by month, and a seminar analysis donut showing total seminars" width="822" height="1462" loading="lazy"><figcaption>Applications and seminars at a glance</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(02)</span></div>
+        <h3>Job lanes and the centre menu</h3>
+        <p>The Job tab shows a tile per lane with a count: jobs for all, closed jobs and job offer reminders. The centre button opens a sheet with the dashboard, course, news, profile, help and feedback, settings, QR scanning and sign out.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myresource/study/screen-03.webp" alt="Job tab with job lane tiles behind an open menu sheet: Dashboard, Course, News, Profile, Help and Feedback, Settings, Sign out and Scan QR" width="822" height="1462" loading="lazy"><figcaption>Core work in tabs, the rest in one sheet</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(03)</span></div>
+        <h3>Applicant review</h3>
+        <p>Each job has its own list, searchable by YoungBrain ID or student name, with Applied and Rejected tabs. Every card shows the student’s ID, name, university, faculty, location and applied date, with Reject and Accept buttons.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myresource/study/screen-04.webp" alt="Applicants for a social media specialist job: search by YoungBrain ID or name, Applied and Rejected tabs, and student cards with Reject and Accept" width="822" height="1462" loading="lazy"><figcaption>Decide from the card</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(04)</span></div>
+        <h3>Chat with students and universities</h3>
+        <p>Chat has Students and Universities tabs. Every student row shows the job ID and role the conversation is about, with the last message and its time, and a compose button starts a new chat.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myresource/study/screen-05.webp" alt="Chat with Students and Universities tabs: each student row shows the job ID and role, the last message and its time" width="822" height="1462" loading="lazy"><figcaption>Every conversation tied to a job</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(05)</span></div>
+        <h3>Seminars with QR tickets</h3>
+        <p>Every seminar has a QR ticket with the company and seminar title, ready to print for the venue. Staff scan tickets at the door from the centre menu.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myresource/study/screen-06.webp" alt="Seminar QR ticket for ABC Company’s Engineer Role Seminar, with Cancel and Print buttons" width="822" height="1462" loading="lazy"><figcaption>A ticket for every seminar</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(06)</span></div>
+        <h3>Feedback to student</h3>
+        <p>At the end of an internship, the company confirms whether it was completed, rates the intern from one to five stars on positive attitude, ability to think, teamwork, execution and discipline, then adds a good point and previews before sending.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myresource/study/screen-07.webp" alt="Feedback to student form: internship details, a Preview button and evaluation items rated with stars" width="822" height="1462" loading="lazy"><figcaption>One form for every intern</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 USABILITY -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Usability study <span>(06)</span></div>
+      <h2>What I’d test with HR teams</h2>
+    </div>
+    <div>
+      <p>These are the first tests I’d run with HR staff at companies hiring students, each tied to a design decision:</p>
+      <ul>
+        <li><strong>Shortlist ten applicants.</strong> How long does it take, and does anyone reject by mistake? (decision 01)</li>
+        <li><strong>Find a student.</strong> Can staff find an applicant by YoungBrain ID from a chat or an email? (decision 02)</li>
+        <li><strong>Run the door.</strong> Can one person scan a queue of tickets without slowing entry? (decision 03)</li>
+        <li><strong>Rate an intern.</strong> Does the form take under five minutes, and is the preview used? (decision 04)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- KEY DECISIONS -->
+<section id="decisions">
+  <div class="wrap">
+    <div class="label">Key decisions, stage by stage</div>
+    <h2>Six decisions along the hiring journey</h2>
+    <p class="muted" style="margin:14px 0 0;max-width:70ch">The success moment is an internship that ends with structured feedback. Every decision below follows the same order: the problem, the option considered, the final solution and its trade-off.</p>
+
+    <ol class="stages">
+      <li><a href="#d-review"><b>1</b>Review</a></li>
+      <li><a href="#d-promote"><b>2</b>Promote</a></li>
+      <li><a href="#d-develop"><b>3</b>Develop</a></li>
+      <li><a href="#d-system"><b>∞</b>Across the app</a></li>
+    </ol>
+
+    <article class="decision" id="d-review">
+      <div class="dstage">Stage 1 · Review · Decision 01</div>
+      <h3>Accept or reject from the card</h3>
+      <p><b class="k">Problem</b> A job can attract many applicants. Opening every profile to make a first decision is slow, and reviewers lose their place in the list.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>A list of names that opens a full profile with the decision buttons at the bottom. Thorough, but every decision costs two screens.</p></div>
+        <div class="opt final"><span>Final solution</span><p>An applicant card with ID, name, university, faculty, location and applied date, and Reject (outlined red) and Accept (filled) on the card. Rejected students move to their own tab, so a decision can be reviewed later.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> Decisions are one tap away, so an accidental reject is possible; the Rejected tab is the safety net.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Applicant card</span><img src="/projects/myresource/study/screen-08.webp" alt="Close-up of an applicant card: YoungBrain ID, name, university, faculty, location, applied date, Reject and Accept" width="755" height="370" loading="lazy"><figcaption>Everything needed for a first decision</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision">
+      <div class="dstage">Stage 1 · Review · Decision 02</div>
+      <h3>One student ID across the ecosystem</h3>
+      <p><b class="k">Problem</b> Students reach a company through several apps and conversations. Staff need one reliable way to find the same student everywhere.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>Search by name only. Natural, but names repeat and are spelled differently across forms.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Search by YoungBrain ID or name, with the ID shown above every name. The same ID appears in chat rows as the job ID does, so staff can move between lists and conversations.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> IDs are long and not human-friendly, so the name stays the larger, primary text.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Search and tabs</span><img src="/projects/myresource/study/screen-09.webp" alt="Close-up of the search by YoungBrain ID or student name, a filter button, and Applied Students and Rejected Students tabs" width="792" height="160" loading="lazy"><figcaption>Search by ID or name; applied and rejected apart</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision" id="d-promote">
+      <div class="dstage">Stage 2 · Promote · Decision 03</div>
+      <h3>QR tickets that turn attendance into numbers</h3>
+      <p><b class="k">Problem</b> A seminar’s sign-up list says nothing about who came. Without attendance, a company can’t tell which events bring in real candidates.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>A check-in list that staff tick by name. No set-up, but slow at the door and easy to get wrong.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A QR ticket per seminar that can be printed for the venue, and Scan QR in the centre menu. Attendance feeds Seminar Analysis on the dashboard next to applied numbers.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> Scanning needs a phone at the door and a working camera; a manual fallback is still needed.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">QR ticket</span><img src="/projects/myresource/study/screen-10.webp" alt="Close-up of a seminar QR ticket with company name, seminar title, Cancel and Print" width="725" height="958" loading="lazy"><figcaption>Printable ticket per seminar</figcaption></figure>
+        <figure class="ph-img"><span class="pill s">Dashboard</span><img src="/projects/myresource/study/screen-11.webp" alt="Close-up of Seminar Analysis on the dashboard: a donut chart with the total number of seminars" width="802" height="440" loading="lazy"><figcaption>Seminar Analysis on the dashboard</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision" id="d-develop">
+      <div class="dstage">Stage 3 · Develop · Decision 04</div>
+      <h3>A fixed evaluation form, with a preview</h3>
+      <p><b class="k">Problem</b> Free-text feedback varies from one supervisor to the next, and a blank box is easy to skip.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>One open comment box. Flexible, but feedback can’t be compared across interns, and many leave it empty.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A completion question, then one-to-five stars on five areas (positive attitude, ability to think, teamwork, execution and discipline, each broken into specific behaviours), a good-point box, and Preview before sending.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> A fixed rubric can miss what made an intern stand out; the good-point box is there for that.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Evaluation</span><img src="/projects/myresource/study/screen-12.webp" alt="Close-up of the evaluation table: internship completed yes or no, then star ratings for positive attitude, ability to think, teamwork, execution and discipline" width="784" height="760" loading="lazy"><figcaption>Same areas for every intern</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision">
+      <div class="dstage">Stage 3 · Develop · Decision 05</div>
+      <h3>Job context on every chat row</h3>
+      <p><b class="k">Problem</b> A recruiter talks to many students about different jobs. A list of names and last messages doesn’t say which job a conversation is about.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>One inbox of students and universities together, sorted by time. Familiar, but two very different relationships blur.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Students and Universities tabs. Each student row shows the job ID and role, the last message and its time or date.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> A student who applied to two jobs appears twice, once per job.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Chat</span><img src="/projects/myresource/study/screen-13.webp" alt="Close-up of chat: Students and Universities tabs, search, and student rows with job ID, role, last message and time" width="822" height="484" loading="lazy"><figcaption>Job ID and role under every name</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision" id="d-system">
+      <div class="dstage">Across the app · Decision 06</div>
+      <h3>Four work tabs, one menu sheet</h3>
+      <p><b class="k">Problem</b> The app covers jobs, seminars, internships, universities, a dashboard, courses, news, settings and QR scanning. That is too much for a five-item tab bar.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>A dashboard as the home tab, with everything else in a side drawer. Common, but the core hiring work would sit one level down.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Job, Seminar, Internship and University as tabs, and a raised centre button that opens a sheet with everything else. The same tab bar shape as the student app MyInternship.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> The dashboard and Scan QR are one tap further away, and items inside the sheet are less discoverable.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Menu sheet</span><img src="/projects/myresource/study/screen-14.webp" alt="Close-up of the menu sheet: Dashboard, Course, News, Profile, Help and Feedback, Settings, Sign out and Scan QR" width="822" height="717" loading="lazy"><figcaption>Secondary destinations, one tap away</figcaption></figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- REJECTED VS SELECTED -->
+<section>
+  <div class="wrap">
+    <div class="label">Rejected design vs selected design</div>
+    <h2>Each decision weighed at least two options</h2>
+    <p class="muted" style="margin-top:14px;max-width:60ch">The rejected option was usually not wrong; it just broke a design goal.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Surface</th><th><span class="pill r">Rejected</span></th><th><span class="pill s">Selected</span></th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Applicant review</td><td>Decision buttons inside the profile</td><td>Accept and Reject on the card</td><td>Decide from the card (goal 1).</td></tr>
+          <tr><td>Applicant search</td><td>Name only</td><td>YoungBrain ID or name</td><td>One student, one ID, everywhere.</td></tr>
+          <tr><td>Seminar check-in</td><td>A list ticked by name</td><td>QR ticket and Scan QR</td><td>Every event is measurable (goal 2).</td></tr>
+          <tr><td>Intern feedback</td><td>One open comment box</td><td>Star ratings in five areas, a good point, preview</td><td>Feedback is structured (goal 3).</td></tr>
+          <tr><td>Chat</td><td>One inbox</td><td>Students and Universities tabs, job on every row</td><td>Context in every conversation.</td></tr>
+          <tr><td>Navigation</td><td>Dashboard home and a side drawer</td><td>Four work tabs and a centre sheet</td><td>One language with the student apps (goal 4).</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">The screens for these comparisons are in the key decisions above.</p>
+  </div>
+</section>
+
+<!-- DESIGN GUIDE -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Design guide</div>
+        <h2>Indigo for actions, orange for the numbers</h2>
+      </div>
+      <div><p>A light interface with deep indigo actions and orange data. Colours below were sampled from the store screenshots, and contrast was checked against white; three need fixing for small text.</p></div>
+    </div>
+    <div class="sw">
+      <div><i style="background:#27197F"></i><p><b>Indigo</b>#27197F · Accept, Preview, Print, tab bar · white text 13.7:1</p></div>
+      <div><i style="background:#675EA5"></i><p><b>Violet</b>#675EA5 · chart series · 5.6:1 on white</p></div>
+      <div><i style="background:#FE9E34"></i><p><b>Orange</b>#FE9E34 · logo, chart series · 2.1:1, not for text</p></div>
+      <div><i style="background:#FFCC47"></i><p><b>Star</b>#FFCC47 · ratings · 1.5:1; empty stars need an outline</p></div>
+      <div><i style="background:#9E9E9E"></i><p><b>Grey</b>#9E9E9E · secondary text, such as job IDs in chat · 2.7:1, fails AA</p></div>
+      <div><i style="background:#FFFFFF"></i><p><b>White</b>#FFFFFF · background and cards</p></div>
+    </div>
+    <div class="cards">
+      <div class="card"><h4>Type</h4><p>A geometric sans for headings, numbers and IDs. Dates use YYYY-MM-DD.</p></div>
+      <div class="card"><h4>Shared with the student apps</h4><p>Status tiles, underlined tabs, cards and the tab bar with a raised centre button work the same as in MyInternship.</p></div>
+      <div class="card"><h4>Buttons</h4><p>Filled indigo for the main action, outlined for the alternative, outlined red for Reject.</p></div>
+      <div class="card"><h4>Fix next</h4><p>Darken secondary grey text to at least #767676, outline empty stars, and keep orange to charts and icons.</p></div>
+    </div>
+    <div class="ph"><b>Screens to add</b>Style guide and components from the Figma file</div>
+  </div>
+</section>
+
+<!-- FINAL HI-FI -->
+<section>
+  <div class="wrap">
+    <div class="label">Final version of high-fidelity design</div>
+    <h2>The company app, end to end</h2>
+    <p class="muted" style="margin:14px 0 28px;max-width:60ch">Final screens as published on the App Store and Google Play.</p>
+    <div class="phones">
+      <figure class="ph-img"><img src="/projects/myresource/study/screen-02.webp" alt="Dashboard" width="822" height="1462" loading="lazy"><figcaption>Dashboard</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/myresource/study/screen-03.webp" alt="Job tab and menu sheet" width="822" height="1462" loading="lazy"><figcaption>Job tab and menu</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/myresource/study/screen-04.webp" alt="Applicants" width="822" height="1462" loading="lazy"><figcaption>Applicants</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/myresource/study/screen-05.webp" alt="Chat" width="822" height="1462" loading="lazy"><figcaption>Chat</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/myresource/study/screen-06.webp" alt="Seminar QR ticket" width="822" height="1462" loading="lazy"><figcaption>Seminar ticket</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/myresource/study/screen-07.webp" alt="Feedback to student" width="822" height="1462" loading="lazy"><figcaption>Feedback to student</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ANNOTATED CARDS -->
+<section>
+  <div class="wrap">
+    <div class="label">Annotated component cards</div>
+    <h2>Why each part of a card is there</h2>
+    <div class="grid-2" style="margin-top:28px">
+      <div>
+        <h3 style="margin-top:0">Applicant card</h3>
+        <ul>
+          <li><strong>YoungBrain ID</strong> — the student’s reference across the ecosystem, above the name.</li>
+          <li><strong>Name</strong> — the largest text, linked to the full profile.</li>
+          <li><strong>University and faculty</strong> — the facts most first decisions rest on.</li>
+          <li><strong>Location and applied date</strong> — one icon per fact.</li>
+          <li><strong>Reject and Accept</strong> — outlined red and filled indigo, so the main action is clear.</li>
+        </ul>
+        <h3>Chat row</h3>
+        <ul><li><strong>Job ID and role under the name</strong> — what the conversation is about, before opening it.</li></ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Evaluation form</h3>
+        <ul>
+          <li><strong>Internship details</strong> — student, title, style and dates at the top, so the right intern is rated.</li>
+          <li><strong>Completed?</strong> — a yes or no before any rating.</li>
+          <li><strong>Five areas, specific behaviours</strong> — each area split into observable behaviours, rated one to five.</li>
+          <li><strong>Good point</strong> — free text for what the rubric misses.</li>
+          <li><strong>Preview</strong> — see what the student will receive before sending.</li>
+        </ul>
+        <h3>Seminar ticket</h3>
+        <ul>
+          <li><strong>Company and seminar title</strong> — above the code, so printed tickets are easy to sort.</li>
+          <li><strong>Print</strong> — the primary action, for venue displays.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 IMPACT -->
+<section>
+  <div class="wrap">
+    <div class="label">Impact created <span>(07)</span></div>
+    <h2>From requirements to a live company app</h2>
+    <p class="lead" style="margin-top:18px;max-width:68ch">MyResource is live on the App Store and Google Play, and companies can also sign in on the web. It gives companies the other half of the student journey: posting, reviewing, running seminars and giving feedback.</p>
+    <div class="metrics" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+      <div class="metric done"><div class="v">Live</div><p>On the <a href="https://apps.apple.com/ke/app/my-resource-kenya/id6749287815" target="_blank" rel="noopener">App Store</a> and <a href="https://play.google.com/store/apps/details?id=com.erptohama.myresource.ke" target="_blank" rel="noopener">Google Play</a></p></div>
+      <div class="metric done"><div class="v">Aug 2025</div><p>Version 1.0 released</p></div>
+      <div class="metric done"><div class="v">9</div><p>Releases up to version 1.1, which added certification</p></div>
+      <div class="metric done"><div class="v">6</div><p>Platforms under one company account</p></div>
+      <div class="metric done"><div class="v">4</div><p>Work tabs, plus one centre menu</p></div>
+      <div class="metric done"><div class="v">5</div><p>Areas every intern is rated on, plus a written good point</p></div>
+    </div>
+    <h3>What I’d measure next</h3>
+    <p class="muted" style="max-width:75ch">These four numbers would show whether the core decisions hold.</p>
+    <div class="cards">
+      <div class="card"><h4>Time to first decision</h4><p>How long applicants wait for accept or reject.</p></div>
+      <div class="card"><h4>Seminar attendance rate</h4><p>Attended against applied, per seminar.</p></div>
+      <div class="card"><h4>Feedback completion</h4><p>The share of internships that end with a sent evaluation.</p></div>
+      <div class="card"><h4>Seminar to hire</h4><p>How many attendees later apply and are accepted.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 TAKEAWAY -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Key takeaway <span>(08)</span></div>
+      <h2>Reflection on the project</h2>
+    </div>
+    <div>
+      <p class="quote">Every tap a company makes becomes a notification a student reads.</p>
+      <p>Designing the company side of an ecosystem meant designing with the student’s screen in view: an accept here is good news there, and a skipped feedback form is a missing step in someone’s career. Reusing the student app’s tiles, tabs and tab bar kept both sides consistent and made the build faster.</p>
+      <p>Next time I would test the applicant review and seminar check-in with HR teams in Kenya before launch, and fix the contrast of the grey secondary text and empty stars, which don’t meet WCAG AA today.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Sources: <a href="https://myresource.co.ke/" target="_blank" rel="noopener">MyResource Kenya</a> · <a href="https://nation.africa/kenya/news/education/report-why-kenyan-graduates-struggle-to-find-employment-5597362" target="_blank" rel="noopener">Commission for University Education report (Nation)</a> · <a href="https://nation.africa/kenya/news/education/six-universities-release-25-000-graduates-into-shrinking-jobs-market-11246994" target="_blank" rel="noopener">KNBS Economic Survey 2026 (Nation)</a> · <a href="https://apps.apple.com/ke/app/my-resource-kenya/id6749287815" target="_blank" rel="noopener">App Store listing</a></span>
+    <a class="totop" href="#top">Back to top ↑</a>
+  </div>
+</footer>

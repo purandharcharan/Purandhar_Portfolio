@@ -1,0 +1,759 @@
+<div class="wrap hero">
+  <figure class="shot">
+    <img src="/projects/myinternship/study/screen-01.webp" alt="MyInternship screens: the University internship lane with status tiles, the internship list, the career office counsellor list and university chat" width="1740" height="767">
+    <figcaption>University lane · Internship search · Career office · Chat</figcaption>
+  </figure>
+
+  <div class="meta">
+    <div><h4>Company</h4><p><strong>ERP TOHAMA</strong><br>Developer of MyInternship, an internship app for students in Japan</p></div>
+    <div><h4>Timeline</h4><p><strong>Internship</strong><br>Service released in March 2025</p></div>
+    <div><h4>Role</h4><p><strong>Lead Designer</strong><br>I led the design of the student experience, from user flows to high-fidelity screens for mobile and web.</p></div>
+    <div><h4>Platforms</h4><p><strong>iOS, Android and web</strong><br>The same functions on every platform</p></div>
+  </div>
+</div>
+
+<nav class="snav" aria-label="Case study sections">
+  <div class="wrap">
+    <a href="https://myinternship.jp/en">Website ↗</a>
+    <a href="#introduction">Introduction</a>
+    <a href="#research">Research</a>
+    <a href="#define">Define</a>
+    <a href="#decisions">Decisions</a>
+    <a href="#final-design">Final design</a>
+    <a class="cta" href="https://apps.apple.com/us/app/my-internship-kenya/id6748784073" target="_blank" rel="noopener">App Store ↗</a>
+  </div>
+</nav>
+
+<!-- QUICK OVERVIEW -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div><div class="label">Quick overview</div></div>
+      <div>
+        <p class="lead">In Japan, internships are now the first step of job hunting, and some of them can count towards hiring. MyInternship puts the whole journey in one app: search, apply, schedule interviews and accept an offer, then log hours and give feedback during the internship, with the student’s university career office connected throughout.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section id="introduction">
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Introduction</div>
+      <h2>Stories worth telling about</h2>
+    </div>
+    <div>
+      <p>MyInternship is a job-hunting app for internships, built by ERP TOHAMA for university, junior college and graduate students in Japan, in every year of study. Universities that register with the system connect their career office too: students book counsellors, chat with staff, apply to internships open only to their university and receive university recommendations.</p>
+      <p>The timing matters. Japan’s job-hunting rules changed for students graduating in spring 2025: internships of five days or more that meet government requirements can now be used in hiring (<a href="https://www.cas.go.jp/jp/seisaku/shushoku_katsudou_yousei/2025nendosotu/2025betten4.pdf" target="_blank" rel="noopener">Cabinet Secretariat</a>). In a Jiji Press survey of 100 major companies, 68 had introduced employment-linked internships (<a href="https://japantimes.co.jp/business/2024/03/27/companies/employment-linked-internships" target="_blank" rel="noopener">The Japan Times</a>).</p>
+      <p>Yet a student’s internship journey is spread across tools: national job sites for listings, the university’s own system for counselling and campus postings, and whatever each company uses once the internship starts. My job was to bring that into one product for students, companies and universities.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 01 CHALLENGE -->
+<section>
+  <div class="wrap">
+    <div class="label">Challenge <span>(01)</span></div>
+    <div class="grid-2" style="margin-top:8px">
+      <div>
+        <h3 style="margin-top:0">What was the problem?</h3>
+        <ul>
+          <li>Internship search and university support live in different places. National job sites list internships and track entries; university systems handle counselling bookings and the postings sent to that university.</li>
+          <li>Students apply to many companies at once: 2025 graduates made 11 entries on average, according to Mynavi. Statuses, interview requests and deadlines are easy to lose.</li>
+          <li>Once an internship is confirmed, the student’s hours, expenses and feedback sit outside any job-hunting app.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">What are we solving?</h3>
+        <ul>
+          <li>One app for the whole internship: search, apply, interviews and offer, then timesheets and feedback.</li>
+          <li>A clear status for every application, so nothing waits unseen.</li>
+          <li>University support inside the same app, for universities that register.</li>
+          <li>Only the notifications that matter, and contact only with the companies a student chooses.</li>
+          <li>One design that works the same on iOS, Android and web.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Breakdown of the problem</h3>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h4>Find the right internship</h4><p>Compare dates, place, work style and deadline from the list, without opening every listing.</p></div>
+      <div class="card"><div class="n">02</div><h4>Always know what’s next</h4><p>See every application, interview request and offer by stage, in one place.</p></div>
+      <div class="card"><div class="n">03</div><h4>University in the loop</h4><p>Counsellor bookings, chat and university-only internships next to public ones, kept clearly apart.</p></div>
+      <div class="card"><div class="n">04</div><h4>Finish the internship in the app</h4><p>Timesheets, expenses and feedback after the offer, without switching tools.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETITORS -->
+<section id="research">
+  <div class="wrap">
+    <div class="label">Competitive analysis</div>
+    <h2>Competitive landscape</h2>
+    <p class="muted" style="margin:14px 0 0;max-width:70ch">Three types of tools Japanese students use for internships, compared with MyInternship. “—” means the feature wasn’t found in the store listing or pages checked in December 2026.</p>
+    <div class="tbl cmp">
+      <table>
+        <thead><tr><th>Platform</th><th>Internship search</th><th>Application status</th><th>Career office booking</th><th>University-only postings</th><th>During the internship</th><th>Contact model</th></tr></thead>
+        <tbody>
+          <tr class="us"><td>MyInternship<small>Internships, end to end</small></td><td>By ID, title and filters</td><td>Every stage, with interview requests and offer letters in the app</td><td>Book counsellors and chat with staff</td><td>Yes, plus university recommendations</td><td>Timesheets, expenses and feedback both ways</td><td>Students connect only with companies they choose</td></tr>
+          <tr><td>Mynavi<small>National job site</small></td><td>By company, industry, area, programme and dates</td><td>Applied list with a status per company</td><td>—</td><td>—</td><td>—</td><td>Messages and scouts from companies</td></tr>
+          <tr><td>OfferBox<small>Scout service</small></td><td>Companies search for students</td><td>Offers received</td><td>—</td><td>—</td><td>—</td><td>Companies send offers to students</td></tr>
+          <tr><td>University systems<small>e.g. Career-tasu UC</small></td><td>Postings sent to the university</td><td>A personal job-hunting page</td><td>Counselling and event booking</td><td>Yes, for that university</td><td>—</td><td>Run by the university</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="insight">
+      <div class="label">Key insight · who owns the internship?</div>
+      <h3>Job sites own the search. Universities own the support. No one owns the internship itself.</h3>
+      <div class="split">
+        <div class="sp"><span class="pill a">Search</span><h4>National job sites</h4><p>Mynavi covers search, seminars and an applied list, but stops at the entry. The university isn’t part of it.</p></div>
+        <div class="sp"><span class="pill a">Scouting</span><h4>Scout services</h4><p>OfferBox flips the model: students build a profile and companies make the first move.</p></div>
+        <div class="sp"><span class="pill a">Support</span><h4>University systems</h4><p>Career-tasu UC lets students book counselling and browse postings sent to their university, apart from the national sites.</p></div>
+        <div class="sp"><span class="pill s">End to end</span><h4>MyInternship</h4><p>Search, selection, the university’s support and the internship itself, for students, companies and universities in one place.</p></div>
+      </div>
+      <p><b class="k">What it meant for MyInternship</b> Design one student journey across three parties, from the first search to the last timesheet, and make it clear at every step whose move it is.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><h4>The gap MyInternship fills</h4><p>None of the tools checked covers the internship after the offer: hours, expenses and feedback.</p></div>
+      <div class="card"><h4>What we took</h4><p>Filterable search and a status per application from job sites, and counsellor booking from university systems.</p></div>
+      <div class="card"><h4>What we avoided</h4><p>Unsolicited scouts and notification noise. Students hear only from companies they chose.</p></div>
+    </div>
+    <p class="note">Sources: <a href="https://apps.apple.com/jp/app/id6478001589" target="_blank" rel="noopener">Mynavi app listing</a> · <a href="https://job.mynavi.jp/conts/2028/howto/applied/" target="_blank" rel="noopener">Mynavi applied list</a> · <a href="https://www.hrpro.co.jp/siteinsite_00520.php" target="_blank" rel="noopener">OfferBox</a> · <a href="https://www.waseda.jp/inst/career/news/2024/06/18/27051/" target="_blank" rel="noopener">Career-tasu UC at Waseda</a> · <a href="https://play.google.com/store/apps/details?id=com.erptohama.internship.jp&amp;hl=en" target="_blank" rel="noopener">MyInternship on Google Play</a></p>
+  </div>
+</section>
+
+<!-- PERSONAS -->
+<section>
+  <div class="wrap">
+    <div class="label">User persona</div>
+    <h2>Who MyInternship is designed for</h2>
+    <p class="muted" style="margin-top:14px;max-width:70ch">A proto-persona built from the business requirements and public research on job hunting in Japan. The name and details are illustrative. University career office staff are the second audience.</p>
+    <article class="persona wide">
+      <div class="pcol">
+        <header>
+          <div class="av" aria-hidden="true">YS</div>
+          <div><h3>Yui Sato</h3><p>20 · Third-year university student · Osaka · The early planner</p></div>
+        </header>
+        <div class="ptags"><span>First internship this summer</span><span>Applies to several companies</span><span>Her university has a career office</span></div>
+        <blockquote>“I just want to see where each application stands, without checking five places.”</blockquote>
+        <h4>MyInternship gives her</h4>
+        <p>One list of internships with dates, place, work style and deadline on every card. A tile for each selection stage, counsellor booking and chat with her career office, and timesheets and feedback once her internship starts.</p>
+      </div>
+      <div class="pcol">
+        <h4>Goals</h4>
+        <ul><li>Find internships that fit her studies and her summer</li><li>Never miss a deadline or an interview request</li><li>Get advice from her career office before she applies</li><li>Finish the internship with feedback she can use</li></ul>
+        <h4>Frustrations</h4>
+        <ul><li>Listings, emails and campus notices in different places</li><li>Not knowing which application is waiting on her</li><li>Booking a counsellor who turns out to be unavailable</li><li>Messages from companies she never applied to</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PAIN POINTS & EXPECTATIONS -->
+<section>
+  <div class="wrap">
+    <div class="label">Pain points &amp; expectations</div>
+    <h2>Where students get stuck, and what they expect instead</h2>
+    <div class="pe">
+      <div>
+        <h3>Pain points</h3>
+        <p><b>Scattered</b> Listings, university notices and company messages arrive through different tools.</p>
+        <p><b>Status</b> With many applications open, it’s unclear which one needs action.</p>
+        <p><b>Comparing</b> Dates, place and deadline are often only on the detail page.</p>
+        <p><b>Two relationships</b> Company and university conversations get mixed up.</p>
+        <p><b>Booking</b> Students can’t tell if a counsellor is free before trying to book.</p>
+        <p><b>After the offer</b> Hours, expenses and feedback are tracked outside the app.</p>
+      </div>
+      <div>
+        <h3>Expectations</h3>
+        <p><b>One place</b> Search, selection and the internship itself in one app.</p>
+        <p><b>Status at a glance</b> Every stage visible with a count.</p>
+        <p><b>Compare from the list</b> The facts that decide an application on the card.</p>
+        <p><b>Clear separation</b> University and company kept apart, in lists and in chat.</p>
+        <p><b>Know before booking</b> Availability and format shown up front.</p>
+        <p><b>Finish in the app</b> Timesheets and feedback where the offer was accepted.</p>
+        <p><b>No noise</b> Notifications only for what matters.</p>
+      </div>
+    </div>
+    <p class="note">Drawn from the business requirements and public research on job hunting in Japan, not formal user interviews.</p>
+  </div>
+</section>
+
+<!-- FROM PAIN POINTS TO DESIGN -->
+<section>
+  <div class="wrap">
+    <div class="label">Pain points → design</div>
+    <h2>From their pain points to the design</h2>
+    <div class="p2d">
+      <div class="p2d-head l">Where students get stuck</div>
+      <div></div>
+      <div class="p2d-head r">How the design solves it</div>
+
+      <div class="p2d-l"><span>Scattered</span><p>Listings, university notices and company messages arrive through different tools</p></div>
+      <div class="p2d-arrow" aria-hidden="true"><i>→</i></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>One app across three parties</b> — students, companies and universities, from search to timesheet</p></div>
+
+      <div class="p2d-l"><span>Status</span><p>With many applications open, it’s unclear which one needs action</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>A tile for each selection stage</b>, with a count, on the Internship tab</p></div>
+
+      <div class="p2d-l"><span>Comparing</span><p>Dates, place and deadline are often only on the detail page</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>An internship card with every deciding fact</b>: dates, place, work style and deadline</p></div>
+
+      <div class="p2d-l"><span>Two relationships</span><p>Company and university conversations get mixed up</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Separate lanes</b>: General, University and Confirmed internships, and University and Company chats</p></div>
+
+      <div class="p2d-l"><span>Booking</span><p>Students can’t tell if a counsellor is free before trying to book</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Availability and format on the counsellor card</b>, before the Book button</p></div>
+
+      <div class="p2d-l"><span>After the offer</span><p>Hours, expenses and feedback are tracked outside the app</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Weekly timesheets with expenses</b>, saved as drafts and sent for approval</p></div>
+    </div>
+    <p class="note">Notifications and the calendar support the same needs but aren’t shown in this mapping.</p>
+  </div>
+</section>
+
+<!-- 02 PROCESS -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Design process <span>(02)</span></div>
+      <h2>A process gives each decision a reason</h2>
+      <p class="muted" style="margin-top:16px">Three parties share one journey, so every screen has to say who acts next.</p>
+    </div>
+    <div>
+      <ol>
+        <li><strong>Understand</strong> — the business requirements, Japan’s job-hunting calendar and the new internship rules.</li>
+        <li><strong>Research</strong> — national job sites, scout services and university career systems.</li>
+        <li><strong>Define</strong> — the persona, journey stages and launch priorities.</li>
+        <li><strong>Flows</strong> — every path from search to timesheet, for students with and without a registered university.</li>
+        <li><strong>Wireframes</strong> — layouts for the tabs, cards and status tiles.</li>
+        <li><strong>High fidelity</strong> — final screens in Japanese, for mobile and web.</li>
+        <li><strong>Handoff and QA</strong> — specs and checks on the build.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 03 GOALS -->
+<section id="define">
+  <div class="wrap">
+    <div class="label">Design goals <span>(03)</span></div>
+    <h2>Five goals I used to judge every option</h2>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h4>Status at a glance</h4><p>A student can see what needs their action without opening anything.</p></div>
+      <div class="card"><div class="n">02</div><h4>Every card carries the facts</h4><p>Dates, place, work style and deadline on the card, in the same position every time.</p></div>
+      <div class="card"><div class="n">03</div><h4>Separate lanes</h4><p>Public, university-only and confirmed internships never blur together.</p></div>
+      <div class="card"><div class="n">04</div><h4>Respect students’ attention</h4><p>Only notifications that matter, and contact only with companies the student chose.</p></div>
+      <div class="card"><div class="n">05</div><h4>The same on every platform</h4><p>iOS, Android and web offer the same functions, in the same structure.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">User journey map</div>
+        <h2>Six stages from sign-up to a finished internship</h2>
+      </div>
+      <div><p>A confirmed internship is a milestone; the success moment is finishing it with feedback. Each stage maps what the student does, thinks and feels, where it hurts, and what I designed for it.</p></div>
+    </div>
+    <div class="jmap-wrap">
+      <div class="jmap">
+        <div class="jl"></div><div class="jphase free">Search · apply</div><div class="jphase paid">Land · do the internship</div>
+        <div class="jl">Stage</div><div class="jh"><b>1</b>Register</div><div class="jh"><b>2</b>Find</div><div class="jh"><b>3</b>Apply</div><div class="jh"><b>4</b>Interviews</div><div class="jh"><b>5</b>Offer</div><div class="jh win"><b>6</b>Do the internship</div>
+        <div class="jl">Doing</div><div class="jc">Sign up free, fill in a profile</div><div class="jc">Search by title or ID, filter, save favourites</div><div class="jc">Apply, or ask the career office first</div><div class="jc">Answer company and university interview requests</div><div class="jc">Check the offer letter and respond</div><div class="jc">Log hours and expenses, send feedback</div>
+        <div class="jl">Thinking</div><div class="jc q">“Do I need a separate CV?”</div><div class="jc q">“Which of these fits my summer?”</div><div class="jc q">“Is this one worth applying to?”</div><div class="jc q">“When is my interview again?”</div><div class="jc q">“Did I get it?”</div><div class="jc q">“How do I send my hours?”</div>
+        <div class="jl">Feeling</div><div class="jemo"><svg viewBox="0 0 600 120" role="img" aria-label="Expected emotion across the six stages: hopeful, curious, unsure, anxious, relieved, then confident"><line x1="0" y1="60" x2="600" y2="60" stroke="#26334D" stroke-dasharray="4 4"/><polyline points="50,45 150,35 250,70 350,88 450,30 550,22" fill="none" stroke="#5E6B82" stroke-width="1.5"/><circle cx="50" cy="45" r="7" fill="#3DB4F2"/><circle cx="150" cy="35" r="7" fill="#3DB4F2"/><circle cx="250" cy="70" r="7" fill="#FF9A2E"/><circle cx="350" cy="88" r="7" fill="#FF9A2E"/><circle cx="450" cy="30" r="7" fill="#3DB4F2"/><circle cx="550" cy="22" r="8" fill="#3DB4F2"/><g font-family="Inter,sans-serif" font-size="12" fill="#A4B1C4" text-anchor="middle"><text x="50" y="70">Hopeful</text><text x="150" y="60">Curious</text><text x="250" y="95">Unsure</text><text x="350" y="112">Anxious</text><text x="450" y="55">Relieved</text><text x="550" y="47">Confident</text></g></svg></div>
+        <div class="jl">Touchpoints</div><div class="jc m">Web or app sign-up, profile</div><div class="jc m">Internship list, filters, Dashboard</div><div class="jc m">Internship details, career office</div><div class="jc m">Status tiles, calendar, chat</div><div class="jc m">Offer letter, Confirmed lane</div><div class="jc m">Timesheet, expenses, feedback</div>
+        <div class="jl">Pain points</div><div class="jc pain">Retyping the same details for every company</div><div class="jc pain">Opening every listing to compare</div><div class="jc pain">No easy way to ask the university first</div><div class="jc pain">Requests from two sides, easy to miss</div><div class="jc pain">Offers buried in email</div><div class="jc pain">Hours and expenses kept outside the app</div>
+        <div class="jl">Design response</div><div class="jc fix">Resume created automatically from the profile</div><div class="jc fix">Cards with dates, place, work style and deadline</div><div class="jc fix">Counsellor booking and chat in the same app</div><div class="jc fix">A tile per stage; university and company apart</div><div class="jc fix">Offer letters answered in the app</div><div class="jc fix">Weekly timesheets with save, approval and expenses</div>
+      </div>
+    </div>
+    <p class="note">Emotions are expected, not measured: the map is a hypothesis built from public research and the business requirements. Scroll sideways on a phone.</p>
+  </div>
+</section>
+
+<!-- INFORMATION ARCHITECTURE -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Information architecture</div>
+        <h2>Five tabs, with the dashboard at the centre</h2>
+      </div>
+      <div><p>Internship holds everything a student applies to, in three lanes. Chat keeps the university and companies apart. The dashboard sits in the centre of the tab bar, and notifications stay in the header on every tab.</p></div>
+    </div>
+    <div class="flow ia" style="margin-top:32px"><svg viewBox="0 0 1080 470" role="img" aria-label="MyInternship information architecture: five tabs, Internship, Chat, Dashboard, Calendar and Profile, with notifications in the header" font-family="Inter, sans-serif">
+      <text x="24" y="32" font-family="Manrope,Inter,sans-serif" font-size="17" font-weight="700" fill="#E9EEF6">Five tabs, with notifications one tap away on every screen</text>
+      <rect x="390" y="56" width="300" height="44" rx="10" fill="#18233A" stroke="#26334D"/><text x="540" y="83" text-anchor="middle" font-size="14" fill="#E9EEF6">Header · Notifications</text>
+      <g stroke="#5E6B82" stroke-width="1.25" fill="none"><path d="M540 100V130M120 130H960M120 130V156M330 130V156M540 130V156M750 130V156M960 130V156"/></g>
+      <g font-size="15" font-weight="700" text-anchor="middle">
+        <rect x="30" y="156" width="180" height="48" rx="10" fill="#18233A" stroke="#3DB4F2"/><text x="120" y="186" fill="#E9EEF6">Internship</text>
+        <rect x="240" y="156" width="180" height="48" rx="10" fill="#18233A" stroke="#3DB4F2"/><text x="330" y="186" fill="#E9EEF6">Chat</text>
+        <rect x="450" y="156" width="180" height="48" rx="24" fill="rgba(61,180,242,.16)" stroke="#3DB4F2" stroke-width="2"/><text x="540" y="186" fill="#E9EEF6">Dashboard · centre</text>
+        <rect x="660" y="156" width="180" height="48" rx="10" fill="#18233A" stroke="#3DB4F2"/><text x="750" y="186" fill="#E9EEF6">Calendar</text>
+        <rect x="870" y="156" width="180" height="48" rx="10" fill="#18233A" stroke="#3DB4F2"/><text x="960" y="186" fill="#E9EEF6">Profile</text>
+      </g>
+      <g font-size="13" fill="#A4B1C4" text-anchor="middle">
+        <g fill="#111A2C" stroke="#26334D"><rect x="40" y="230" width="160" height="40" rx="8"/><rect x="40" y="280" width="160" height="40" rx="8"/><rect x="40" y="330" width="160" height="40" rx="8"/><rect x="40" y="390" width="160" height="56" rx="8"/>
+        <rect x="250" y="230" width="160" height="40" rx="8"/><rect x="250" y="280" width="160" height="40" rx="8"/>
+        <rect x="460" y="230" width="160" height="40" rx="8"/><rect x="460" y="280" width="160" height="40" rx="8"/>
+        <rect x="670" y="230" width="160" height="40" rx="8"/>
+        <rect x="880" y="230" width="160" height="40" rx="8"/><rect x="880" y="280" width="160" height="40" rx="8"/><rect x="880" y="330" width="160" height="40" rx="8"/></g>
+        <text x="120" y="255">General</text><text x="120" y="305">University</text><text x="120" y="355">Confirmed</text><text x="120" y="413">Details · apply</text><text x="120" y="432">status tiles · offer</text>
+        <text x="330" y="255">University</text><text x="330" y="305">Company</text>
+        <text x="540" y="255">Internships by place</text><text x="540" y="305">All internships</text>
+        <text x="750" y="255">Interviews and events</text>
+        <text x="960" y="255">Profile and resume</text><text x="960" y="305">Career office</text><text x="960" y="355">Settings</text>
+      </g>
+      <text x="24" y="460" font-size="12" fill="#A4B1C4">The University lane, university chat and career office appear only for students whose university is registered.</text>
+    </svg></div>
+    <p class="note">A confirmed internship adds its own screens: the timesheet, expenses and feedback.</p>
+  </div>
+</section>
+
+<!-- 04 USER FLOW -->
+<section>
+  <div class="wrap">
+    <div class="label">User flow <span>(04)</span></div>
+    <h2>Structuring the path from search to timesheet</h2>
+    <p class="muted" style="margin:14px 0 28px;max-width:60ch">I mapped the flow before designing screens, so every branch had a screen and none ended in a dead end.</p>
+    <div class="flow">
+      <svg viewBox="0 0 760 370" role="img" aria-label="Interview requests can come from the company or the university, and both lead to the same offer and internship" font-family="Inter, sans-serif" font-size="13">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5E6B82"/></marker></defs>
+        <text x="20" y="26" font-family="Manrope, sans-serif" font-size="16" font-weight="700" fill="#E9EEF6">Two sides can ask for an interview; one offer path follows</text>
+        <text x="20" y="46" font-size="12" fill="#A4B1C4">Core flow for a student whose university is registered</text>
+        <g fill="none" stroke="#5E6B82" stroke-width="1.25">
+          <path d="M178 90H202" marker-end="url(#ar)"/><path d="M358 90H382" marker-end="url(#ar)"/><path d="M538 90H562" marker-end="url(#ar)"/>
+          <path d="M640 114V160" marker-end="url(#ar)"/><path d="M460 114V160" marker-end="url(#ar)"/>
+          <path d="M640 208V246" marker-end="url(#ar)"/><path d="M460 208V246H560" marker-end="url(#ar)"/>
+          <path d="M562 270H486" marker-end="url(#ar)"/>
+          <path d="M330 270H254" marker-end="url(#ar)"/>
+          <path d="M150 294V312" marker-end="url(#ar)"/>
+        </g>
+        <g fill="#111A2C" stroke="#3A4A66" stroke-width="1.25">
+          <rect x="22" y="66" width="156" height="48" rx="8"/><rect x="202" y="66" width="156" height="48" rx="8"/><rect x="382" y="66" width="156" height="48" rx="8"/><rect x="562" y="66" width="156" height="48" rx="8"/>
+          <rect x="382" y="160" width="156" height="48" rx="8"/><rect x="562" y="160" width="156" height="48" rx="8"/>
+          <rect x="562" y="246" width="156" height="48" rx="8"/><rect x="330" y="246" width="156" height="48" rx="8"/>
+        </g>
+        <rect x="72" y="246" width="180" height="48" rx="8" fill="rgba(61,180,242,.14)" stroke="#3DB4F2" stroke-width="2"/>
+        <rect x="72" y="312" width="180" height="44" rx="8" fill="#111A2C" stroke="#3A4A66"/>
+        <g fill="#E9EEF6" text-anchor="middle">
+          <text x="100" y="94">Dashboard</text><text x="280" y="94">Internship list</text><text x="460" y="94">Details · apply</text><text x="640" y="94">Application sent</text>
+          <text x="460" y="182">University</text><text x="460" y="198" font-size="11.5" fill="#A4B1C4">interview or recommendation</text>
+          <text x="640" y="182">Company</text><text x="640" y="198" font-size="11.5" fill="#A4B1C4">interview request</text>
+          <text x="640" y="274">Result</text><text x="408" y="274">Offer letter</text>
+          <text x="162" y="268">Confirmed</text><text x="162" y="284" font-size="11.5" fill="#A4B1C4">internship starts</text>
+          <text x="162" y="339">Timesheet · feedback</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- MOSCOW -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Definition of features</div>
+        <h2>Prioritising with MoSCoW</h2>
+      </div>
+      <div><p>The Must features cover the path from sign-up to a confirmed internship. University integration came next, because it only applies to registered universities.</p></div>
+    </div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Priority</th><th>Features</th></tr></thead>
+        <tbody>
+          <tr><td>Must have</td><td>Sign-up and profile · Internship search and filters · Apply · Status for every selection stage · Interview requests and results · Offer letters · Chat with companies</td></tr>
+          <tr><td>Should have</td><td>University lane · Career office booking and chat · University-only internships and recommendations · Timesheets and expenses · Feedback both ways · Calendar</td></tr>
+          <tr><td>Could have</td><td>Dashboard charts · Favourites · Automatic resume · Web version with the same functions</td></tr>
+          <tr><td>Won’t have (for now)</td><td>Unsolicited scouts from companies · Promotional notifications</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 05 LOW-FI -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Low-fidelity wireframes <span>(05)</span></div>
+      <h2>Structure before style</h2>
+    </div>
+    <div>
+      <p>Wireframes settled the three lanes, the status tiles and the card anatomy before any colour. Each layout was checked with real Japanese text, which runs longer in places like company names and counsellor bios, so nothing is truncated.</p>
+      <div class="ph"><b>Screens to add</b>Wireframes from the Figma file: Internship tab, internship card, timesheet</div>
+    </div>
+  </div>
+</section>
+
+<!-- ONBOARDING -->
+<section id="final-design">
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Onboarding</div>
+      <h2>Register once, apply everywhere</h2>
+      <p class="muted" style="margin-top:14px">One profile does the work of a CV for every company.</p>
+    </div>
+    <div>
+      <ul>
+        <li><strong>Free sign-up</strong> on the web or in the app, with the same account and functions on both.</li>
+        <li><strong>One profile, one resume.</strong> The resume is created automatically from the registered information, so students don’t write a new one for each company.</li>
+        <li><strong>University link.</strong> If the student’s university is registered, the University lane, career office and university chat switch on.</li>
+        <li><strong>Edit any time</strong> from the Profile screen, including the email address.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <div class="wrap">
+    <div class="label">Features</div>
+    <h2>Six features across the internship journey</h2>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(01)</span></div>
+        <h3>Dashboard</h3>
+        <p>The centre tab shows when and where internships happen: a monthly chart by place, filtered by prefecture, and a breakdown of all internships by month. It helps students plan around the summer and winter peaks.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myinternship/study/screen-02.webp" alt="Dashboard: a bar chart of internships by month for Tokyo, and a donut chart of all internships for January" width="822" height="1462" loading="lazy"><figcaption>Internships by month and place</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(02)</span></div>
+        <h3>Internship search and cards</h3>
+        <p>Students search by internship ID or title and narrow the list with filters. Each card shows the company and industry, the internship ID and title, an onsite or remote tag, start and end dates, place and the application deadline, with a favourite button and Details.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myinternship/study/screen-03.webp" alt="General internship list: search by internship ID or title, a filter button and internship cards with dates, place and deadline" width="822" height="1462" loading="lazy"><figcaption>Every deciding fact on the card</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(03)</span></div>
+        <h3>Three lanes and status tiles</h3>
+        <p>The Internship tab splits into General, University and Confirmed. In the University lane, a tile for each selection stage shows a count: internships, applied, university interview requests, university interviews, recommendations and company interview requests.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myinternship/study/screen-04.webp" alt="Internship tab with General, University and Confirmed lanes, and blue status tiles with counts" width="822" height="1462" loading="lazy"><figcaption>A tile per stage, with a count</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(04)</span></div>
+        <h3>Career office</h3>
+        <p>Students see their university’s counsellors, each with an availability tag, a remote or onsite tag, faculty, place and a short introduction. Book opens the booking; Profile details shows more.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myinternship/study/screen-05.webp" alt="Career office counsellor list: each counsellor card shows availability, remote or onsite, faculty, prefecture, an introduction, and Book and Profile details buttons" width="822" height="1462" loading="lazy"><figcaption>Availability before booking</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(05)</span></div>
+        <h3>Chat with the university and companies</h3>
+        <p>Chat has two tabs. University shows the student’s university and its career counsellors, with search and the time of the last message. Company holds conversations with employers, kept apart.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myinternship/study/screen-06.webp" alt="Chat with University and Company tabs: the university at the top, search, and a list of career counsellors with last message times" width="822" height="1462" loading="lazy"><figcaption>University and company, in separate tabs</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(06)</span></div>
+        <h3>Timesheets and expenses</h3>
+        <p>Once an internship is confirmed, students log each day’s task, hours and break by week. Save keeps a draft, Request approval sends the week, and Submit all sends the whole internship. Expenses sit in their own tab.</p>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/myinternship/study/screen-07.webp" alt="Timesheet for a confirmed internship: year, month and week selectors, Save and Request approval buttons, and a row per day with task, hours and break" width="822" height="1462" loading="lazy"><figcaption>A week of hours, saved or sent</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 USABILITY -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Usability study <span>(06)</span></div>
+      <h2>What I’d test with students</h2>
+    </div>
+    <div>
+      <p>These are the first tests I’d run with third-year students and career office staff, each tied to a design decision:</p>
+      <ul>
+        <li><strong>Find the deadline.</strong> Can a student name the next application deadline from the list, without opening a listing? (decision 03)</li>
+        <li><strong>What needs me?</strong> Can a student say which stage is waiting on them from the status tiles alone? (decision 02)</li>
+        <li><strong>Book a counsellor.</strong> Do students choose an available counsellor first time? (decision 04)</li>
+        <li><strong>Send a week.</strong> Do students understand the difference between Save and Request approval? (decision 06)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- KEY DECISIONS -->
+<section id="decisions">
+  <div class="wrap">
+    <div class="label">Key decisions, stage by stage</div>
+    <h2>Six decisions along the student journey</h2>
+    <p class="muted" style="margin:14px 0 0;max-width:70ch">The success moment is a student finishing an internship with feedback. Every decision below follows the same order: the problem, the option considered, the final solution and its trade-off.</p>
+
+    <ol class="stages">
+      <li><a href="#d-find"><b>1</b>Find</a></li>
+      <li><a href="#d-track"><b>2</b>Track</a></li>
+      <li><a href="#d-uni"><b>3</b>University</a></li>
+      <li><a href="#d-do"><b>4</b>Do the internship</a></li>
+    </ol>
+
+    <article class="decision" id="d-find">
+      <div class="dstage">Stage 1 · Find · Decision 01</div>
+      <h3>Three lanes, not one list</h3>
+      <p><b class="k">Problem</b> Public internships, university-only internships and confirmed internships need different actions. In one list, a student can’t tell which is which, or which internships only their university can see.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>One list with a filter for type. Fewer tabs, but the most important difference, who the internship is for, becomes a setting students have to remember.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Three tabs on the Internship screen: General, University and Confirmed. Each lane has its own actions, and the University lane appears only for registered universities.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> One more decision at the top of the screen, and students whose university isn’t registered see fewer lanes than their friends.</p>
+      <div class="phones narrow">
+        <figure class="ph-img"><span class="pill s">General</span><img src="/projects/myinternship/study/screen-03.webp" alt="General lane: public internship list" width="822" height="1462" loading="lazy"><figcaption>Public internships with search and filters</figcaption></figure>
+        <figure class="ph-img"><span class="pill s">University</span><img src="/projects/myinternship/study/screen-04.webp" alt="University lane: status tiles for university internships" width="822" height="1462" loading="lazy"><figcaption>University internships and their stages</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision" id="d-track">
+      <div class="dstage">Stage 2 · Track · Decision 02</div>
+      <h3>A tile for every selection stage</h3>
+      <p><b class="k">Problem</b> A student applying to many companies needs to see, at a glance, what is waiting on them: an interview request, a recommendation or an offer.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>One list of applications with a status chip on each row. Detailed, but the student has to read every row to find the ones that need action.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A tile per stage with a large count: internships, applied, university interview requests, university interviews, recommendations and company interview requests. Tapping a tile opens that stage.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> Tiles take more height than a list, so the later stages sit below the fold on smaller phones.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Status tiles</span><img src="/projects/myinternship/study/screen-08.webp" alt="Close-up of the status tiles: internships 50, applied 25, university interview requests 50, university interviews 25, recommendations and company interview requests" width="762" height="728" loading="lazy"><figcaption>Counts by stage, readable in a second</figcaption></figure>
+        <figure class="ph-img"><span class="pill s">Dashboard</span><img src="/projects/myinternship/study/screen-09.webp" alt="Close-up of the dashboard chart of internships by month for Tokyo" width="782" height="638" loading="lazy"><figcaption>The wider picture: when internships happen</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision" id="d-card">
+      <div class="dstage">Stage 1 · Find · Decision 03</div>
+      <h3>Every deciding fact on the card</h3>
+      <p><b class="k">Problem</b> Students decide whether to apply on a few facts: when it runs, where, whether it’s onsite or remote, and when applications close. Opening every listing to check is slow.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>A compact card with the company and title only. More cards per screen, but every comparison means opening a listing.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A card with the company and industry, internship ID, title, an onsite or remote tag, start and end dates, place and application deadline, plus a favourite button and Details. Search works by ID or title, because career offices and companies refer to internships by ID.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> Taller cards: about two per screen instead of four.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Card</span><img src="/projects/myinternship/study/screen-10.webp" alt="Close-up of an internship card: company, industry, internship ID, title, onsite tag, start date, end date, place, application deadline, favourite and Details" width="754" height="428" loading="lazy"><figcaption>Dates, place, work style and deadline together</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision" id="d-uni">
+      <div class="dstage">Stage 3 · University · Decision 04</div>
+      <h3>Show availability before the Book button</h3>
+      <p><b class="k">Problem</b> Booking a counsellor who isn’t free wastes a student’s time and the career office’s.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>A list of names that opens a calendar. Simple, but students learn a counsellor is busy only after choosing them.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A counsellor card with an availability tag (available or not available), a remote or onsite tag, faculty, place and a short introduction, then Book and Profile details buttons.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> Availability has to stay in sync with the career office’s own schedule, or the tag misleads.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Counsellor card</span><img src="/projects/myinternship/study/screen-11.webp" alt="Close-up of a counsellor card with a not available tag, remote or onsite tag, faculty, prefecture, introduction, Book and Profile details" width="754" height="654" loading="lazy"><figcaption>Availability and format, before booking</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision">
+      <div class="dstage">Stage 3 · University · Decision 05</div>
+      <h3>Two chats, not one inbox</h3>
+      <p><b class="k">Problem</b> A student talks to their career office and to companies, and the tone and stakes differ. In one inbox, a counsellor’s advice and an employer’s message sit side by side.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>One inbox sorted by recent messages. Familiar from messaging apps, but the two relationships blur.</p></div>
+        <div class="opt final"><span>Final solution</span><p>University and Company tabs. The university tab starts with the university itself, then its counsellors, with search and last-message times.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> One extra tap to switch, and a new message in the other tab needs its own indicator.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Chat</span><img src="/projects/myinternship/study/screen-12.webp" alt="Close-up of chat: University and Company tabs, the university, search and counsellors with last message times" width="822" height="484" loading="lazy"><figcaption>University and company kept apart</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision" id="d-do">
+      <div class="dstage">Stage 4 · Do the internship · Decision 06</div>
+      <h3>Save a draft, send for approval</h3>
+      <p><b class="k">Problem</b> Students fill in hours across the week, but the company approves them. Sending each change straight to the company creates noise and mistakes.</p>
+      <div class="opts">
+        <div class="opt"><span>Option considered</span><p>A single Submit button per day. Quick, but every edit becomes a new approval for the company.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A week view with Save (outlined) for drafts and Request approval (filled) to send the week, plus Submit all for the whole internship. Expenses sit in their own tab.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> Two similar actions side by side, so their visual weight has to make the difference clear.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill s">Timesheet</span><img src="/projects/myinternship/study/screen-13.webp" alt="Close-up of the timesheet: Timesheet and Expenses tabs, year, month and week selectors, Save and Request approval, and the first day row" width="778" height="392" loading="lazy"><figcaption>Save outlined, Request approval filled</figcaption></figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- REJECTED VS SELECTED -->
+<section>
+  <div class="wrap">
+    <div class="label">Rejected design vs selected design</div>
+    <h2>Each decision weighed at least two options</h2>
+    <p class="muted" style="margin-top:14px;max-width:60ch">The rejected option was usually not wrong; it just broke a design goal.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Surface</th><th><span class="pill r">Rejected</span></th><th><span class="pill s">Selected</span></th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Internship tab</td><td>One list with a type filter</td><td>General, University and Confirmed lanes</td><td>Separate lanes (goal 3).</td></tr>
+          <tr><td>Application status</td><td>A list with a status chip per row</td><td>A tile per stage with a count</td><td>Status at a glance (goal 1).</td></tr>
+          <tr><td>Internship card</td><td>Company and title only</td><td>Dates, place, work style and deadline on the card</td><td>Every card carries the facts (goal 2).</td></tr>
+          <tr><td>Career office</td><td>Names that open a calendar</td><td>Availability and format on each card</td><td>No wasted bookings.</td></tr>
+          <tr><td>Chat</td><td>One inbox</td><td>University and Company tabs</td><td>Separate lanes (goal 3).</td></tr>
+          <tr><td>Timesheet</td><td>Submit per day</td><td>Save, Request approval, Submit all</td><td>Fewer approvals for companies.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">The screens for these comparisons are in the key decisions above.</p>
+  </div>
+</section>
+
+<!-- DESIGN GUIDE -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Design guide</div>
+        <h2>Navy for structure, orange for attention</h2>
+      </div>
+      <div><p>A light interface with deep blue structure. Contrast was checked against white for every colour; two accents don’t pass for small text and are listed as fixes below.</p></div>
+    </div>
+    <div class="sw">
+      <div><i style="background:#004C98"></i><p><b>Navy</b>#004C98 · header, status tiles, primary buttons · white text 8.4:1</p></div>
+      <div><i style="background:#27187E"></i><p><b>Indigo</b>#27187E · Filter, Details, links · 13.8:1 on white</p></div>
+      <div><i style="background:#FF8602"></i><p><b>Orange</b>#FF8602 · brand mark, notification dot · 2.4:1, not for text</p></div>
+      <div><i style="background:#E89E32"></i><p><b>Amber tag</b>#E89E32 · onsite and remote tags · white text 2.2:1, fails AA</p></div>
+      <div><i style="background:#028AC7"></i><p><b>Sky</b>#028AC7 · logo · 3.8:1, large text and icons only</p></div>
+      <div><i style="background:#FFFFFF"></i><p><b>White</b>#FFFFFF · background and cards</p></div>
+    </div>
+    <div class="cards">
+      <div class="card"><h4>Type</h4><p>A Japanese sans-serif for text and a geometric sans for numbers, IDs and dates. Dates use YYYY-MM-DD.</p></div>
+      <div class="card"><h4>Layout</h4><p>Five-tab bar with a raised central dashboard button. Long Japanese text wraps; nothing is truncated.</p></div>
+      <div class="card"><h4>Components</h4><p>Underlined tabs, status tiles, internship and counsellor cards, pill tags, and filled and outlined buttons.</p></div>
+      <div class="card"><h4>Fix next</h4><p>Onsite and remote tags: dark text on a lighter amber, or a darker amber with white text, to reach 4.5:1.</p></div>
+    </div>
+    <div class="ph"><b>Screens to add</b>Style guide and components from the Figma file</div>
+  </div>
+</section>
+
+<!-- FINAL HI-FI -->
+<section>
+  <div class="wrap">
+    <div class="label">Final version of high-fidelity design</div>
+    <h2>The student app, end to end</h2>
+    <p class="muted" style="margin:14px 0 28px;max-width:60ch">Final screens as published on Google Play, in Japanese.</p>
+    <div class="phones">
+      <figure class="ph-img"><img src="/projects/myinternship/study/screen-02.webp" alt="Dashboard" width="822" height="1462" loading="lazy"><figcaption>Dashboard</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/myinternship/study/screen-04.webp" alt="University lane" width="822" height="1462" loading="lazy"><figcaption>University lane</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/myinternship/study/screen-03.webp" alt="Internship list" width="822" height="1462" loading="lazy"><figcaption>Internship list</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/myinternship/study/screen-05.webp" alt="Career office" width="822" height="1462" loading="lazy"><figcaption>Career office</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/myinternship/study/screen-07.webp" alt="Timesheet" width="822" height="1462" loading="lazy"><figcaption>Timesheet</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/myinternship/study/screen-06.webp" alt="Chat" width="822" height="1462" loading="lazy"><figcaption>Chat</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ANNOTATED CARDS -->
+<section>
+  <div class="wrap">
+    <div class="label">Annotated component cards</div>
+    <h2>Why each part of a card is there</h2>
+    <div class="grid-2" style="margin-top:28px">
+      <div>
+        <h3 style="margin-top:0">Internship card</h3>
+        <ul>
+          <li><strong>Company and industry</strong> — who the internship is with, before the title.</li>
+          <li><strong>Internship ID</strong> — the reference career offices and companies use, and searchable.</li>
+          <li><strong>Work style tag</strong> — onsite or remote, always in the same position.</li>
+          <li><strong>Dates, place, deadline</strong> — one icon per fact, in a fixed order.</li>
+          <li><strong>Favourite and Details</strong> — save now, decide later.</li>
+        </ul>
+        <h3>Status tile</h3>
+        <ul><li><strong>Stage name and a large count</strong> — the number is what the eye finds first.</li></ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Counsellor card</h3>
+        <ul>
+          <li><strong>Availability tag</strong> — available or not, before anything else.</li>
+          <li><strong>Remote or onsite</strong> — how the meeting would happen.</li>
+          <li><strong>Faculty and place</strong> — whether this counsellor knows the student’s field.</li>
+          <li><strong>Book and Profile details</strong> — one primary action, one secondary.</li>
+        </ul>
+        <h3>Timesheet row</h3>
+        <ul>
+          <li><strong>Date block</strong> — day and weekday in a solid block, easy to scan down the week.</li>
+          <li><strong>Task, hours and break</strong> — everything a company checks before approving.</li>
+          <li><strong>Edit icon</strong> — change a day without leaving the week.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 IMPACT -->
+<section>
+  <div class="wrap">
+    <div class="label">Impact created <span>(07)</span></div>
+    <h2>From requirements to a live app on three platforms</h2>
+    <p class="lead" style="margin-top:18px;max-width:68ch">MyInternship is live on the App Store, Google Play and the web, with the same functions everywhere. It brings students, companies and university career offices into one journey, from the first search to the last timesheet.</p>
+    <div class="metrics" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+      <div class="metric done"><div class="v">Live</div><p>On the <a href="https://apps.apple.com/us/app/my-internship-kenya/id6748784073" target="_blank" rel="noopener">App Store</a>, <a href="https://play.google.com/store/apps/details?id=com.erptohama.internship.jp&amp;hl=en" target="_blank" rel="noopener">Google Play</a> and the <a href="https://myinternship.jp/en" target="_blank" rel="noopener">web</a></p></div>
+      <div class="metric done"><div class="v">Mar 2025</div><p>Service released</p></div>
+      <div class="metric done"><div class="v">3</div><p>Parties in one journey: students, companies and universities</p></div>
+      <div class="metric done"><div class="v">5</div><p>Tabs, with the dashboard at the centre</p></div>
+      <div class="metric done"><div class="v">6</div><p>Selection stages shown as tiles in the University lane</p></div>
+      <div class="metric done"><div class="v">1</div><p>Profile that becomes the resume for every company</p></div>
+    </div>
+    <h3>What I’d measure next</h3>
+    <p class="muted" style="max-width:75ch">These four numbers would show whether the core decisions hold.</p>
+    <div class="cards">
+      <div class="card"><h4>Application → confirmed internship</h4><p>The share of applications that end in a confirmed internship.</p></div>
+      <div class="card"><h4>Interview request response time</h4><p>Whether status tiles help students answer requests sooner.</p></div>
+      <div class="card"><h4>Timesheets approved on time</h4><p>Whether Save and Request approval reduce rework for companies.</p></div>
+      <div class="card"><h4>Career office bookings</h4><p>How many students in registered universities book a counsellor.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 TAKEAWAY -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Key takeaway <span>(08)</span></div>
+      <h2>Reflection on the project</h2>
+    </div>
+    <div>
+      <p class="quote">When three parties share one journey, every screen has to say whose move it is.</p>
+      <p>Designing for students, companies and universities at once taught me to separate relationships before features: lanes for who an internship is for, tabs for who you’re talking to, and tiles for what is waiting on you. Designing in Japanese meant testing every layout with real text lengths and local formats, such as YYYY-MM-DD dates and prefecture names.</p>
+      <p>Next time I would run usability sessions with third-year students and career office staff before launch, and fix the contrast of the onsite and remote tags, which don’t meet WCAG AA today.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Sources: <a href="https://www.cas.go.jp/jp/seisaku/shushoku_katsudou_yousei/2025nendosotu/2025betten4.pdf" target="_blank" rel="noopener">Cabinet Secretariat, job-hunting rules</a> · <a href="https://japantimes.co.jp/business/2024/03/27/companies/employment-linked-internships" target="_blank" rel="noopener">The Japan Times</a> · <a href="https://job.mynavi.jp/conts/2027/tok/global/schedule/index_en.html" target="_blank" rel="noopener">Mynavi job-hunting schedule</a> · <a href="https://play.google.com/store/apps/details?id=com.erptohama.internship.jp&amp;hl=en" target="_blank" rel="noopener">MyInternship on Google Play</a></span>
+    <a class="totop" href="#top">Back to top ↑</a>
+  </div>
+</footer>
