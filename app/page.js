@@ -73,7 +73,9 @@ export default function Home(){
       <div className="meta"><b/> Mobile app &amp; web design</div>
       <h2>Selected work<em>.</em></h2>
       <article className="feature">
-        <div className="shots">{['Contest selection','Private league chat','Inviting friends to a pool','Survivor pool standings'].map((alt,i)=><img key={alt} src={sitePath('/projects/')+'runtiva-'+i+'.jpg'} alt={alt} width="600" height="1300" loading="lazy"/>)}</div>
+        <a href={sitePath('/case-study/runtiva/')}>
+          <img className="runtivaCover" loading="lazy" src={sitePath('/projects/runtiva/cover.png')} alt="Runtiva — One app. Every format. One wallet. Lineup builder, home and Survivor Classic on mobile." width="1920" height="1080"/>
+        </a>
         <div className="featureCopy">
           <div><div className="meta"><b/> BigTapp Analytics · Fantasy sports</div><h3>Runtiva</h3>
           <div className="actions"><CaseLink slug="runtiva" name="Runtiva"/><a href={links[5]}>Live website ↗</a><PlayLink slug="runtiva"/></div></div>
