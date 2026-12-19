@@ -1,0 +1,916 @@
+<div class="wrap hero">
+  <figure class="shot">
+    <img src="/projects/runtiva/study/screen-01.webp" alt="Runtiva Home, a joined private contest, a group screen and the Survivor pool intro" width="1644" height="1310">
+    <figcaption>Home · Contest joined · Group · Survivor pool</figcaption>
+  </figure>
+
+  <div class="meta">
+    <div><h4>Company</h4><p><strong>Runtiva</strong><br>Daily fantasy sports (DFS) startup for the US market</p></div>
+    <div><h4>Timeline</h4><p><strong>January 2025 – ongoing</strong></p></div>
+    <div><h4>Role</h4><p><strong>Senior UX Designer</strong><br>I owned the money layer (wallet, deposit, withdrawal) from day one. After the product pivoted, I took on the core loop (Home, contest discovery, team creation, My Games) and the design system. I led each surface from the brief to handoff: research, flows, interactive prototypes, high-fidelity screens and QA, working closely with my manager, product and engineering.</p></div>
+    <div><h4>Team</h4><p><strong>02</strong> Product Designers (including me)<br><span class="todo">Add: PM count</span><br><span class="todo">Add: engineer count</span><br><span class="todo">Add: other roles</span></p></div>
+  </div>
+</div>
+
+<nav class="snav" aria-label="Case study sections">
+  <div class="wrap">
+    <a href="https://runtiva.com/">Website ↗</a>
+    <a href="#introduction">Introduction</a>
+    <a href="#research">Research</a>
+    <a href="#define">Define</a>
+    <a href="#decisions">Decisions</a>
+    <a href="#final-design">Final design</a>
+    <a class="cta" href="https://apps.apple.com/us/app/runtiva-survivor-pools-dfs/id6760240978" target="_blank" rel="noopener">App Store ↗</a>
+  </div>
+</nav>
+
+<!-- QUICK OVERVIEW -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div><div class="label">Quick overview</div></div>
+      <div>
+        <p class="lead">In fantasy sports, people build virtual teams of real players and compete on how those players perform in real games, often for real money. Runtiva set out to offer every kind of fantasy game in one app. I joined with no background in the domain and no designs, only business requirements.</p>
+      </div>
+    </div>
+    <figure class="shot" style="margin-top:40px">
+      <img src="/projects/runtiva/study/screen-02.webp" alt="Intro screens for Survivor, Squares, Private DFS and Season League" width="1644" height="844" loading="lazy">
+      <figcaption>Four ways to play with friends: Survivor, Squares, Private DFS and Season League</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section id="introduction">
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Introduction</div>
+      <h2>Stories worth telling about</h2>
+    </div>
+    <div>
+      <p>Runtiva is an early-stage daily fantasy sports startup. It began as an India-first cricket platform, then pivoted to a US multi-sport product covering NFL, NBA, NHL, MLB, college football and cricket. Fans pick real athletes, build a team, and earn points from how those athletes perform in real games.</p>
+      <p>The US market is large but crowded. About 53 million Americans play fantasy sports, according to <a href="https://thefsga.org/new-fsga-research-highlights-industry-stability-and-next-generation-growth-in-fantasy-sports-and-sports-betting" target="_blank" rel="noopener">FSGA research with Angus Reid Group (July 2025)</a>. It is also regulated state by state: some states allow full contest menus, some restrict them, and since 2023 a growing number have banned or limited pick’em contests (<a href="https://www.legalsportsreport.com/dfs-investment-and-acquisition-tracker/" target="_blank" rel="noopener">Legal Sports Report</a>).</p>
+      <p>The pivot changed the product overnight. One sport became six, one contest type became many, and every screen that touched money now needed US compliance rules. After the pivot I owned the whole loop a player goes through, from Home to My Games.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 01 CHALLENGE -->
+<section>
+  <div class="wrap">
+    <div class="label">Challenge</div>
+    <div class="grid-2" style="margin-top:8px">
+      <div>
+        <h3 style="margin-top:0">What was the problem?</h3>
+        <ul>
+          <li>The biggest US fantasy apps, DraftKings and FanDuel, put a different contest format in a separate app from their main fantasy app, so playing a different format meant a second download.</li>
+          <li>Fantasy players must pass identity verification during signup. A verification wall at sign-up would lose new users before they had seen what the app offers.</li>
+          <li>Different app, separate wallet.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">What are we solving?</h3>
+        <ul>
+          <li>One app and one wallet for every format, unlike incumbents that split formats into separate apps, where new users can explore and play free contests before they are asked to verify.</li>
+          <li>One contest lobby that makes many formats easy to scan and compare.</li>
+          <li>Deposit and withdrawal flows that feel safe and quick, with copy that passes compliance review.</li>
+          <li>Private group games (Survivor, Squares, season-long leagues) that sit alongside public contests without crowding them.</li>
+          <li>A design system that keeps every new surface consistent.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Breakdown of the problem</h3>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h4>Play first, verify later</h4><p>Let new users explore and play free, and ask for verification only when they try to join a paid contest.</p></div>
+      <div class="card"><div class="n">02</div><h4>Many formats, one feed</h4><p>Make Classic, Booster, single-game and multi-game contests readable at a glance in one lobby.</p></div>
+      <div class="card"><div class="n">03</div><h4>Money moments that feel safe</h4><p>Make deposit, bonus and withdrawal steps clear and compliant in every state.</p></div>
+      <div class="card"><div class="n">04</div><h4>A system that scales</h4><p>Give two designers one set of tokens and components that hold up across every new surface.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETITORS -->
+<section id="research">
+  <div class="wrap">
+    <div class="label">Competitive analysis</div>
+    <h2>Competitive landscape</h2>
+    <p class="muted" style="margin:14px 0 0;max-width:70ch">Six US fantasy apps compared by the formats Runtiva offers. “—” means the format wasn’t found in the app’s store listing or the reviews checked in December 2026.</p>
+    <div class="tbl cmp">
+      <table>
+        <thead><tr><th>Platform</th><th>Salary-cap DFS</th><th>Pick’em</th><th>Play with friends</th><th>Survivor</th><th>Season-long</th><th>Group chat</th><th>Squares</th></tr></thead>
+        <tbody>
+          <tr class="us"><td>Runtiva<small>Multi-format fantasy, US</small></td><td>Classic and Booster multipliers</td><td>—</td><td>Private DFS inside groups</td><td>Free, no player cap</td><td>Salary, draft and auction leagues</td><td>Chat in every group</td><td>25, 50 or 100 squares</td></tr>
+          <tr><td>DraftKings<small>Salary-cap DFS leader</small></td><td>$50,000 salary-cap lineups</td><td>Pick6, a separate app</td><td>Leagues with private contests</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><td>FanDuel<small>DFS with Friends Mode</small></td><td>Salary-cap lineups</td><td>FanDuel Picks, a separate app, since shut down</td><td>Friends Mode, for a week or a season</td><td>—</td><td>Best ball and snake drafts</td><td>—</td><td>—</td></tr>
+          <tr><td>Underdog<small>Best ball and pick’em</small></td><td>—</td><td>Higher/Lower and Rivals</td><td>—</td><td>—</td><td>Best ball drafts, not season-long leagues</td><td>—</td><td>—</td></tr>
+          <tr><td>Sleeper<small>Social leagues and picks</small></td><td>—</td><td>Sleeper Picks, more or less</td><td>Leagues and pools with friends</td><td>Survivor and pick’em pools</td><td>Redraft, keeper and dynasty</td><td>Live chat across the app</td><td>—</td></tr>
+          <tr><td>Splash Sports<small>Commissioner-run pools</small></td><td>—</td><td>Pick’Em and Confidence</td><td>Private contests with commissioner tools</td><td>NFL Survivor with large guaranteed pools</td><td>Weekly and season-long formats</td><td>—</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="insight">
+      <div class="label">Key insight · one app or many?</div>
+      <h3>The incumbents split formats into separate apps. The fast-growing apps keep every format in one.</h3>
+      <div class="split">
+        <div class="sp"><span class="pill a">Separate apps</span><h4>DraftKings</h4><p>Pick6, its pick’em game, launched as a standalone app and website, apart from the main DraftKings Fantasy app. Accounts and balances are shared.</p></div>
+        <div class="sp"><span class="pill a">Separate apps, then pulled back</span><h4>FanDuel</h4><p>Launched FanDuel Picks as a separate app in August 2025, then announced it was shutting the app down and moving players back to its main apps.</p></div>
+        <div class="sp"><span class="pill s">One app</span><h4>Underdog</h4><p>Pick’em, drafts, best ball and more sit in one app, with tabs to move between them and one wallet.</p></div>
+        <div class="sp"><span class="pill s">One app</span><h4>Sleeper</h4><p>Season-long leagues, picks and chat live in one app, and its newest product launched inside the main app rather than as a new one.</p></div>
+      </div>
+      <p><b class="k">What it meant for Runtiva</b> One app and one wallet for every format: public DFS, private DFS, Survivor, Squares and season-long leagues. Players switch formats with a tag or a tab, not a new download.</p>
+      <p class="note">During the 2023 NFL season, DraftKings DFS downloads fell 19% year over year, while pick’em-first apps such as PrizePicks, Underdog and Sleeper grew theirs by more than 100%. That is a correlation, not proof that one app wins.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><h4>The gap Runtiva fills</h4><p>No other app checked puts private DFS, Survivor, Squares and season-long leagues inside one group, and none listed Squares.</p></div>
+      <div class="card"><h4>What Runtiva took</h4><p>Sleeper’s chat inside every group, Underdog’s promo system with one constant CTA colour, and DraftKings’ filter chips by sport and format.</p></div>
+      <div class="card"><h4>What Runtiva avoided</h4><p>A separate app for each format, as DraftKings did with Pick6 and FanDuel did with Picks, and live countdowns on deposit offers.</p></div>
+    </div>
+    <p class="note">Sources: <a href="https://www.topendsports.com/en-us/sports-betting/dfs/draftkings-dfs/" target="_blank" rel="noopener">DraftKings DFS guide</a> · <a href="https://www.gambling.com/us/daily-fantasy/pick6" target="_blank" rel="noopener">DraftKings Pick6 review</a> · <a href="https://www.legalsportsreport.com/154692/dfs-draftkings-launches-over-under-pick6-game/" target="_blank" rel="noopener">Pick6 launch and download data</a> · <a href="https://www.fanduel.com/picks" target="_blank" rel="noopener">FanDuel Picks shutdown</a> · <a href="https://www.actionnetwork.com/online-sports-betting/reviews/sleeper-markets" target="_blank" rel="noopener">Sleeper Markets in the main app</a> · <a href="https://www.gambling.com/us/daily-fantasy/underdog-fantasy" target="_blank" rel="noopener">Underdog review</a> · <a href="https://www.gambling.com/us/daily-fantasy/draftkings" target="_blank" rel="noopener">DraftKings Leagues</a> · <a href="https://www.gambling.com/us/daily-fantasy/fanduel" target="_blank" rel="noopener">FanDuel review</a> · <a href="https://www.fanduel.com/about/news/fanduel-debuts-new-peer-to-peer-fantasy-product-fanduel-picks-in-select-states" target="_blank" rel="noopener">FanDuel Picks launch</a> · <a href="https://bettorsinsider.com/fantasy/reviews/underdog/" target="_blank" rel="noopener">Underdog review</a> · <a href="https://www.fantasylife.com/articles/best-ball/where-can-you-play-underdog-fantasy" target="_blank" rel="noopener">Underdog pick’em</a> · <a href="https://apps.apple.com/us/app/sleeper-fantasy-sports/id987367543" target="_blank" rel="noopener">Sleeper on the App Store</a> · <a href="https://www.gambling.com/us/daily-fantasy/reviews/splash-sports" target="_blank" rel="noopener">Splash Sports review</a> · <a href="https://intercom.help/splashsports-helpcenter/en/articles/11390179-download-the-splash-sports-mobile-app" target="_blank" rel="noopener">Splash Sports help center</a></p>
+  </div>
+</section>
+
+<!-- PERSONAS -->
+<section>
+  <div class="wrap">
+    <div class="label">User persona</div>
+    <h2>Who Runtiva is designed for</h2>
+    <p class="muted" style="margin-top:14px;max-width:70ch">A proto-persona built from the competitor review, internal community feedback and US market research. The name and details are illustrative.</p>
+    <article class="persona wide">
+      <div class="pcol">
+        <header>
+          <div class="av" aria-hidden="true">JM</div>
+          <div><h3>Jake Miller</h3><p>28 · Columbus, Ohio · The social fantasy fan</p></div>
+        </header>
+        <div class="ptags"><span>New to paid fantasy</span><span>NFL Sundays and NBA slates</span><span>Plays with friends in groups</span></div>
+        <blockquote>“Let me play one free contest before you ask for my ID.”</blockquote>
+        <h4>Runtiva gives him</h4>
+        <p>Free play from day one, with verification only at his first paid join. One feed grouped by sport, deposit inside the join flow with automatic joining, and groups with Survivor, Squares, Private DFS, leagues and chat in one app.</p>
+      </div>
+      <div class="pcol">
+        <h4>Goals</h4>
+        <ul><li>Try free contests before paying or sharing any ID</li><li>Find the right contest for tonight’s slate in seconds</li><li>Run or join a Survivor pool with friends without a spreadsheet</li><li>See exactly what’s cash and what’s bonus</li></ul>
+        <h4>Frustrations</h4>
+        <ul><li>Apps that ask for identity documents before showing anything</li><li>Being sent to a deposit screen in the middle of joining</li><li>Chasing picks over group texts and separate apps</li><li>Fantasy jargon with no explanation</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PAIN POINTS & EXPECTATIONS -->
+<section>
+  <div class="wrap">
+    <div class="label">Pain points &amp; expectations</div>
+    <h2>Where US fantasy players get stuck, and what they expect instead</h2>
+    <div class="pe">
+      <div>
+        <h3>Pain points</h3>
+        <p><b>Verification</b> Identity checks came before players had seen a single contest, so sign-up felt like paperwork.</p>
+        <p><b>Discovery</b> Many formats behind toggles and tabs made the right contest hard to find.</p>
+        <p><b>Money</b> It wasn’t clear what was cash, what was bonus, or why an entry couldn’t be paid.</p>
+        <p><b>Low balance</b> Being a few dollars short bounced players out of the contest they were joining.</p>
+        <p><b>Tracking</b> Players couldn’t tell which contests needed action before lock, like a missing team.</p>
+        <p><b>Friends</b> Playing with friends meant group texts, spreadsheets and separate apps for picks, boards and chat.</p>
+      </div>
+      <div>
+        <h3>Expectations</h3>
+        <p><b>Play first</b> Try free contests before sharing any identity documents.</p>
+        <p><b>One feed</b> Every format in one place, readable from the card alone.</p>
+        <p><b>Clear money</b> Cash and bonus shown separately, with bonuses applied automatically.</p>
+        <p><b>Stay in flow</b> Add money without leaving the contest they picked.</p>
+        <p><b>Know what’s next</b> A clear prompt when a team is missing or a pick is due.</p>
+        <p><b>Play together</b> Survivor, Squares, leagues and chat inside one group.</p>
+        <p><b>Live</b> Follow scores and standings on a phone, with nothing cut off.</p>
+      </div>
+    </div>
+    <p class="note">Drawn from a review of US fantasy apps, feedback from Runtiva’s internal user community and US compliance requirements, not formal user interviews.</p>
+  </div>
+</section>
+
+<!-- FROM PAIN POINTS TO DESIGN -->
+<section>
+  <div class="wrap">
+    <div class="label">Pain points → design</div>
+    <h2>From their pain points to the design</h2>
+    <div class="p2d">
+      <div class="p2d-head l">Where players get stuck</div>
+      <div></div>
+      <div class="p2d-head r">How the design solves it</div>
+
+      <div class="p2d-l"><span>Verification</span><p>Identity checks before they had seen a contest made sign-up feel like paperwork</p></div>
+      <div class="p2d-arrow" aria-hidden="true"><i>→</i></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Verify at the first paid join</b> — free play stays open until then, and players return to the contest they chose</p></div>
+
+      <div class="p2d-l"><span>Discovery</span><p>Many formats and toggles made the right contest hard to find</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>One feed grouped by sport</b> with a format tag on every card</p></div>
+
+      <div class="p2d-l"><span>Money</span><p>It wasn’t clear what was cash, what was bonus, or why an entry couldn’t be paid</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Automatic bonuses and clear balances</b>, with the 80/20 cash and bonus rule explained at join</p></div>
+
+      <div class="p2d-l"><span>Low balance</span><p>Being short on cash bounced them out of the contest they were joining</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Add money inside the join flow</b>, then join the contest automatically</p></div>
+
+      <div class="p2d-l"><span>Tracking</span><p>They couldn’t tell which contests needed action before lock</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>State-led My Games rows</b>: amber Create team, teal Edit team, a quiet label once locked</p></div>
+
+      <div class="p2d-l"><span>Friends</span><p>Playing with friends meant group texts, spreadsheets and separate apps</p></div>
+      <div class="p2d-r"><em aria-hidden="true">✓</em><p><b>Groups with every format inside</b>: Private DFS, Survivor, Squares, season-long leagues and chat</p></div>
+    </div>
+    <p class="note">Live scoring and push notifications support the same needs but aren’t shown in this mapping.</p>
+  </div>
+</section>
+
+<!-- 02 PROCESS -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Design process</div>
+      <h2>A process gives each decision a reason</h2>
+      <p class="muted" style="margin-top:16px">It matters most when there is little user data: every decision gets a reason and a place to be revisited.</p>
+    </div>
+    <div>
+      <ol>
+        <li><strong>Understand</strong> — business requirements, legal rules and the pivot’s new scope.</li>
+        <li><strong>Research</strong> — a review of US fantasy apps, state rules and feedback from Runtiva’s internal user community.</li>
+        <li><strong>Define</strong> — personas, journey stages and launch priorities.</li>
+        <li><strong>Prototype</strong> — interactive HTML prototypes that cover every scenario, such as new user, returning user and low balance.</li>
+        <li><strong>Review</strong> — walkthroughs with my manager and engineering, then another round of changes.</li>
+        <li><strong>Hi-fi and system</strong> — final screens in Figma, bound to design tokens.</li>
+        <li><strong>Handoff and QA</strong> — specs, state matrices and checks on the build.</li>
+      </ol>
+      <p class="muted">Steps 4 and 5 repeat until a flow survives review.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 GOALS -->
+<section id="define">
+  <div class="wrap">
+    <div class="label">Design goals</div>
+    <h2>Four goals I used to judge every option</h2>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h4>Free play is never blocked</h4><p>Verification appears only at the first paid join, and never as a repeated pop-up.</p></div>
+      <div class="card"><div class="n">02</div><h4>Every card reads the same way</h4><p>Contest, game and pool cards share one structure and keep a fixed height whatever data they hold.</p></div>
+      <div class="card"><div class="n">03</div><h4>Money steps feel safe</h4><p>Show balances clearly, apply bonuses automatically and never use pressure copy.</p></div>
+      <div class="card"><div class="n">04</div><h4>Build excitement</h4><p>Use live states, progress and rewards, with copy that stays inside compliance rules.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">User journey map</div>
+        <h2>Six stages from sign-up to first paid entry</h2>
+      </div>
+      <div><p>Verification is a milestone along the way; the first paid entry is the success metric. Each stage maps what the player does, thinks and feels, where it hurts, and what I designed for it.</p></div>
+    </div>
+    <div class="jmap-wrap">
+      <div class="jmap">
+        <div class="jl"></div><div class="jphase free">Explore · free</div><div class="jphase paid">Commit · paid</div>
+        <div class="jl">Stage</div><div class="jh"><b>1</b>Register</div><div class="jh"><b>2</b>Free play</div><div class="jh"><b>3</b>Paid discovery</div><div class="jh"><b>4</b>Verify identity</div><div class="jh"><b>5</b>Fund the wallet</div><div class="jh win"><b>6</b>First paid entry</div>
+        <div class="jl">Doing</div><div class="jc ">Download, sign up with an email</div><div class="jc ">Try a free contest from Home</div><div class="jc ">Browse by sport and compare formats</div><div class="jc ">Tap Join on a paid contest and verify</div><div class="jc ">Add money when the balance is short</div><div class="jc ">Join, then follow the game live</div>
+        <div class="jl">Thinking</div><div class="jc q">“Let me in without a long form.”</div><div class="jc q">“Show me how this works.”</div><div class="jc q">“Find me a contest worth entering.”</div><div class="jc q">“Verify me only when it matters.”</div><div class="jc q">“Add money safely and quickly.”</div><div class="jc q">“Get me into the game.”</div>
+        <div class="jl">Feeling</div><div class="jemo"><svg viewBox="0 0 600 120" role="img" aria-label="Expected emotion across the six stages: curious, engaged, interested, anxious, hesitant, then excited"><line x1="0" y1="60" x2="600" y2="60" stroke="#25303B" stroke-dasharray="4 4"/><polyline points="50,60 150,40 250,40 350,80 450,80 550,20" fill="none" stroke="#5B6875" stroke-width="1.5"/><circle cx="50" cy="60" r="4.5" fill="#FFB400"/><circle cx="150" cy="40" r="4.5" fill="#2AECA7"/><circle cx="250" cy="40" r="4.5" fill="#2AECA7"/><circle cx="350" cy="80" r="4.5" fill="#FFB400"/><circle cx="450" cy="80" r="4.5" fill="#FFB400"/><circle cx="550" cy="20" r="4.5" fill="#2AECA7"/><text x="50" y="46" text-anchor="middle" font-size="9.5" font-family="Inter,system-ui,sans-serif" fill="#E8EDF2">Curious</text><text x="150" y="26" text-anchor="middle" font-size="9.5" font-family="Inter,system-ui,sans-serif" fill="#E8EDF2">Engaged</text><text x="250" y="26" text-anchor="middle" font-size="9.5" font-family="Inter,system-ui,sans-serif" fill="#E8EDF2">Interested</text><text x="350" y="66" text-anchor="middle" font-size="9.5" font-family="Inter,system-ui,sans-serif" fill="#E8EDF2">Anxious</text><text x="450" y="66" text-anchor="middle" font-size="9.5" font-family="Inter,system-ui,sans-serif" fill="#E8EDF2">Hesitant</text><text x="550" y="44" text-anchor="middle" font-size="9.5" font-family="Inter,system-ui,sans-serif" fill="#E8EDF2">Excited</text></svg></div>
+        <div class="jl">Touchpoints</div><div class="jc m">Onboarding, sign-up, Get started checklist</div><div class="jc m">Home, free contests</div><div class="jc m">Contest feed, contest cards, filter chips</div><div class="jc m">Verification screen, Home banner</div><div class="jc m">Almost There sheet, deposit, wallet</div><div class="jc m">You’re in the game!, My Games, push alerts</div>
+        <div class="jl">Pain points</div><div class="jc pain">Long forms and ID asks before any value</div><div class="jc pain">Fantasy jargon with no explanation</div><div class="jc pain">Formats hidden behind toggles and tabs</div><div class="jc pain">Identity checks feel like paperwork</div><div class="jc pain">Being sent out of the contest to deposit</div><div class="jc pain">Not knowing which contests need action</div>
+        <div class="jl">Design response</div><div class="jc fix">Value-first onboarding; email only at sign-up</div><div class="jc fix">Free contests on Home; a Get started checklist</div><div class="jc fix">One feed grouped by sport, with a format tag on every card</div><div class="jc fix">Verification at the first paid join, then back to the contest</div><div class="jc fix">Deposit inside the join flow, bonus applied automatically</div><div class="jc fix">My Games rows that say what to do next</div>
+      </div>
+    </div>
+    <p class="note">Emotions are expected, not measured: the map is a hypothesis built from the competitor review and internal community feedback. Scroll sideways on a phone.</p>
+  </div>
+</section>
+
+<!-- INFORMATION ARCHITECTURE -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Information architecture</div>
+        <h2>Five tabs, every format one tap from Home</h2>
+      </div>
+      <div><p>Home is the front door to every format; Groups holds everything private; My Games holds everything a player has joined. The wallet and notifications sit in the header on every tab, so money is never more than one tap away.</p></div>
+    </div>
+    <div class="flow ia" style="margin-top:32px"><svg viewBox="0 0 1080 778" role="img" aria-label="Runtiva information architecture: five tabs, with the wallet and alerts on every screen" font-family="Inter, sans-serif"><text x="24" y="30" font-family="Manrope,Inter,sans-serif" font-size="17" font-weight="700" fill="#E8EDF2">Five tabs, with the wallet and alerts one tap away on every screen</text><rect x="430.0" y="56" width="220" height="44" rx="8" fill="rgba(42,236,167,.14)" stroke="#2AECA7" stroke-width="2"/><text x="540.0" y="83" text-anchor="middle" font-family="Manrope,Inter,sans-serif" font-weight="700" font-size="15" fill="#E8EDF2">Runtiva app</text><rect x="24" y="120" width="1032" height="36" rx="8" fill="none" stroke="#3A4754" stroke-dasharray="4 4"/><text x="540.0" y="143" text-anchor="middle" font-size="12.5" fill="#A3AFBB">On every tab: wallet balance with Add money · Notifications</text><path d="M540.0 100V120" stroke="#3A4754" stroke-width="1.25"/><path d="M540.0 156V180" stroke="#3A4754" stroke-width="1.25"/><path d="M122.0 180H958.0" stroke="#3A4754" stroke-width="1.25" fill="none"/><path d="M122.0 180V200" stroke="#3A4754" stroke-width="1.25"/><rect x="24.0" y="200" width="196" height="44" rx="8" fill="rgba(42,236,167,.10)" stroke="#2AECA7" stroke-width="1.5"/><text x="122.0" y="227" text-anchor="middle" font-family="Manrope,Inter,sans-serif" font-weight="700" font-size="14.5" fill="#E8EDF2">Home</text><path d="M34.0 275.0H42.0" stroke="#3A4754" stroke-width="1"/><rect x="42.0" y="258" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="52.0" y="279.0" font-size="12.5" fill="#E8EDF2">Sport filter chips</text><path d="M34.0 317.0H42.0" stroke="#3A4754" stroke-width="1"/><rect x="42.0" y="300" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="52.0" y="321.0" font-size="12.5" fill="#E8EDF2">Promos</text><path d="M34.0 359.0H42.0" stroke="#3A4754" stroke-width="1"/><rect x="42.0" y="342" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="52.0" y="363.0" font-size="12.5" fill="#E8EDF2">Get started checklist</text><path d="M34.0 401.0H42.0" stroke="#3A4754" stroke-width="1"/><rect x="42.0" y="384" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="52.0" y="405.0" font-size="12.5" fill="#E8EDF2">Play with your group</text><path d="M34.0 443.0H56.0" stroke="#3A4754" stroke-width="1"/><rect x="56.0" y="426" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="66.0" y="447.0" font-size="11.5" fill="#A3AFBB">Survivor · Squares</text><path d="M34.0 485.0H56.0" stroke="#3A4754" stroke-width="1"/><rect x="56.0" y="468" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="66.0" y="489.0" font-size="11.5" fill="#A3AFBB">Leagues · Private DFS</text><path d="M34.0 527.0H42.0" stroke="#3A4754" stroke-width="1"/><rect x="42.0" y="510" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="52.0" y="531.0" font-size="12.5" fill="#E8EDF2">Contests by sport</text><path d="M34.0 569.0H56.0" stroke="#3A4754" stroke-width="1"/><rect x="56.0" y="552" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="66.0" y="573.0" font-size="11.5" fill="#A3AFBB">Contest details</text><path d="M34.0 611.0H56.0" stroke="#3A4754" stroke-width="1"/><rect x="56.0" y="594" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="66.0" y="615.0" font-size="11.5" fill="#A3AFBB">Build team</text><path d="M34.0 653.0H56.0" stroke="#3A4754" stroke-width="1"/><rect x="56.0" y="636" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="66.0" y="657.0" font-size="11.5" fill="#A3AFBB">Join</text><path d="M34.0 695.0H70.0" stroke="#3A4754" stroke-width="1"/><rect x="70.0" y="678" width="150" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="80.0" y="699.0" font-size="11.5" fill="#A3AFBB">Verify ID if new</text><path d="M34.0 737.0H70.0" stroke="#3A4754" stroke-width="1"/><rect x="70.0" y="720" width="150" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="80.0" y="741.0" font-size="11.5" fill="#A3AFBB">Add money if short</text><path d="M34.0 244V737.0" stroke="#3A4754" stroke-width="1" fill="none"/><path d="M331.0 180V200" stroke="#3A4754" stroke-width="1.25"/><rect x="233.0" y="200" width="196" height="44" rx="8" fill="rgba(42,236,167,.10)" stroke="#2AECA7" stroke-width="1.5"/><text x="331.0" y="227" text-anchor="middle" font-family="Manrope,Inter,sans-serif" font-weight="700" font-size="14.5" fill="#E8EDF2">Groups</text><path d="M243.0 275.0H251.0" stroke="#3A4754" stroke-width="1"/><rect x="251.0" y="258" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="261.0" y="279.0" font-size="12.5" fill="#E8EDF2">Your groups</text><path d="M243.0 317.0H251.0" stroke="#3A4754" stroke-width="1"/><rect x="251.0" y="300" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="261.0" y="321.0" font-size="12.5" fill="#E8EDF2">Create group</text><path d="M243.0 359.0H251.0" stroke="#3A4754" stroke-width="1"/><rect x="251.0" y="342" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="261.0" y="363.0" font-size="12.5" fill="#E8EDF2">Group home</text><path d="M243.0 401.0H265.0" stroke="#3A4754" stroke-width="1"/><rect x="265.0" y="384" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="275.0" y="405.0" font-size="11.5" fill="#A3AFBB">Daily fantasy · Leagues</text><path d="M243.0 443.0H265.0" stroke="#3A4754" stroke-width="1"/><rect x="265.0" y="426" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="275.0" y="447.0" font-size="11.5" fill="#A3AFBB">Survivor · Squares</text><path d="M243.0 485.0H265.0" stroke="#3A4754" stroke-width="1"/><rect x="265.0" y="468" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="275.0" y="489.0" font-size="11.5" fill="#A3AFBB">Chat</text><path d="M243.0 527.0H265.0" stroke="#3A4754" stroke-width="1"/><rect x="265.0" y="510" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="275.0" y="531.0" font-size="11.5" fill="#A3AFBB">Members</text><path d="M243.0 569.0H265.0" stroke="#3A4754" stroke-width="1"/><rect x="265.0" y="552" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="275.0" y="573.0" font-size="11.5" fill="#A3AFBB">Create contest (host)</text><path d="M243.0 244V569.0" stroke="#3A4754" stroke-width="1" fill="none"/><path d="M540.0 180V200" stroke="#3A4754" stroke-width="1.25"/><rect x="442.0" y="200" width="196" height="44" rx="8" fill="rgba(42,236,167,.10)" stroke="#2AECA7" stroke-width="1.5"/><text x="540.0" y="227" text-anchor="middle" font-family="Manrope,Inter,sans-serif" font-weight="700" font-size="14.5" fill="#E8EDF2">My Games</text><path d="M452.0 275.0H460.0" stroke="#3A4754" stroke-width="1"/><rect x="460.0" y="258" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="470.0" y="279.0" font-size="12.5" fill="#E8EDF2">Sport filter</text><path d="M452.0 317.0H460.0" stroke="#3A4754" stroke-width="1"/><rect x="460.0" y="300" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="470.0" y="321.0" font-size="12.5" fill="#E8EDF2">Upcoming</text><path d="M452.0 359.0H460.0" stroke="#3A4754" stroke-width="1"/><rect x="460.0" y="342" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="470.0" y="363.0" font-size="12.5" fill="#E8EDF2">Live</text><path d="M452.0 401.0H460.0" stroke="#3A4754" stroke-width="1"/><rect x="460.0" y="384" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="470.0" y="405.0" font-size="12.5" fill="#E8EDF2">Completed</text><path d="M452.0 443.0H474.0" stroke="#3A4754" stroke-width="1"/><rect x="474.0" y="426" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="484.0" y="447.0" font-size="11.5" fill="#A3AFBB">Edit team · score</text><path d="M452.0 244V443.0" stroke="#3A4754" stroke-width="1" fill="none"/><path d="M749.0 180V200" stroke="#3A4754" stroke-width="1.25"/><rect x="651.0" y="200" width="196" height="44" rx="8" fill="rgba(42,236,167,.10)" stroke="#2AECA7" stroke-width="1.5"/><text x="749.0" y="227" text-anchor="middle" font-family="Manrope,Inter,sans-serif" font-weight="700" font-size="14.5" fill="#E8EDF2">Chats</text><path d="M661.0 275.0H669.0" stroke="#3A4754" stroke-width="1"/><rect x="669.0" y="258" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="679.0" y="279.0" font-size="12.5" fill="#E8EDF2">Group chats</text><path d="M661.0 244V275.0" stroke="#3A4754" stroke-width="1" fill="none"/><path d="M958.0 180V200" stroke="#3A4754" stroke-width="1.25"/><rect x="860.0" y="200" width="196" height="44" rx="8" fill="rgba(42,236,167,.10)" stroke="#2AECA7" stroke-width="1.5"/><text x="958.0" y="227" text-anchor="middle" font-family="Manrope,Inter,sans-serif" font-weight="700" font-size="14.5" fill="#E8EDF2">Profile</text><path d="M870.0 275.0H878.0" stroke="#3A4754" stroke-width="1"/><rect x="878.0" y="258" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="888.0" y="279.0" font-size="12.5" fill="#E8EDF2">Wallet</text><path d="M870.0 317.0H892.0" stroke="#3A4754" stroke-width="1"/><rect x="892.0" y="300" width="164" height="34" rx="7" fill="none" stroke="#3A4754" stroke-width="1"/><text x="902.0" y="321.0" font-size="11.5" fill="#A3AFBB">Deposit · withdraw</text><path d="M870.0 359.0H878.0" stroke="#3A4754" stroke-width="1"/><rect x="878.0" y="342" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="888.0" y="363.0" font-size="12.5" fill="#E8EDF2">Identity verification</text><path d="M870.0 401.0H878.0" stroke="#3A4754" stroke-width="1"/><rect x="878.0" y="384" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="888.0" y="405.0" font-size="12.5" fill="#E8EDF2">Notification settings</text><path d="M870.0 443.0H878.0" stroke="#3A4754" stroke-width="1"/><rect x="878.0" y="426" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="888.0" y="447.0" font-size="12.5" fill="#E8EDF2">Light / dark theme</text><path d="M870.0 485.0H878.0" stroke="#3A4754" stroke-width="1"/><rect x="878.0" y="468" width="178" height="34" rx="7" fill="#131920" stroke="#3A4754" stroke-width="1"/><text x="888.0" y="489.0" font-size="12.5" fill="#E8EDF2">Help Center</text><path d="M870.0 244V485.0" stroke="#3A4754" stroke-width="1" fill="none"/></svg></div>
+    <p class="note">Joining a paid contest adds two steps only when needed: identity verification the first time, and Add money when the balance is short.</p>
+  </div>
+</section>
+
+<!-- 07 USER FLOW -->
+<section>
+  <div class="wrap">
+    <div class="label">User flow</div>
+    <h2>Structuring and streamlining the core loop</h2>
+    <p class="muted" style="margin:14px 0 28px;max-width:60ch">I mapped the flow before designing screens, so every branch had a screen and none ended in a dead end.</p>
+    <div class="flow">
+      <svg viewBox="0 0 760 360" role="img" aria-label="Verification and deposit happen inside the join flow, never before it" font-family="Inter, sans-serif" font-size="13">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6875"/></marker></defs>
+        <text x="20" y="26" font-family="Manrope, sans-serif" font-size="16" font-weight="700" fill="#E8EDF2">Verification and deposit happen inside the join flow, never before it</text>
+        <text x="20" y="46" font-size="12" fill="#A3AFBB">Core loop for a paid contest in a state where paid play is allowed</text>
+        <g fill="none" stroke="#5B6875" stroke-width="1.25">
+          <path d="M178 90H202" marker-end="url(#ar)"/><path d="M358 90H382" marker-end="url(#ar)"/><path d="M538 90H562" marker-end="url(#ar)"/>
+          <path d="M640 114V174" marker-end="url(#ar)"/>
+          <path d="M576 210H484" marker-end="url(#ar)"/>
+          <path d="M640 246V306" marker-end="url(#ar)"/>
+          <path d="M562 330H530V210"/>
+          <path d="M356 210H240" marker-end="url(#ar)"/>
+          <path d="M420 246V306" marker-end="url(#ar)"/>
+          <path d="M342 330H150V234" marker-end="url(#ar)"/>
+        </g>
+        <g fill="#131920" stroke="#3A4754" stroke-width="1.25">
+          <rect x="22" y="66" width="156" height="48" rx="8"/><rect x="202" y="66" width="156" height="48" rx="8"/><rect x="382" y="66" width="156" height="48" rx="8"/><rect x="562" y="66" width="156" height="48" rx="8"/>
+          <polygon points="576,210 640,174 704,210 640,246"/><polygon points="356,210 420,174 484,210 420,246"/>
+          <rect x="562" y="306" width="156" height="48" rx="8"/><rect x="342" y="306" width="156" height="48" rx="8"/>
+        </g>
+        <rect x="60" y="186" width="180" height="48" rx="8" fill="rgba(42,236,167,.14)" stroke="#2AECA7" stroke-width="2"/>
+        <g fill="#E8EDF2" text-anchor="middle">
+          <text x="100" y="94">Home</text><text x="280" y="94">Contest lobby</text><text x="460" y="94">Build team</text><text x="640" y="94">Tap Join</text>
+          <text x="640" y="214">Verified?</text><text x="420" y="214">Enough cash?</text>
+          <text x="640" y="334">Verify identity</text>
+          <text x="420" y="326">Add money</text><text x="420" y="342" font-size="11.5" fill="#A3AFBB">bonus auto-applied</text>
+          <text x="150" y="206" font-weight="700">Contest joined</text><text x="150" y="222" font-size="11.5" fill="#A3AFBB">appears in My Games</text>
+        </g>
+        <g font-size="11.5" fill="#A3AFBB">
+          <text x="516" y="202" text-anchor="middle">yes</text><text x="650" y="280">no</text>
+          <text x="298" y="202" text-anchor="middle">yes</text><text x="430" y="280">no</text>
+          <text x="246" y="322" text-anchor="middle">auto-join after deposit</text>
+        </g>
+      </svg>
+    </div>
+    <p class="muted" style="margin-top:20px;max-width:70ch">A user who is not verified, or is short on cash, is never sent back to Home: both detours return them to the contest they chose. In restricted states the same loop runs with free contests only, so the verification and deposit branches never appear.</p>
+  </div>
+</section>
+
+<!-- MOSCOW -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Definition of features</div>
+        <h2>Prioritising with MoSCoW</h2>
+      </div>
+      <div><p>We started with the Must and Should features, because they cover the path from sign-up to first paid entry. Everything else waited until that path worked end to end.</p></div>
+    </div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Priority</th><th>Features</th></tr></thead>
+        <tbody>
+          <tr><td>Must have</td><td>Onboarding with free play · Contest lobby and cards · Team builder · Identity verification at first paid join · Deposit and withdrawal · My Games</td></tr>
+          <tr><td>Should have</td><td>Booster multipliers · Automatic bonus on deposit · Promo cards · Push notifications · Get started checklist</td></tr>
+          <tr><td>Could have</td><td>Private groups with chat · Survivor pools · Squares · Season-long leagues · Light mode</td></tr>
+          <tr><td>Won’t have (for now)</td><td>Verification at sign-up · A Single/Multi format toggle · Credit card withdrawals · Live countdowns on deposit offers</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><span class="todo">Verify: adjust to match the actual launch scope</span></p>
+  </div>
+</section>
+
+<!-- 08 LOW-FI -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Low-fidelity sketch</div>
+      <h2>Grey-box prototypes, not paper</h2>
+    </div>
+    <div>
+      <p>Layout and flow are tested by tapping through them, not by reading a static frame. Each prototype covers its edge cases before any visual polish: a new user, a returning user, low balance, a missing team, a locked contest.</p>
+      <div class="ph"><b>Screens to add</b>Grey-box Home and contest lobby · deposit flow (new vs returning user) · team builder with the multiplier step</div>
+    </div>
+  </div>
+</section>
+
+<!-- ONBOARDING -->
+<section id="final-design">
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Onboarding</div>
+      <h2>Show value first</h2>
+      <p class="muted" style="margin-top:14px">New users see real contests before they are asked for anything beyond an email.</p>
+    </div>
+    <div>
+      <ul>
+        <li><strong>Sign-up</strong> collects an email and counts as the first completed step of the Get started checklist on Home.</li>
+        <li><strong>Get started checklist.</strong> Step 1 is email verification. Joining a first contest is not a checklist step, because the Home hero CTA, “Play your first contest”, already covers it.</li>
+        <li><strong>Free play is always open.</strong> In restricted states, every user sees free contests only. In other states, unverified users can see paid contests too.</li>
+        <li><strong>Verification on demand.</strong> Tapping Join on a paid contest takes an unverified user to identity verification, which does not ask for an SSN. Afterwards they return to the contest they chose.</li>
+        <li><strong>After verification,</strong> a welcome email confirms the account, with the required compliance footer.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:32px">
+    <div class="phones">
+      <figure class="ph-img"><img src="/projects/runtiva/study/screen-03.webp" alt="Login or Register sheet: US mobile number field, an 18 or older and terms checkbox, a Login or Register button and Have an invite? Paste it" width="436" height="893" loading="lazy"><figcaption>1 · One screen for login and register, with the age and terms consent</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/runtiva/study/screen-04.webp" alt="Enter Verification Code: six code boxes, the masked number the code went to, Change phone number and a resend countdown" width="436" height="893" loading="lazy"><figcaption>2 · Six-digit code, masked number, resend timer</figcaption></figure>
+      <figure class="ph-img"><img src="/projects/runtiva/study/screen-05.webp" alt="Complete Profile: a pre-filled handle that can be changed later, email, an invite code link, separate opt-ins for account alerts and for promotional texts, and a Let's Run button" width="436" height="893" loading="lazy"><figcaption>3 · Handle pre-filled, email, and separate opt-ins for alerts and promo texts</figcaption></figure>
+      <div class="ph"><b>Screen to add</b>Home with Get started checklist</div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <div class="wrap">
+    <div class="label">Features</div>
+    <h2>Nine features across the core loop</h2>
+
+    <div class="feature" style="grid-template-columns:1fr">
+      <div>
+        <div class="label">Feature <span>(01)</span></div>
+        <h3>Home that knows what you play</h3>
+        <p>Home gives the most space to a user’s favourite format while still showing every format Runtiva supports. A status strip shows the user’s contests, and a live dot marks games in progress. Promo cards show only offers, and their copy passes compliance review.</p>
+        <p class="muted" style="margin-top:12px"><strong style="color:var(--text)">How it evolved:</strong> Home started as a contest list. Over two rounds it became the front door for groups as well as public contests.</p>
+      </div>
+      <div class="phones">
+        <figure class="ph-img"><span class="pill r">Version 1</span><img src="/projects/runtiva/study/screen-06.webp" alt="Home version 1: Deposit button in the header, sport chips, promo cards, then contests grouped by sport" width="600" height="1384" loading="lazy"><figcaption>Promos, then contests by sport. Groups were reachable only from the tab bar.</figcaption></figure>
+        <figure class="ph-img"><span class="pill a">Version 2</span><img src="/projects/runtiva/study/screen-07.webp" alt="Home version 2: a Community block with Your Groups and Survivor Pools added above the contests" width="600" height="1384" loading="lazy"><figcaption>A Community block brings Your Groups and Survivor Pools onto Home.</figcaption></figure>
+        <figure class="ph-img"><span class="pill s">Shipped · new user</span><img src="/projects/runtiva/study/screen-08.webp" alt="Shipped Home before joining: wallet balance in the header, Play With Your Group grid with Survivor, Squares, Leagues and Private DFS marked Free to play or Create or join, then contests by sport" width="384" height="1316" loading="lazy"><figcaption>Play With Your Group shows all four group formats. The header shows the wallet balance instead of a Deposit label.</figcaption></figure>
+        <figure class="ph-img"><span class="pill s">Shipped · after joining</span><img src="/projects/runtiva/study/screen-09.webp" alt="Shipped Home after joining: the same grid with each format showing how many joined" width="384" height="1316" loading="lazy"><figcaption>Once a user plays, each format shows how many have joined.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature" style="grid-template-columns:1fr">
+      <div>
+        <div class="label">Feature <span>(02)</span></div>
+        <h3>Contest lobby and contest cards</h3>
+        <p>The lobby is one feed grouped by sport, filtered from a chip row. A tag on each card shows its format (teal Single, amber Multi). Word tags tell guaranteed contests apart from ones that may be cancelled, and every card keeps the same height. Head-to-head contests use a duel layout instead of a ranked table.</p>
+        <p class="muted" style="margin-top:12px"><strong style="color:var(--text)">How it evolved:</strong> The card started compact, with badges users had to decode. Feedback from the internal user community (decision 03) moved it to labelled zones over two rounds.</p>
+      </div>
+      <div class="phones">
+        <figure class="ph-img"><span class="pill r">Version 1</span><img src="/projects/runtiva/study/screen-10.webp" alt="Contest screen version 1: Classic and Booster tags, prizes, the entry fee as a button, G and M 3 badges and an entries-filled bar" width="600" height="1330" loading="lazy"><figcaption>Format tag, price as the button, and G and M 3 badges users had to decode.</figcaption></figure>
+        <figure class="ph-img"><span class="pill a">Version 2</span><img src="/projects/runtiva/study/screen-11.webp" alt="Contest screen version 2: labelled zones for prizes, entered 3 of 3, entry fee and total entries, and a head-to-head card with You vs Open seat" width="600" height="1330" loading="lazy"><figcaption>Labelled zones: prizes, your entries, entry fee and total entries. Head-to-head shows You vs Open seat.</figcaption></figure>
+        <figure class="ph-img"><span class="pill s">Shipped</span><img src="/projects/runtiva/study/screen-12.webp" alt="Shipped contest list with filter chips and cards showing prizes, entries, entry fee and total entries, and Play for Fun on a free contest" width="720" height="1443" loading="lazy"><figcaption>Same zones, a tooltip on prizes that aren’t guaranteed, and “Play for Fun” on free contests.</figcaption></figure>
+      </div>
+    </div>
+
+
+    <div class="feature" style="grid-template-columns:1fr">
+      <div>
+        <div class="label">Feature <span>(03)</span></div>
+        <h3>Team builder with Booster</h3>
+        <p>In Booster contests, players can give any number of picks a multiplier (1.5x, 2x, 3x or 4x) while building the team, with no salary cap cost. Classic cricket keeps the familiar Captain (2x) and Vice-Captain (1.5x) step; Classic contests in other sports have no multiplier step.</p>
+      </div>
+      <div class="phones">
+        <figure class="ph-img"><span class="pill s">1 · Pick by role</span><img src="/projects/runtiva/study/screen-13.webp" alt="Create Lineup: a row of role slots starting with Wicket Keeper, sort by salary, FPPG or owned percent, and remaining salary, slots filled and average salary left per slot at the bottom" width="720" height="1448" loading="lazy"></figure>
+        <figure class="ph-img"><span class="pill s">2 · Fill the slots</span><img src="/projects/runtiva/study/screen-14.webp" alt="Create Lineup with three slots filled: each filled slot shows the player and salary with a remove button, Remove all, and 3 of 11 slots filled" width="720" height="1448" loading="lazy"></figure>
+        <figure class="ph-img"><span class="pill s">3 · Team complete</span><img src="/projects/runtiva/study/screen-15.webp" alt="Create Lineup with 11 of 11 slots filled, including ANY slots, and a Choose C and VC button" width="720" height="1448" loading="lazy"></figure>
+        <figure class="ph-img"><span class="pill s">4 · Captain and vice-captain</span><img src="/projects/runtiva/study/screen-16.webp" alt="Choose your Captain and Vice Captain: Captain 2x points, Vice Captain 1.5x points, picks summarised at the top, and Join $2" width="720" height="1448" loading="lazy"></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(04)</span></div>
+        <h3>My Games</h3>
+        <p>My Games holds every contest a user has joined, with a sports filter and Upcoming, Live and Completed tabs. Each row shows its state in one place: an amber “Create team” when no team exists, a teal outline “Edit team” before lock, and a quiet status label once the contest locks. In multi-game contests, a team keeps its edit options after one game ends, so the score and edit icons can appear together.</p>
+      </div>
+      <div class="phones">
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-17.webp" alt="Live tab: joined contests grouped by match, with a Live badge, prizes and entry per contest, and a voided head-to-head marked Min. 2 entries needed to run" width="720" height="1443" loading="lazy"><figcaption>Live: grouped by match, a voided contest says why</figcaption></figure>
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-18.webp" alt="Recent tab: past matches and multi-game slates with dates and contest and lineup counts, one row highlighted with You won $69.34" width="720" height="1443" loading="lazy"><figcaption>Recent: winnings stand out on the row</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(05)</span></div>
+        <h3>Deposit</h3>
+        <p>Bank transfer (ACH) is the first payment method offered, and saved cards can be removed with a swipe. Bonuses are applied automatically. When a user is short for an entry, deposit opens inside the join flow and joins the contest automatically once the money lands (see decision 07). Entries are paid 80% from cash and 20% from bonus, so the design explains why a user with only bonus cash cannot join a paid contest, without pushing them to deposit.</p>
+      </div>
+      <div class="phones">
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-19.webp" alt="First deposit: a deposit match offer, with quick amounts each showing their bonus" width="375" height="812" loading="lazy"><figcaption>First deposit: the bonus shown on every amount</figcaption></figure>
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-20.webp" alt="Returning user deposit: current balance, amount, quick amounts, saved default bank and a Deposit button" width="750" height="1624" loading="lazy"><figcaption>Returning user: balance, saved bank, one button</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(06)</span></div>
+        <h3>Withdrawal</h3>
+        <p>Withdrawal screens always state the expected timing. Withdrawals to credit cards are not allowed, so that case shows a designed empty state that leads to linking a bank account instead of an error.</p>
+      </div>
+      <div>
+        <div class="phones narrow">
+          <figure class="ph-img"><img src="/projects/runtiva/study/screen-21.webp" alt="Withdraw Cash: available to withdraw and current balance, a $2,000 amount with a $10 minimum, VISA ending 1111 with about 30 minutes, Fastest and Free, See All Methods and a Withdraw $2,000.00 button" width="720" height="1433" loading="lazy"><figcaption>Withdrawable vs total balance, then timing and fee on the chosen method</figcaption></figure>
+        </div>
+        <p class="muted" style="margin-top:12px">The credit card case is in decision 09, “Credit cards can pay in, but never pay out”.</p>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(07)</span></div>
+        <h3>Promos</h3>
+        <p>I separated global promos, such as a deposit match that applies to the wallet, from contest promos tied to one contest. Each type has its own place and copy rules, so users can tell where a bonus applies. <span class="todo">Add: the final stacking rule once product decides</span></p>
+      </div>
+      <div class="phones">
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-22.webp" alt="Promotions and Offers screen: Help Center and Follow us cards marked Available, a 100% match on first deposit up to $100 in bonus cash, and a footer saying offers shown are the ones available in your state, with the 1-800-MY-RESET helpline" width="720" height="1443" loading="lazy"><figcaption>Global promos: each card shows its bonus, status and one action, with state-specific offers noted in the footer</figcaption></figure>
+        <div class="ph"><b>Screens to add</b>Contest promo tag on a contest card</div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(08)</span></div>
+        <h3>Groups and private games</h3>
+        <p>Groups have Contests, Chat and Members tabs, and only the organiser can create games. Survivor pools are free and have no player cap. The organiser sets strikes and the maximum entries per player. Cards show how many players are still alive instead of a seat meter, and the pick screen shows pick spread, recent games, injury status and which teams are still available. Squares boards come in 25, 50 or 100 squares.</p>
+      </div>
+      <div>
+        <figure class="shot"><img src="/projects/runtiva/study/screen-23.webp" alt="Create group, group home and create a league" width="1226" height="1100" loading="lazy"><figcaption>Create a group · Group home with its game tabs · Create a league, step 1</figcaption></figure>
+        <div class="phones" style="margin-top:16px">
+          <figure class="ph-img"><img src="/projects/runtiva/study/screen-24.webp" alt="Survivor Classic: entry tabs, weeks, Alive status, standings and a list of games to pick from" width="375" height="812" loading="lazy"><figcaption>Survivor: weekly picks with status and standings</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <div class="label">Feature <span>(09)</span></div>
+        <h3>Notifications</h3>
+        <p>I wrote a registry of 27 push notifications across 6 categories, with separate copy for each surface, and designed a notification settings screen that maps directly to the database.</p>
+      </div>
+      <div class="phones">
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-25.webp" alt="Notification inbox: a new group contest alert and survivor pick reminders, each with a date and an unread dot, plus Mark all read" width="720" height="1390" loading="lazy"><figcaption>In-app inbox: unread dots and Mark all read</figcaption></figure>
+        <div class="ph"><b>Screens to add</b>Notification settings · sample pushes on the lock screen</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 USABILITY -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Usability study</div>
+      <h2>What the walkthroughs changed</h2>
+    </div>
+    <div>
+      <p>After the low-fidelity prototypes, I ran moderated walkthroughs with my manager and engineering, and gathered feedback from Runtiva’s internal user community. These were the findings:</p>
+      <ul>
+        <li><strong>Card heights jumped</strong> when optional fields such as a handle or a guarantee tag were missing. I moved every card to a fixed anatomy, so missing data leaves the space empty and the height stays the same.</li>
+        <li><strong>Repeated verification prompts felt like a wall.</strong> Verification now appears once, at the first paid join.</li>
+        <li><strong>Low balance pushed users out of the contest.</strong> I changed the flow: deposit opens in context and auto-joins the contest afterwards.</li>
+        <li><strong>Red cancelled states read as an error.</strong> Cancelled contests now use amber; red is kept for real errors.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:56px">
+    <div class="label">Usability feedback · formats behind tabs</div>
+    <h3 style="margin-top:0;font-size:clamp(22px,2.6vw,28px)">Users couldn’t find what sat behind the second tab</h3>
+    <p style="max-width:75ch">Usability feedback on the first version showed that users didn’t find multi-game contests, because they sat behind the Multi tab on Home. Booster contests had the same problem behind the Classic / Booster toggle on the contest screen.</p>
+    <div class="opts">
+      <div class="opt"><span>What we had</span><p>A Single / Multi tab on Home and a Classic / Booster toggle on the contest screen. Simple to build, but whatever sat behind the second tab was effectively hidden.</p></div>
+      <div class="opt final"><span>What we changed</span><p>One feed grouped by sport, with the format as a tag on each card: Multi game and Single game on Home, Classic and Booster on the contest list. Every format is visible without switching views.</p></div>
+    </div>
+    <p class="trade"><b class="k">Trade-off</b> One feed means more scrolling, so each sport shows a few cards with a “View all” link.</p>
+    <div class="phones" style="margin-top:20px">
+      <figure class="ph-img"><span class="pill r">What we had · Home</span><img src="/projects/runtiva/study/screen-26.webp" alt="Earlier Home with the Single and Multi tabs highlighted, showing only single-game contests" width="600" height="1300" loading="lazy"><figcaption>Multi-game contests hidden behind the Multi tab</figcaption></figure>
+      <figure class="ph-img"><span class="pill s">What we changed · Home</span><img src="/projects/runtiva/study/screen-27.webp" alt="Home with one feed, the Multi game and Single game tags highlighted on the cards" width="600" height="1384" loading="lazy"><figcaption>One feed, Multi game and Single game tags on the cards</figcaption></figure>
+      <figure class="ph-img"><span class="pill r">What we had · Contests</span><img src="/projects/runtiva/study/screen-28.webp" alt="Earlier contest screen with the Classic and Booster toggle highlighted" width="600" height="1330" loading="lazy"><figcaption>Booster contests hidden behind a toggle</figcaption></figure>
+      <figure class="ph-img"><span class="pill s">What we changed · Contests</span><img src="/projects/runtiva/study/screen-29.webp" alt="Contest list with the Classic and Booster tags highlighted on each card" width="600" height="1330" loading="lazy"><figcaption>Classic and Booster in one list, tagged</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- KEY DECISIONS -->
+<section id="decisions">
+  <div class="wrap">
+    <div class="label">Key decisions, stage by stage</div>
+    <h2>Eleven decisions along the user journey</h2>
+    <p class="muted" style="margin:14px 0 0;max-width:70ch">The business earns when people join paid games, so the success moment is a new user’s first paid entry. Every decision below follows the same order: the problem, the option I considered, the final solution and its trade-off.</p>
+
+    <ol class="stages">
+      <li><a href="#d-find"><b>1</b>Find a game</a></li>
+      <li><a href="#d-pick"><b>2</b>Pick a contest</a></li>
+      <li><a href="#d-build"><b>3</b>Build a team</a></li>
+      <li><a href="#d-pay"><b>4</b>Join and pay</a></li>
+      <li><a href="#d-follow"><b>5</b>Follow the game</a></li>
+      <li><a href="#d-cash"><b>6</b>Results and cash out</a></li>
+      <li><a href="#d-groups"><b>+</b>Play with friends</a></li>
+      <li><a href="#d-system"><b>∞</b>Across the journey</a></li>
+    </ol>
+
+    <!-- STAGE 1 -->
+    <article class="decision" id="d-find">
+      <div class="dstage">Stage 1 · Find a game · Decision 01</div>
+      <h3>Showing 10 games in one card</h3>
+      <p><b class="k">Problem</b> A slate is many games over a period, like a weekend. Its card has to say “many games” at a glance, while sitting in the same feed as single-game cards that show one matchup.</p>
+      <div class="opts">
+        <div class="opt"><span>Option I considered</span><p>A countdown and a “10 GAMES” pill. Strong urgency and a big tap target, but only the text says “many games”, so it reads like a single-game card.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A stack of team jerseys with the game count. Both cards share one layout (prize top left, format tag top right, time on the right) and only the middle row changes. Users learn the layout once and can scan a mixed feed.</p></div>
+      </div>
+      <p class="trade"><b class="k">Outcome</b> I proposed it to keep the two cards consistent. The team adopted it and it shipped.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill r">Considered</span><img src="/projects/runtiva/study/screen-30.webp" alt="Slate card direction 1: prize, title, countdown and a 10 GAMES pill" width="1360" height="504" loading="lazy"><figcaption>Countdown and pill</figcaption></figure>
+        <figure class="ph-img"><span class="pill s">Chosen</span><img src="/projects/runtiva/study/screen-31.webp" alt="Slate card direction 2: prize, title, a jersey stack with +6 and a 10 GAMES link" width="1392" height="517" loading="lazy"><figcaption>Jersey stack</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision">
+      <div class="dstage">Stage 1 · Find a game · Decision 02</div>
+      <h3>Formats as tags, not tabs</h3>
+      <p><b class="k">Problem</b> Single game, multi game, Classic and Booster are different formats across six sports. Users need to compare them without the app feeling like separate products.</p>
+      <div class="opts">
+        <div class="opt"><span>First version</span><p>A Single / Multi tab on Home and a Classic / Booster toggle on the contest screen. Simple to build, but whatever sat behind the second tab was effectively hidden.</p></div>
+        <div class="opt final"><span>Final solution</span><p>One feed grouped by sport, with the format as a tag on each card: teal for Single, amber for Multi, and Classic or Booster as a tag. Every format is visible without switching views.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> One feed means more scrolling, so each sport shows a few cards with a “View all” link.</p>
+      <p class="note">The usability feedback behind this decision, with screens, is in the usability study above.</p>
+    </article>
+
+    <!-- STAGE 2 -->
+    <article class="decision" id="d-pick">
+      <div class="dstage">Stage 2 · Pick a contest · Decision 03</div>
+      <h3>Answer “am I in, and can I enter again?” on the card</h3>
+      <p><b class="k">Signal</b> Feedback from our internal user community, shared with me through my manager. Users couldn’t tell how many entries they had left, the “M 3” badge didn’t explain itself, and some couldn’t tell whether a contest was guaranteed.</p>
+      <div class="opts">
+        <div class="opt"><span>First version</span><p>Badges (“G”, “M 3”) and a single “entries filled” bar. Compact, but users had to decode it.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Labelled zones: prizes with the guaranteed mark and a tooltip beside it, your entries (“1 of 3”) separate from the contest total (1K of 5K), and the entry fee.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> The card is taller, so fewer contests fit on screen. Clarity won, because the entry count is what users check most after joining.</p>
+      <div class="vs">
+        <figure class="ph-img"><span class="pill r">Before</span><img src="/projects/runtiva/study/screen-32.webp" alt="Original contest card with G and M 3 badges and an entries-filled bar" width="1384" height="456" loading="lazy"><figcaption>Unlabelled badges; the user’s own entries not shown</figcaption></figure>
+        <figure class="ph-img"><span class="pill s">After</span><img src="/projects/runtiva/study/screen-33.webp" alt="Updated contest card after one entry, showing Entries 1 of 3" loading="lazy"><figcaption>Every number labelled; “1 of 3” after one entry</figcaption></figure>
+        <figure class="ph-img"><span class="pill s">Tooltip</span><img src="/projects/runtiva/study/screen-34.webp" alt="Tooltip next to Prizes explaining the minimum entries and the refund if the contest is cancelled" loading="lazy"><figcaption>Explains what happens to the money if a contest doesn’t fill</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="decision">
+      <div class="dstage">Stage 2 · Pick a contest · Decision 04</div>
+      <h3>Show the duel, not a table</h3>
+      <p><b class="k">Problem</b> A head-to-head contest is one user against one opponent. A ranked table or an empty “1 of 2” makes it look like any other contest and says nothing about who you’ll face.</p>
+      <div class="opts">
+        <div class="opt"><span>Option I considered</span><p>A ranked table, or the standard card with “1 of 2” entries.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A duel layout: You vs Open Seat, with a line that says what happens next (“You’ll be paired as soon as someone joins”). It keeps the same top row as every contest card, so only the middle changes.</p></div>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-35.webp" alt="Head-to-head contest cards with You vs Open Seat, a free battle and a Booster tag" width="720" height="1443" loading="lazy"><figcaption>Head-to-head cards, same top row as every contest</figcaption></figure>
+      </div>
+    </article>
+
+    <!-- STAGE 3 -->
+    <article class="decision" id="d-build">
+      <div class="dstage">Stage 3 · Build a team · Decision 05</div>
+      <h3>One team builder, with optional steps</h3>
+      <p><b class="k">Problem</b> Sports score differently, and a slate team picks players from many games at once. Users should never have to learn a new screen when they switch sports.</p>
+      <div class="opts">
+        <div class="opt"><span>Option I considered</span><p><span class="todo">Add: the alternative you weighed, e.g. a separate builder per sport or format</span></p></div>
+        <div class="opt final"><span>Final solution</span><p>One flow with optional steps. Classic cricket adds a Captain (2x) and Vice-Captain (1.5x) step, Booster adds multipliers from 1.5x to 4x in any sport, and NFL Classic goes straight to review.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> <span class="todo">Add: what this cost, e.g. more conditional logic for engineering</span></p>
+    </article>
+
+    <!-- STAGE 4 -->
+    <article class="decision" id="d-pay">
+      <div class="dstage">Stage 4 · Join and pay · Decision 06</div>
+      <h3>Ask for identity at the moment of intent</h3>
+      <p><b class="k">Problem</b> The law requires identity verification before paid play, but asking on minute one loses people before they see any value.</p>
+      <div class="flowline"><span class="fl-l">Before</span><i>Sign up</i>→<i>Verify</i>→<i>Home</i>→<i>Join</i></div>
+      <div class="flowline after"><span class="fl-l">After</span><i>Sign up</i>→<i>Play free</i>→<i>Tap Join on paid</i>→<i>Verify</i>→<i>Joined</i></div>
+      <div class="opts">
+        <div class="opt"><span>Option I considered</span><p>Verify everyone at sign-up. Simple and legally safest, but it asks for personal details before any value.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Free play right away. Verification is required only when users tap Join on a paid game. A Home banner explains what it unlocks, with no blocking pop-ups, and free-only states simply show free contests.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> <span class="todo">Add: what this cost, e.g. the paid Join now carries the verification ask</span></p>
+      <figure class="ph-img banner"><img src="/projects/runtiva/study/screen-36.webp" alt="Home banner: Verify Your Identity, with a Verify Now button" width="383" height="105" loading="lazy"><figcaption>The Home banner: what verification unlocks, no pop-up</figcaption></figure>
+    </article>
+
+    <article class="decision">
+      <div class="dstage">Stage 4 · Join and pay · Decision 07</div>
+      <h3>Add money and join in one step</h3>
+      <p><b class="k">Problem</b> A user builds a team, taps Join, and their balance doesn’t cover the entry fee. Entries are paid 80% from cash and 20% from bonus, so someone with only bonus money still needs to add cash.</p>
+      <div class="flowline after"><span class="fl-l">Flow</span><i>Tap Join</i>→<i>Sheet shows the gap</i>→<i>Amount prefilled</i>→<i>Pay</i>→<i>Joined automatically</i></div>
+      <div class="opts">
+        <div class="opt"><span>Option I considered</span><p>“Insufficient balance”, then off to the wallet. The user loses the game they came for.</p></div>
+        <div class="opt final"><span>Final solution</span><p>A sheet opens over the team showing the balance, the entry fee and the exact amount needed, already filled in. One button deposits and joins, and the user lands on “You’re in the game!”</p></div>
+      </div>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-37.webp" alt="Almost There sheet showing the balance gap, the prefilled amount and a Deposit and Join button" width="375" height="822" loading="lazy"><figcaption>The gap, prefilled</figcaption></figure>
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-38.webp" alt="You're in the game! The team is locked in, with a prompt to enter more contests" width="375" height="462" loading="lazy"><figcaption>Joined automatically</figcaption></figure>
+      </div>
+    </article>
+
+    <!-- STAGE 5 -->
+    <article class="decision" id="d-follow">
+      <div class="dstage">Stage 5 · Follow the game · Decision 08</div>
+      <h3>Each card says what to do next</h3>
+      <p><b class="k">Problem</b> Users juggle many entries across games that lock at different times. A slate locks game by game, so a team can show a score and still be editable until its last game starts.</p>
+      <div class="opts">
+        <div class="opt"><span>Option I considered</span><p><span class="todo">Add: the alternative you weighed, e.g. a separate “needs action” list above My Games</span></p></div>
+        <div class="opt final"><span>Final solution</span><p>The state lives on the card. No team yet shows an amber “Create team”, a ready team shows a quiet “Edit team”, and a locked team shows only a status label. A slate team stays editable until its last game locks, so the score and the edit option can appear together.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> <span class="todo">Add: what this cost</span></p>
+      <div class="ph"><b>Screens to add</b>My Games: upcoming, live, and a slate team partly locked</div>
+    </article>
+
+    <!-- STAGE 6 -->
+    <article class="decision" id="d-cash">
+      <div class="dstage">Stage 6 · Results and cash out · Decision 09</div>
+      <h3>Credit cards can pay in, but never pay out</h3>
+      <p><b class="k">Problem</b> Users can deposit with a credit card but can’t withdraw to one. Someone who paid by card expects the money to go back the same way, and finding out at the last step feels like the app is holding their money.</p>
+      <div class="opts">
+        <div class="opt"><span>Option I considered</span><p>Hide the credit card, or show an error after the user tries it.</p></div>
+        <div class="opt final"><span>Final solution</span><p>The card stays visible but disabled, tagged “Only for deposit” with the reason. Add withdrawal method leads to bank transfer, marked Recommended and Fastest, or a debit card. The screen also separates withdrawable cash from bonus money.</p></div>
+      </div>
+      <p class="trade"><b class="k">Trade-off</b> A disabled row adds clutter, but seeing the rule, the reason and the next step together builds more trust than a card that silently disappears.</p>
+      <div class="phones narrow">
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-39.webp" alt="Withdraw Cash with the credit card disabled and tagged Only for Deposit" width="375" height="812" loading="lazy"><figcaption>The card stays visible, tagged “Only for deposit”</figcaption></figure>
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-40.webp" alt="Withdrawal methods: ACH online banking marked Recommended and Fastest, debit card under other methods" width="375" height="812" loading="lazy"><figcaption>Next step: bank transfer, recommended</figcaption></figure>
+      </div>
+    </article>
+
+    <!-- GROUPS -->
+    <article class="decision" id="d-groups">
+      <div class="dstage">Second path · Play with friends · Decision 10</div>
+      <h3>Social first, rules at the right moment</h3>
+      <p><b class="k">Problem</b> Private contests run the same join journey, but friends run them. Anyone can start a group, invite people and create contests, while eligibility and fair-play rules still apply.</p>
+      <div class="opts">
+        <div class="opt"><span>Option I considered</span><p>Check eligibility up front for everyone who joins a group, and put every contest setting on one long form.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Joining a group is free and instant. State eligibility and age are checked only when someone enters a contest. Creating a contest takes three steps (games, then format, fee and size, then review), ending in a plain summary of payouts and a fair-play confirmation.</p></div>
+      </div>
+      <div class="phones">
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-41.webp" alt="Join group screen noting that joining is free and eligibility is checked at contest entry" loading="lazy"><figcaption>Join: free; eligibility checked at contest entry</figcaption></figure>
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-42.webp" alt="Create Private Contest step 2 of 3: format, fee, size and entries" loading="lazy"><figcaption>Step 2: format, fee, size and entries</figcaption></figure>
+        <figure class="ph-img"><img src="/projects/runtiva/study/screen-43.webp" alt="Review Contest step 3 of 3: payout structure and a fair-play checkbox" loading="lazy"><figcaption>Step 3: payouts spelled out, fair play confirmed</figcaption></figure>
+      </div>
+    </article>
+
+    <!-- SYSTEM -->
+    <article class="decision" id="d-system">
+      <div class="dstage">Across the journey · Design system · Decision 11</div>
+      <h3>Reserve teal for commitment</h3>
+      <p><b class="k">Problem</b> With six sports, many formats and money on most screens, emphasis loses meaning if everything is highlighted.</p>
+      <div class="opts">
+        <div class="opt"><span>Option I considered</span><p>Use the brand colour everywhere for emphasis.</p></div>
+        <div class="opt final"><span>Final solution</span><p>Every colour has one job. Teal appears only on primary actions and money moments, amber marks prizes and anything that needs action, and red is kept for errors, so cancelled contests use amber. The roles are documented as tokens from brand primitives to semantic roles, which became the base for light mode.</p></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- REJECTED VS SELECTED -->
+<section>
+  <div class="wrap">
+    <div class="label">Rejected design vs selected design</div>
+    <h2>Each decision compared at least two working prototypes</h2>
+    <p class="muted" style="margin-top:14px;max-width:60ch">The rejected option was usually not wrong; it just broke a design goal.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Surface</th><th><span class="pill r">Rejected</span></th><th><span class="pill s">Selected</span></th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Multi-game (slate) card</td><td>A countdown plus a “10 GAMES” pill</td><td>A stack of team jerseys</td><td>It matches the single-game card, so both read the same way. The team adopted it and it shipped.</td></tr>
+          <tr><td>Contest lobby</td><td>A Single/Multi toggle at the top</td><td>One feed grouped by sport, with format as a tag on each card (teal Single, amber Multi)</td><td>Users see every option at once instead of switching views.</td></tr>
+          <tr><td>Classic vs Booster</td><td>A format switch</td><td>One merged feed with a format tag</td><td>Same reason: one lobby, one way to scan.</td></tr>
+          <tr><td>Verification</td><td>At sign-up</td><td>At the first paid join</td><td>Free play is never blocked (goal 1).</td></tr>
+          <tr><td>Email verification</td><td>A promo card on Home</td><td>Step 1 of the Get started checklist</td><td>Promo cards stay for offers only.</td></tr>
+          <tr><td>Cancelled contest</td><td>Red</td><td>Amber</td><td>Red is kept for real errors.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">The screens for these comparisons are in the key decisions above.</p>
+  </div>
+</section>
+
+<!-- DESIGN GUIDE -->
+<section>
+  <div class="wrap">
+    <div class="grid-2">
+      <div>
+        <div class="label">Design guide</div>
+        <h2>Every colour has a single job</h2>
+      </div>
+      <div><p>Users learn what each colour means. All text colours pass WCAG AA (4.5:1) on both background layers; ratios below were checked against the dark canvas and surface.</p></div>
+    </div>
+    <div class="sw">
+      <div><i style="background:#0B0F14"></i><p><b>Canvas</b>#0B0F14 · app background</p></div>
+      <div><i style="background:#131920"></i><p><b>Surface</b>#131920 · cards and sheets</p></div>
+      <div><i style="background:#2AECA7"></i><p><b>Teal</b>#2AECA7 · primary CTAs, money moments · 12.5 / 11.5:1</p></div>
+      <div><i style="background:#FFB400"></i><p><b>Amber</b>#FFB400 · prizes, pending, action required · 10.8 / 9.9:1</p></div>
+      <div><i style="background:#FF4D6A"></i><p><b>Red</b>#FF4D6A · errors only · 6.0 / 5.5:1</p></div>
+      <div><i style="background:#7DD3FC"></i><p><b>Sky</b>#7DD3FC · promo and info · 11.5 / 10.6:1</p></div>
+    </div>
+    <div class="cards">
+      <div class="card"><h4>Type</h4><p>Manrope for display, Inter for body. Sentence case everywhere.</p></div>
+      <div class="card"><h4>Layout</h4><p>8pt grid · 16px card radius · 8px button radius · long text wraps, never truncates.</p></div>
+      <div class="card"><h4>Components</h4><p>Button variants built on a three-tier token architecture · Tags in three types (Status, Category, Promo), three styles (Filled, Soft, Outline) and six states · Sport filter chips with custom SVG sport marks instead of emoji.</p></div>
+      <div class="card"><h4>Copy rules</h4><p>“Risk-free” is banned. “Funds” is banned across the product. “Instantly” is banned on deposit screens, while withdrawal screens must state timing. Bonus cash is labelled as playthrough-locked where that applies.</p></div>
+    </div>
+    <div class="ds-grid">
+      <figure class="shot"><img src="/projects/runtiva/study/screen-44.webp" alt="Mobile style guide colour palette: surface, text and semantic colours" width="1415" height="980" loading="lazy"><figcaption>Colour palette: surfaces, text and semantic colours</figcaption></figure>
+      <figure class="shot"><img src="/projects/runtiva/study/screen-45.webp" alt="Mobile style guide typography scale, headings H1 to H4 in five weights" width="1437" height="900" loading="lazy"><figcaption>Type scale: H1 to H4 in five weights, with line height and letter spacing</figcaption></figure>
+    </div>
+    <figure class="shot" style="margin-top:20px"><img src="/projects/runtiva/study/screen-46.webp" alt="Buttons and controls: filled, outline and text buttons in four states, checkboxes, radios, toggles, sport chips and wallet chips" width="1563" height="830" loading="lazy"><figcaption>Buttons and controls: filled, outline and text buttons in every state, plus selection controls, sport chips and wallet chips</figcaption></figure>
+    <figure class="shot" style="margin-top:20px"><img src="/projects/runtiva/study/screen-47.webp" alt="Tag component documentation: status, category and promo tags with usage, do and don't, and accessibility rules" width="1080" height="830" loading="lazy"><figcaption>Tag component: one component, three intents, documented with usage, do and don’t, and accessibility rules</figcaption></figure>
+  </div>
+</section>
+
+<!-- FINAL HI-FI -->
+<section>
+  <div class="wrap">
+    <div class="label">Final version of high-fidelity design</div>
+    <h2>Private DFS, end to end</h2>
+    <p class="muted" style="margin:14px 0 28px;max-width:60ch">Final screens are built in Figma with variable-bound colours and auto-layout, in dark mode with a light mode set up from the same tokens.</p>
+    <figure class="shot"><img src="/projects/runtiva/study/screen-48.webp" alt="Private DFS create flow: pick a slate, settings, publish, invite" width="1644" height="1438" loading="lazy"><figcaption>Pick a slate → set entry and payouts → publish → invite friends</figcaption></figure>
+    <div class="ph"><b>To add</b>Figma prototype or a screen recording of the core loop — Home → lobby → team builder → deposit → My Games</div>
+  </div>
+</section>
+
+<!-- ANNOTATED CARDS -->
+<section>
+  <div class="wrap">
+    <div class="label">Annotated component cards</div>
+    <h2>Why each part of a card is there</h2>
+    <div class="grid-2" style="margin-top:28px">
+      <div>
+        <h3 style="margin-top:0">Card of a contest</h3>
+        <ul>
+          <li><strong>Sport mark and contest name</strong> — the name wraps to two lines rather than being truncated.</li>
+          <li><strong>Format tag</strong> — teal Single or amber Multi, always in the same position.</li>
+          <li><strong>Guarantee tag</strong> — says in words whether the contest runs regardless of how many join or can be cancelled.</li>
+          <li><strong>Prize and entry</strong> — prizes in amber; entry shown next to the teal Join button.</li>
+          <li><strong>Fixed height</strong> — when a field is missing, its space stays empty, so the list never jumps.</li>
+        </ul>
+        <h3>Card of a multi-game (slate) contest</h3>
+        <ul><li><strong>Jersey stack</strong> — shows the teams in the slate, matching the single-game card.</li></ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Card of My Games</h3>
+        <ul>
+          <li><strong>No team</strong> — amber “Create team”.</li>
+          <li><strong>Team ready, before lock</strong> — teal outline “Edit team”.</li>
+          <li><strong>Locked</strong> — a quiet status label, no button.</li>
+          <li><strong>Finished</strong> — the team’s score (for example, “750 pts”) beside the team name.</li>
+        </ul>
+        <h3>Card of a Survivor pool</h3>
+        <ul>
+          <li><strong>Alive count</strong> — replaces the seat meter, because pools have no player cap.</li>
+          <li><strong>Pick row</strong> — a fixed height whether or not the handle is shown (players can hide it in privacy settings).</li>
+          <li><strong>Status</strong> — shown only once games start.</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="shot" style="margin-top:32px"><img src="/projects/runtiva/study/screen-49.webp" alt="Private DFS card in nine states" width="916" height="1039" loading="lazy"><figcaption>One card, nine states: teal for the next action, amber for prizes, deadlines and cancelled</figcaption></figure>
+    <figure class="shot" style="margin-top:24px"><img src="/projects/runtiva/study/screen-50.webp" alt="One card anatomy shared by season-long, Survivor and Private DFS" width="916" height="750" loading="lazy"><figcaption>One card, three games: the same anatomy across season-long, Survivor and Private DFS</figcaption></figure>
+  </div>
+</section>
+
+<!-- 10 IMPACT -->
+<section>
+  <div class="wrap">
+    <div class="label">Impact created</div>
+    <h2>From business requirements to a live app in one year</h2>
+    <p class="lead" style="margin-top:18px;max-width:68ch">Runtiva went from a list of business requirements to a multi-sport fantasy app live on the App Store and Google Play. I designed most of it, including the full path from sign-up to a first paid entry.</p>
+    <div class="metrics" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+      <div class="metric done"><div class="v">5.0 ★</div><p>Average of 22 ratings on the <a href="https://apps.apple.com/us/app/runtiva-survivor-pools-dfs/id6760240978" target="_blank" rel="noopener">App Store</a></p></div>
+      <div class="metric done"><div class="v">1 year</div><p>From the pivot to launch</p></div>
+      <div class="metric done"><div class="v">~50</div><p>Screens designed, across almost the entire app</p></div>
+      <div class="metric done"><div class="v">25</div><p>Components in the design system</p></div>
+      <div class="metric done"><div class="v">~200</div><p>People in the community group whose feedback shaped the design</p></div>
+      <div class="metric done"><div class="v">6 · 5</div><p>Sports and game types in one app</p></div>
+    </div>
+    <h3>What players say on the App Store</h3>
+    <p class="muted" style="max-width:75ch">The app holds a 5.0 average from 22 ratings. These reviews mention the decisions this case study is about, in players’ own words.</p>
+    <div class="revs">
+      <figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I like how the survivor pool, group chat, and standings together in one place. It makes playing with friends simple and fun.”</blockquote><figcaption><span>Spd0805 · Oct 10</span><span class="pill s">One app for every format</span></figcaption></figure>
+      <figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Glad someone is thinking about a better user experience and offering everything at one place.”</blockquote><figcaption><span>Senator4u · Dec 11</span><span class="pill s">One app for every format</span></figcaption></figure>
+      <figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The interface is easy to navigate, team creation is simple, and the overall performance is reliable.”</blockquote><figcaption><span>heisenberg.3 · Oct 27</span><span class="pill s">Team builder</span></figcaption></figure>
+      <figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Making weekly picks is quick and straightforward, and it’s easy to keep track of standings, eliminations, and who is still alive each week.”</blockquote><figcaption><span>Hitm@n27 · Sep 16</span><span class="pill s">Survivor pools</span></figcaption></figure>
+      <figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Great app for playing fantasy sports with friends! I like the private groups, live scoring, and variety of sports.”</blockquote><figcaption><span>nisha0315 · Oct 21</span><span class="pill s">Groups</span></figcaption></figure>
+      <figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The interface was super smooth and very fast. Now started playing DFS contests for NFL and saw they support Cricket as well.”</blockquote><figcaption><span>Fantasyfreakz · Oct 24</span><span class="pill s">Six sports</span></figcaption></figure>
+    </div>
+    <p class="note">Excerpts from public reviews on the <a href="https://apps.apple.com/us/app/runtiva-survivor-pools-dfs/id6760240978" target="_blank" rel="noopener">App Store listing</a>, December 2026.</p>
+    <h3>What I’m measuring next</h3>
+    <p class="muted" style="max-width:75ch">The app is newly live, so these are the four numbers that will show whether the core decisions hold.</p>
+    <div class="cards">
+      <div class="card"><h4>Sign-up → first paid entry</h4><p>The success moment the whole journey was designed around.</p></div>
+      <div class="card"><h4>Verification completion</h4><p>Whether asking only at the first paid join holds up.</p></div>
+      <div class="card"><h4>Deposit-and-join success</h4><p>How often a low balance still ends with the user in the contest.</p></div>
+      <div class="card"><h4>Multi-game share of entries</h4><p>Whether formats as tags keep multi-game contests discoverable.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 TAKEAWAY -->
+<section>
+  <div class="wrap grid-2">
+    <div>
+      <div class="label">Key takeaway</div>
+      <h2>Reflection on the project</h2>
+    </div>
+    <div>
+      <p class="quote">Constraints can stand in for users, but not for ever.</p>
+      <p>With no live users early on, I used competitor patterns, legal rules and internal feedback to keep decisions grounded. Building prototypes first made reviews faster: people react to something they can tap far more clearly than to a static frame. Treating compliance as a design input, not a final check, saved rework on every money screen.</p>
+      <p>Next time I would set up funnel tracking from the first release, so each decision on verification and deposit could be checked against real numbers. I would also run structured usability tests with US fantasy players as soon as the beta opens.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<footer>
+  <div class="wrap">
+    <span>Sources: <a href="https://thefsga.org/new-fsga-research-highlights-industry-stability-and-next-generation-growth-in-fantasy-sports-and-sports-betting" target="_blank" rel="noopener">FSGA research, July 2025</a> · <a href="https://www.legalsportsreport.com/dfs-investment-and-acquisition-tracker/" target="_blank" rel="noopener">Legal Sports Report</a></span>
+    <a class="totop" href="#top">Back to top ↑</a>
+  </div>
+</footer>
